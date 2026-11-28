@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-28",
+ "format": "how-to",
+ "selling_point": "S2",
+ "candidates": [
+  "how-to + S2 + 'No NVIDIA card? Time your machine first': a numbered 3-step how-to (the owner's notes ask to keep testing the numbered how-to on new topics) for someone without an NVIDIA card: install, run `funkbox doctor --bench` (F27, merged 2026-11-27 and not yet shown in a promo), read its estimate for a 20 s Short; proof is this Short itself, rendered on a 4-core CPU with no GPU (M-render, M-machine). Context: this month's local AI video guides sort readers by NVIDIA VRAM tier (12 GB, 24 GB, 32 GB+), which the owner flagged in seed sd-0003 [chosen: S2 last ran 2026-11-02, how-to last ran 2026-11-22, F27 has never been promoted]",
+  "trend-reaction + S3 + 'Video tools you drive from chat': ride the MCP-in-chat-apps launches in this month's AI video news with Claude driving funkbox's 58 MCP tools [passed: the roundup's items are dated 2026-11-05 to 11-13, older than the 7 days an event allows, and S3 leans on naming other products]",
+  "use-case + S9 + 'A Hebrew poster, every letter right': right-to-left poster text with a Google Font (F20) [passed: no Hebrew poster in today's asset pack to prove it on screen, and S9 ran on 2026-11-20]",
+  "myth-vs-fact + S10 + 'Pictures from a description on a laptop': FastSD stills (F8) [passed: the cheaper-faster video model news this month is about cloud video, so a tie-in would be forced]"
+ ],
+ "trend": null,
+ "angle": "A numbered 3-step how-to for a creator without an NVIDIA card who wants to know before a long render whether their machine can make a Short: install funkbox, run `funkbox doctor --bench` (it renders a few 1080x1920 frames on your own machine, prints frames per second and estimates how long a 20 s Short takes to draw there), read the estimate. The proof is this Short, rendered in under 60 seconds on a 4-core CPU with no GPU, and the closing fact that OpenGL 3.3 is enough.",
+ "hook": "No NVIDIA card? Time your machine first.",
+ "novelty": "The first promo about `funkbox doctor --bench` (F27), and the first how-to about hardware: the only earlier S2 post (2026-11-02) was a behind-the-scenes render time with no step a viewer could run on their own machine.",
+ "claims": [
+  {"text": "No NVIDIA card? Time your machine first.", "fact": "F27"},
+  {"text": "1. Install it: one clone, one script.", "fact": "L2"},
+  {"text": "2. Run: funkbox doctor --bench", "fact": "F27"},
+  {"text": "3. Read its estimate for a 20 s Short.", "fact": "F27"},
+  {"text": "This Short: under 60 s on 4 CPU cores, no GPU.", "fact": "M-render"},
+  {"text": "OpenGL 3.3 is enough.", "fact": "F3"},
+  {"text": "Free, open source, runs locally.", "fact": "F1"},
+  {"text": "Made with funkbox.", "fact": "F18"}
+ ]
+}

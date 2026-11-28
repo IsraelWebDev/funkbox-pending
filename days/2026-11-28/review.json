@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames: extracted 9 spread over 0.5-20.5 s plus frames 88-93 at the first cut. Video is 1080x1920, 20.9 s, 30 fps. Every caption is legible and boxed, nothing is cut off at the edges, and the end card (OpenGL 3.3 is enough. / Free, open source, runs locally. / URL top and bottom) is readable. No glitches. ffmpeg blackdetect flagged 3.0-3.07 s, but those frames are the dark README install card, not blank frames. No background text peeks out beside a caption box. The install card's code (git clone / cd / python install.py) is clear of its caption. text_audit ok:true (9 strings exact), lint: OK, voiceover false. Claims: hook and steps 2-3 = F27 (checked funkbox/cli.py --bench and gl/bench.py, whose estimate defaults to a 20 s video). 'One clone, one script' = L2, shown on the README card. 'under 60 s on 4 CPU cores, no GPU' = M-render under 60 (56.4 s) + M-machine (4 cores, gpu false). OpenGL 3.3 = F3, free/open source/local = F1/F2, Made with funkbox = F18. No superlatives, competitors or testimonials. trend is null. Spelling clean. X text 248 chars with no URL. YouTube title 94 chars. Angle: the first doctor --bench / hardware how-to. The no-GPU render line echoes 2026-11-26, but here it is proof for a new feature, so not a repeat. No owner_approval needed; nothing objectionable.",
+  "video_sha256": "35b6b3057a0e60290eb3e0c5d4b204f0982bfb718338f8564924194dadd807b0",
+  "caption_sha256": "f447f1ecca8af1b7e27936cae8798252f2b6ffe3c510ddcf39aa83d34df8678a",
+  "at": "2026-11-28T13:49:50+00:00"
+}

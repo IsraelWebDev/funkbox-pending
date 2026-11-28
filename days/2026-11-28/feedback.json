@@ -1,0 +1,12 @@
+{
+ "observation": "This month's guides to making AI video on your own machine sort readers by NVIDIA VRAM tier before they start (12 GB entry, 24 GB practical, 32 GB+ for newer pipelines: dev.to's 2026 VRAM guide, LTX's local-run and VRAM-requirements guides), and creator-PC guides name the local machine as the bottleneck people hit mid-export. The question creators have is 'will my machine do it, and how long will it take?' before committing to a render. funkbox answers that with `funkbox doctor --bench` (F27), but only on the command line: a creator who drives funkbox from Claude Desktop over MCP (F4) cannot ask Claude to run it, so Claude cannot tell them before a long reel or loop render how long it will take on their machine.",
+ "suggestion": "Add an MCP tool `machine_bench(frames=30, look='liquid-disco', video_seconds=20)` to the funkbox server that runs funkbox.gl.bench and returns frames per second, the renderer, whether it is software OpenGL, and the estimated seconds to draw a video of `video_seconds` (with the same 'encoding and audio add to this' note), and add `--bench-seconds N` to `doctor --bench` so the estimate can match the Short you plan. Tests on the estimate and on the tool's returned fields; a docs line beside doctor --bench; regenerate docs/catalog.json.",
+ "evidence": [
+  "https://dev.to/thurmon_demich/how-much-vram-for-ai-video-generation-in-2026-guide-3p16",
+  "https://ltx.io/blog/open-video-model-vram-requirements",
+  "https://ltx.io/model/model-blog/run-video-generation-model-locally",
+  "https://www.whatjobs.com/news/planning-a-practical-ai-video-workflow-on-a-creator-pc/"
+ ],
+ "effort": "small",
+ "would_enable": "A how-to promo filmed from chat: 'Ask Claude: will my laptop render this?' with the tool's real answer on a card, then the render, timed."
+}

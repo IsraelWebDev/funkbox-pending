@@ -1,0 +1,25 @@
+1
+00:00:00,167 --> 00:00:03,000
+No NVIDIA card?
+Time your machine first.
+
+2
+00:00:03,167 --> 00:00:06,600
+1. Install it:
+one clone, one script.
+
+3
+00:00:06,767 --> 00:00:10,200
+2. Run:
+funkbox doctor
+--bench
+
+4
+00:00:10,367 --> 00:00:13,800
+3. Read its estimate
+for a 20 s Short.
+
+5
+00:00:13,967 --> 00:00:17,400
+This Short: under 60 s
+on 4 CPU cores, no GPU.

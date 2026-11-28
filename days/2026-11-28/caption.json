@@ -1,0 +1,10 @@
+{
+ "youtube": {
+  "title": "No NVIDIA card? Time your machine before you render a Short: funkbox doctor --bench in 3 steps",
+  "description": "No NVIDIA card? Time your machine first.\n1. Install. 2. Run funkbox doctor --bench. 3. Read its estimate for a 20 s Short. This Short rendered in under 60 s on 4 CPU cores with no GPU; OpenGL 3.3 is enough.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["funkbox", "doctor bench", "no GPU", "OpenGL", "local video", "open source", "shorts", "video editing"]
+ },
+ "x": {
+  "text": "No NVIDIA card? Time your machine first, 3 steps:\n\n1. Install IsraelWebDev/funkbox\n2. Run: funkbox doctor --bench\n3. Read its estimate for a 20 s Short\n\nThis Short: under 60 s on 4 CPU cores, no GPU. OpenGL 3.3 is enough.\n\n#opensource #videoediting"
+ }
+}

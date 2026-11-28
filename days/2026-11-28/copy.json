@@ -1,0 +1,13 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "No NVIDIA card?\nTime your machine first."},
+  "p1": {"text": "1. Install it:\none clone, one script."},
+  "p2": {"text": "2. Run:\nfunkbox doctor\n--bench"},
+  "p3": {"text": "3. Read its estimate\nfor a 20 s Short."},
+  "p4": {"text": "This Short: under 60 s\non 4 CPU cores, no GPU."},
+  "end_head": {"text": "OpenGL 3.3 is enough."},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}
