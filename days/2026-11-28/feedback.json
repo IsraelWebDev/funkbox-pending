@@ -8,5 +8,6 @@
   "https://www.whatjobs.com/news/planning-a-practical-ai-video-workflow-on-a-creator-pc/"
  ],
  "effort": "small",
- "would_enable": "A how-to promo filmed from chat: 'Ask Claude: will my laptop render this?' with the tool's real answer on a card, then the render, timed."
+ "would_enable": "A how-to promo filmed from chat: 'Ask Claude: will my laptop render this?' with the tool's real answer on a card, then the render, timed.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/76"
 }
