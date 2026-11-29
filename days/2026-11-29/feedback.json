@@ -7,5 +7,6 @@
     "https://support.spotify.com/us/artists/article/canvas-guidelines/"
   ],
   "effort": "small",
-  "would_enable": "A tip promo: 'Is your Canvas loop seamless? Check it before you upload', run on a real loop file, showing the per-rule report and the wrap check."
+  "would_enable": "A tip promo: 'Is your Canvas loop seamless? Check it before you upload', run on a real loop file, showing the per-rule report and the wrap check.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/84"
 }
