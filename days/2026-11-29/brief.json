@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "format": "use-case",
+  "selling_point": "S8",
+  "candidates": [
+    "use-case + S8 + 'A Spotify Canvas loop from one command': a musician's 3-8 s Canvas loop made with the new --target canvas, loop-checked (chosen)",
+    "tip + S5 + 'One loop, square for the grid': --target square (#82) turns a loop into a 1:1 feed post",
+    "feature-spotlight + S9 + 'Open the Short's frame in GIMP, one layer per element': reel still --ora (#81)",
+    "myth-vs-fact + S3 + 'Claude can time your machine before it renders': loop_gl_info bench_frames (#76); passed on: too close to yesterday's doctor --bench post"
+  ],
+  "trend": {
+    "summary": "Independent artists keep making short looping vertical visuals for Spotify Canvas: guides updated this month walk through the 3-8 s, 9:16, 720-1080 px rules, loop types (continuous loop, hard cut, rebound), abstract motion graphics as a Canvas style, and browser checkers that test a file against the rules before upload.",
+    "kind": "genre",
+    "origin": "web",
+    "demo": "The video shows a Canvas loop funkbox rendered today with `funkbox loop render --preset lava-lamp --target canvas` (720x1280, 4 s, an abstract motion-graphics loop), the docs line for that command, and the loop check it wrote beside the render (reason: seamless), then the same loop playing through its wrap.",
+    "sources": [
+      {"title": "Spotify Canvas Specs: Dimensions, 9:16 Video & Upload Fixes (velveteen.fm, updated 2026-11-28)", "url": "https://www.velveteen.fm/guides/spotify-for-artists/spotify-canvas", "date": "2026-11-28"},
+      {"title": "Spotify Canvas Strategy for Independent Artists (UpNComer)", "url": "https://upncomer.co/blog/spotify-canvas-strategy", "date": "2026-11-05"},
+      {"title": "Spotify Canvas Checker: Size, Length and Specs (audora, updated 2026-11-08)", "url": "https://audora.music/tools/spotify-canvas-checker/", "date": "2026-11-08"}
+    ]
+  },
+  "angle": "A musician's concrete job: the 3-8 s loop behind a song on Spotify. funkbox's new --target canvas renders one to the Canvas rules from a single command and checks that it loops without a jump; the Short shows today's render, its command and its loop check.",
+  "hook": "A Spotify Canvas loop from one command",
+  "novelty": "No promo in the last 14 days showed a shader loop as the product, or a delivery target: this is the first post about making the loop that plays behind a song, and it shows the loop check's own output from today's render.",
+  "claims": [
+    {"text": "funkbox loop render --target canvas renders a Spotify Canvas loop: 9:16, a 3-8 second MP4", "fact": "M-commits"},
+    {"text": "Checked: last frame flows into the first", "fact": "F6"},
+    {"text": "This Short was made on 4 CPU cores, no GPU", "fact": "M-machine"},
+    {"text": "Free, open source, runs locally", "fact": "F1"},
+    {"text": "Runs locally, no accounts", "fact": "F2"},
+    {"text": "Made with funkbox", "fact": "F18"}
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "day": "2026-11-29",
+  "measured_at": "2026-11-29T13:49:09Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 58,
+      "say": "Claude drives it through 58 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 12,
+      "say": "12 shader effects to layer"
+    },
+    "M-commits": {
+      "value": [
+        "bd3c6fb Add --target square (1:1 loops) (#82)",
+        "85aba80 Reel still: --ora writes one layer per visible element (#81)",
+        "85a2980 Add a loop quality rig (funkbox loop rig --out DIR) (#79)",
+        "e4ce984 Loops: three more looks, gated by the loop check (#78)",
+        "5b5d0b4 Add a 2-second moving preview for loops (#77)",
+        "b9707d2 Keep um and uh in transcripts so the cut plan can propose them (video_transcribe prompt=fillers) (#65)",
+        "f699ed4 Accept bars:N for reel shot durations and grid stagger (4 beats per bar) (#73)",
+        "3fd0b19 Add funkbox reel activity: find where a screen recording changes, as a frame rect to push in on (#72)",
+        "7d2e474 Add loop render --target canvas: a Spotify Canvas loop (9:16, 720-1080 px, 3-8 s, MP4) (#75)",
+        "99e2259 Time this machine from Claude: loop_gl_info bench_frames, and doctor --bench-seconds (#76)"
+      ],
+      "say": "changes since the last promo: Add --target square (1:1 loops) (#82); Reel still: --ora writes one layer per visible element (#81); Add a loop quality rig (funkbox loop rig --out DIR) (#79); Loops: three more looks, gated by the loop check (#78); Add a 2-second moving preview for loops (#77); Keep um and uh in transcripts so the cut plan can propose them (video_transcribe prompt=fillers) (#65); Accept bars:N for reel shot durations and grid stagger (4 beats per bar) (#73); Add funkbox reel activity: find where a screen recording changes, as a frame rect to push in on (#72); Add loop render --target canvas: a Spotify Canvas loop (9:16, 720-1080 px, 3-8 s, MP4) (#75); Time this machine from Claude: loop_gl_info bench_frames, and doctor --bench-seconds (#76)"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 21.43,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "21 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 8,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 8 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 4,
+        "bpm": 76.98,
+        "grid": "detected",
+        "max_offset_ms": 13.9,
+        "within_ms": 14,
+        "ok": true
+      },
+      "say": "every cut lands within 14 ms of the detected beat (4 cuts at 77 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 51.1,
+        "frames": 643,
+        "under": 60
+      },
+      "say": "this video rendered in 51 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 60 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}

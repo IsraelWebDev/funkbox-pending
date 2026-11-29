@@ -1,0 +1,181 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 139,
+      "text": "A Spotify Canvas loop,\nfrom one command.",
+      "complete_frame": 81,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A Spotify Canvas loop,",
+        "from one command."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        139
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "docs",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 145,
+      "last_frame": 280,
+      "text": "--target canvas:\n9:16, a 3-8 second MP4.",
+      "complete_frame": 221,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "--target canvas:",
+        "9:16, a 3-8 second",
+        "MP4."
+      ],
+      "text_exact": true,
+      "frames": [
+        145,
+        280
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "check",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 286,
+      "last_frame": 397,
+      "text": "Checked: last frame\nflows into the first.",
+      "complete_frame": 349,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Checked: last frame",
+        "flows into the first."
+      ],
+      "text_exact": true,
+      "frames": [
+        286,
+        397
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "wrap",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 403,
+      "last_frame": 537,
+      "text": "This Short: made on\n4 CPU cores, no GPU.",
+      "complete_frame": 478,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short: made on",
+        "4 CPU cores, no GPU."
+      ],
+      "text_exact": true,
+      "frames": [
+        403,
+        537
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 538,
+      "last_frame": 642,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 538,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        538,
+        642
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 538,
+      "last_frame": 642,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 538,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        538,
+        642
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 548,
+      "last_frame": 642,
+      "text": "Loops behind your songs.",
+      "complete_frame": 597,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Loops",
+        "behind",
+        "your",
+        "songs."
+      ],
+      "text_exact": true,
+      "frames": [
+        548,
+        642
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 603,
+      "last_frame": 642,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 603,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        603,
+        642
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,167 --> 00:00:04,667
+A Spotify Canvas loop,
+from one command.
+
+2
+00:00:04,833 --> 00:00:09,367
+--target canvas:
+9:16, a 3-8 second MP4.
+
+3
+00:00:09,533 --> 00:00:13,267
+Checked: last frame
+flows into the first.
+
+4
+00:00:13,433 --> 00:00:17,933
+This Short: made on
+4 CPU cores, no GPU.

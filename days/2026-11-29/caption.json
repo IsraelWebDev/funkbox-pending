@@ -1,0 +1,10 @@
+{
+  "youtube": {
+    "title": "A Spotify Canvas loop from one command: 9:16, a 3-8 second MP4, loop-checked (funkbox)",
+    "description": "A Spotify Canvas loop from one command: funkbox loop render --preset lava-lamp --target canvas.\nIt renders 9:16 at 720x1280, keeps the length in Canvas's 3-8 second window, and checks that the last frame flows into the first.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+    "tags": ["spotify canvas", "seamless loop", "music visuals", "shader", "open source", "funkbox"]
+  },
+  "x": {
+    "text": "A Spotify Canvas loop from one command:\n\nfunkbox loop render --preset lava-lamp --target canvas\n\n9:16 at 720x1280, a 3-8 second MP4, checked so the last frame flows into the first. IsraelWebDev/funkbox, free, local.\n\n#SpotifyCanvas #opensource"
+  }
+}

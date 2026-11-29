@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames (11 across 0-21.2 s): 1080x1920 vertical, 21.43 s, captions legible in boxes, nothing cut off, no black frames (blackdetect clean), no glitches, end card readable (headline, sub, URL top and bottom). Shots show today's 720x1280 4 s lava-lamp Canvas loop, the real docs/loops.md lines 41-43 for --target canvas, and the real loop_check block from canvas-lava-lamp.json (status ok, reason seamless). text_audit ok (8 strings exact), lint OK, no voiceover. Claims: --target canvas 9:16 3-8 s MP4 = M-commits #75 and funkbox/loops/targets.py; last frame flows into first = F6 plus the asset's loop_check; 4 CPU cores no GPU = M-machine; free/open source/runs locally = F1/F2; 720x1280 in caption.json matches docs and the asset. No superlatives, competitors, testimonials or invented numbers. Trend (genre): three sources fetched, dated 2026-11-28, 2026-11-05, 2026-11-08 (within 30 days), and they show indie artists making short 9:16 Canvas loops (loop types, abstract motion graphics, a checker); the brief claims no more than that; the video shows funkbox making one; no creator named, no claim of starting the trend, not a sensitive topic. X text 243 chars with no URL; YouTube title 86 chars; spelling clean. Last 14 posts (captions, filler cuts, screen-recording push-in, beat cuts, frame review, doctor --bench): none about Canvas or loops as the product, so the angle is new. No owner_approval needed; nothing I would not want under the owner's name.",
+  "video_sha256": "967f2c5817bd00a05e8c88f2c2b148e33568dfe3be66e11eb46e0a8b3cee0932",
+  "caption_sha256": "5ce3dd4e2dc7a6648cb42dabc3f68adce0da5bef381df448a3dfc17099602b29",
+  "at": "2026-11-29T13:50:52+00:00"
+}

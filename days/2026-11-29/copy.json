@@ -1,0 +1,12 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "A Spotify Canvas loop,\nfrom one command."},
+  "p1": {"text": "--target canvas:\n9:16, a 3-8 second MP4."},
+  "p2": {"text": "Checked: last frame\nflows into the first."},
+  "p3": {"text": "This Short: made on\n4 CPU cores, no GPU."},
+  "end_head": {"text": "Loops behind your songs."},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}

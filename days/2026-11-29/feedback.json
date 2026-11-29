@@ -1,0 +1,11 @@
+{
+  "observation": "Musicians check a Canvas file against Spotify's rules before they upload: velveteen's guide (updated 2026-11-28) has a whole 'Upload Fixes' section on rejected files (outside 3-8 s, not 9:16, too short, audio track present), and audora published a browser 'Spotify Canvas Checker' (updated 2026-11-08) that tests length, 9:16, height and MP4. Neither checks the one thing a loop lives or dies by: whether the last frame flows into the first. Today's run also showed funkbox's own Canvas render is 24 MB for 4 s (48 Mbit/s at 720x1280), with no size reported.",
+  "suggestion": "Add `funkbox loop fits FILE --target canvas` (and an MCP option on the same code): check any existing MP4, made with funkbox or not, against a target's rules (9:16, 720-1080 px short side, 3-8 s, MP4/H.264, no audio track) plus funkbox's seamless-wrap test on the file's last and first frames, and print one pass/fail line per rule with the file size.",
+  "evidence": [
+    "https://www.velveteen.fm/guides/spotify-for-artists/spotify-canvas",
+    "https://audora.music/tools/spotify-canvas-checker/",
+    "https://support.spotify.com/us/artists/article/canvas-guidelines/"
+  ],
+  "effort": "small",
+  "would_enable": "A tip promo: 'Is your Canvas loop seamless? Check it before you upload', run on a real loop file, showing the per-rule report and the wrap check."
+}
