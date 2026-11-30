@@ -6,5 +6,6 @@
   "https://www.designs24hr.com/fix-text-in-a-chatgpt-image/"
  ],
  "effort": "small",
- "would_enable": "A 'typo fixed in one command' promo: lift and retype a picture's words with the starter poster already matching, no fit step."
+ "would_enable": "A 'typo fixed in one command' promo: lift and retype a picture's words with the starter poster already matching, no fit step.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/88"
 }
