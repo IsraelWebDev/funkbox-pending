@@ -1,0 +1,10 @@
+{
+ "observation": "Creators fixing misspelled lettering in AI images want the corrected words to look like the ones they replace: Ideogram's 2026-11-15 guide warns its Layerize Text can change spelling and says to check the extracted words, and a 2026-11-29 ChatGPT-image guide says to stop re-prompting and move the words to a real text layer when edits drift. In today's run funkbox's lift worked (three lines found, letters painted out in a few seconds), but its starter poster set the all-caps lines at roughly half their size (title 0.032 of the height where the original was 0.06; sizes come from 0.75 x the box height, which assumes the box holds ascenders and descenders), so poster fit needed two runs and about 100 previews to bring the words back to size (86.7 -> 99.1).",
+ "suggestion": "In image_trace's starter poster (funkbox/stills/trace.py), size each lifted line from the font's real ink box for the given words instead of a fixed 0.75 x box height: measure the words in the chosen font at a reference size and scale so their ink height (cap height for all-caps lines) and width fit the lifted box. The live text then starts at the original's size and poster fit only fine-tunes.",
+ "evidence": [
+  "https://ideogram.ai/blog/fix-misspelled-words-ai-image/",
+  "https://www.designs24hr.com/fix-text-in-a-chatgpt-image/"
+ ],
+ "effort": "small",
+ "would_enable": "A 'typo fixed in one command' promo: lift and retype a picture's words with the starter poster already matching, no fit step."
+}

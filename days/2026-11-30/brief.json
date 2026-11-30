@@ -1,0 +1,58 @@
+{
+ "date": "2026-11-30",
+ "format": "trend-reaction",
+ "selling_point": "S9",
+ "candidates": [
+  "trend-reaction + S9 + 'A typo baked into the picture?': creators fixing misspelled lettering in images by moving the words onto real text layers; funkbox lifts lettering out of a flat picture and sets it back as live, audited text (CHOSEN)",
+  "myth-vs-fact + S3 + 'Claude can't edit a video on its own': MCP video-editing guides say Claude needs an editor connected over MCP; funkbox is that, 58 tools (passed: the guides are older than 30 days and S3 was the 11-13 how-to's topic)",
+  "feature-spotlight + S5 + 'Cyber Monday ad, every size': one sale ad rendered in 9:16, 16:9, 1:1, 4:5 (passed: too close to the 11-19 four-sizes how-to)",
+  "owner seed sd-0003 + S2 + 'No NVIDIA card? funkbox needs OpenGL 3.3' (passed: S2 was used 2026-11-28, inside the 4-day rule; seed left unused for a later day)"
+ ],
+ "trend": {
+  "summary": "Guides published this month show creators fixing misspelled lettering in images without redrawing the picture: keep the artwork, and move the words onto a real, editable text layer (Ideogram's Layerize Text guide; a ChatGPT-image text-fix guide that says to switch to a real text layer when repeated edits drift).",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video shows funkbox doing it: a flat picture whose lettering is baked into the pixels with a misspelled word (NIGTH MARKET; the picture itself is a funkbox poster flattened to a PNG, standing in for any picture with a typo), funkbox image trace --lift-text taking the three lines of lettering out and tracing the artwork without them (shot 2: that traced SVG artwork rendered alone, no letters), and the corrected words set back on top as live text layers in a poster, placed with poster fit (99.1/100 against the original by poster_compare), whose text audit checks every word exactly (shots 3-4).",
+  "sources": [
+   {
+    "title": "How to Fix Misspelled Words in an AI Image Using Ideogram",
+    "url": "https://ideogram.ai/blog/fix-misspelled-words-ai-image/",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "Fix Text in a ChatGPT Image Without Changing the Rest",
+    "url": "https://www.designs24hr.com/fix-text-in-a-chatgpt-image/",
+    "date": "2026-11-29"
+   }
+  ]
+ },
+ "angle": "Ride the 'fix the typo, keep the picture' genre with a real before/after made by funkbox: a flat picture with NIGTH MARKET baked into its pixels; funkbox's image trace lifts the lettering out (the bare artwork is shown), and the words come back as live text, spelled NIGHT, which the text audit checks letter for letter.",
+ "hook": "A typo baked into the picture?",
+ "novelty": "No post has shown lettering being taken OUT of a picture: earlier poster posts (11-20 badge) set new text; this one repairs a flat picture's baked-in words, and shows the bare artwork in between.",
+ "claims": [
+  {
+   "text": "funkbox lifts the lettering out (of a flat picture)",
+   "fact": "F24"
+  },
+  {
+   "text": "The words go back on top as live text",
+   "fact": "F24"
+  },
+  {
+   "text": "Retyped, and checked letter for letter (by the text audit)",
+   "fact": "F24"
+  },
+  {
+   "text": "Free, open source, runs locally",
+   "fact": "F1"
+  },
+  {
+   "text": "runs locally: no cloud, no accounts",
+   "fact": "F2"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

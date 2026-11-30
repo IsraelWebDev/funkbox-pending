@@ -1,0 +1,181 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 6,
+      "last_frame": 112,
+      "text": "A typo baked\ninto the picture?",
+      "complete_frame": 66,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A typo baked",
+        "into the picture?"
+      ],
+      "text_exact": true,
+      "frames": [
+        6,
+        112
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "lifted",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 118,
+      "last_frame": 202,
+      "text": "funkbox lifts the\nlettering out",
+      "complete_frame": 166,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox lifts the",
+        "lettering out"
+      ],
+      "text_exact": true,
+      "frames": [
+        118,
+        202
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "live",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 208,
+      "last_frame": 314,
+      "text": "The words go back\non top as live text",
+      "complete_frame": 268,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The words go back",
+        "on top as live text"
+      ],
+      "text_exact": true,
+      "frames": [
+        208,
+        314
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "close",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 320,
+      "last_frame": 427,
+      "text": "Retyped, and checked\nletter for letter",
+      "complete_frame": 381,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Retyped, and",
+        "checked",
+        "letter for letter"
+      ],
+      "text_exact": true,
+      "frames": [
+        320,
+        427
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 428,
+      "last_frame": 532,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 428,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        428,
+        532
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 428,
+      "last_frame": 532,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 428,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        428,
+        532
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 438,
+      "last_frame": 532,
+      "text": "Fix the words.\nKeep the art.",
+      "complete_frame": 496,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Fix the",
+        "words.",
+        "Keep",
+        "the art."
+      ],
+      "text_exact": true,
+      "frames": [
+        438,
+        532
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 502,
+      "last_frame": 532,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 502,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        502,
+        532
+      ]
+    }
+  ]
+}

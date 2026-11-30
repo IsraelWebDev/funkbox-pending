@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "A typo baked into the picture? funkbox lifts the lettering out and retypes it as live text",
+  "description": "A typo baked into the picture? Keep the art, fix the words.\nfunkbox's image trace lifts the lettering out of a flat picture, and the words go back on top as live text that the text audit checks letter for letter.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "typography",
+   "poster design",
+   "AI images",
+   "text layers",
+   "open source",
+   "local AI",
+   "design tools"
+  ]
+ },
+ "x": {
+  "text": "A typo baked into the picture?\n\nIn IsraelWebDev/funkbox, image trace lifts the lettering out of a flat picture. The words go back on top as live text, checked letter for letter by the text audit.\n\nFree, open source, runs locally. #typography #opensource"
+ }
+}

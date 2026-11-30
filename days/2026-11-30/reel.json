@@ -1,0 +1,136 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "from": "assets/key.png",
+  "primary": "#e0245e",
+  "secondary": "#12141c",
+  "text": "#ffffff"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "assets/music.mp3",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -10
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "image": "assets/lift/typo.png"
+   },
+   "duration": "beats:5",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.05,
+     0.03,
+     0.9,
+     0.9
+    ],
+    "at": [
+     0.0,
+     1.0
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "auto-box",
+    "reveal": "typewriter",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "lifted",
+   "source": {
+    "image": "assets/lift/art.png"
+   },
+   "duration": "beats:4",
+   "transition_in": "auto",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "p1",
+    "style": "auto-box",
+    "reveal": "typewriter",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "live",
+   "source": {
+    "image": "assets/lift/fixed.png"
+   },
+   "duration": "beats:5",
+   "transition_in": "auto",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "p2",
+    "style": "auto-box",
+    "reveal": "typewriter",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "close",
+   "source": {
+    "image": "assets/lift/fixed.png"
+   },
+   "duration": "beats:5",
+   "transition_in": "auto",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.05,
+     0.03,
+     0.9,
+     0.9
+    ],
+    "at": [
+     0.0,
+     0.9
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "p3",
+    "style": "auto-box",
+    "reveal": "typewriter",
+    "anchor": "bottom"
+   }
+  }
+ ],
+ "end_card": {
+  "template": "brand-split",
+  "duration": 3.5,
+  "audio": "keep",
+  "copy": {
+   "headline": "end_head",
+   "sub": "end_sub",
+   "url": "url"
+  },
+  "headline_reveal": "typewriter"
+ }
+}

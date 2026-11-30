@@ -1,0 +1,74 @@
+{
+  "day": "2026-11-30",
+  "measured_at": "2026-11-30T13:53:22Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 58,
+      "say": "Claude drives it through 58 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 12,
+      "say": "12 shader effects to layer"
+    },
+    "M-commits": {
+      "value": [
+        "cc6bfb0 Docs: u2netp in the notices and install text, size and neural cut-out limits (#87)",
+        "348bfb0 Opt-in neural cut-out: remove_background {neural} and reel cutout --neural (u2netp) (#86)",
+        "bb061a1 loop render: --blur N motion blur, --webm and --apng output (#85)",
+        "cd59e6b Add funkbox loop fits: check a finished video file against a --target and its seam (#84)",
+        "062be6d E3: opt-in Kokoro voice without a GPL package (gruut) (#83)"
+      ],
+      "say": "changes since the last promo: Docs: u2netp in the notices and install text, size and neural cut-out limits (#87); Opt-in neural cut-out: remove_background {neural} and reel cutout --neural (u2netp) (#86); loop render: --blur N motion blur, --webm and --apng output (#85); Add funkbox loop fits: check a finished video file against a --target and its seam (#84); E3: opt-in Kokoro voice without a GPL package (gruut) (#83)"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 17.77,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "18 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 8,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 8 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 4,
+        "bpm": 79.98,
+        "grid": "detected",
+        "max_offset_ms": 12.9,
+        "within_ms": 13,
+        "ok": true
+      },
+      "say": "every cut lands within 13 ms of the detected beat (4 cuts at 80 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 30.9,
+        "frames": 533,
+        "under": 40
+      },
+      "say": "this video rendered in 31 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 40 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}
