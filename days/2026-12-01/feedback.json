@@ -7,5 +7,6 @@
   "https://lumalabs.ai/news/new-luma-mcp"
  ],
  "effort": "medium",
- "would_enable": "A how-to: 'Claude cuts the Short in funkbox, you finish it in Resolve: 3 steps', showing the exported .fcpxml and .srt."
+ "would_enable": "A how-to: 'Claude cuts the Short in funkbox, you finish it in Resolve: 3 steps', showing the exported .fcpxml and .srt.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/89"
 }
