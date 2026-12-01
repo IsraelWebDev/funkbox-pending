@@ -1,0 +1,11 @@
+{
+ "observation": "Agent-driven video editors released this autumn hand the agent's cut back to a human editor's tool: MakeMyClip exports an FCPXML 1.10 project for Final Cut Pro and DaVinci Resolve, and Final Cut 7 XML for Premiere; CutVoke exchanges flat timelines as FCPXML 1.10, OpenTimelineIO or CMX 3600 EDL. Creators want to finish what the agent cut in the editor they already use. funkbox reels only come out as rendered MP4s.",
+ "suggestion": "Add `funkbox reel export-timeline <reel.json> --format fcpxml`: write the reel's resolved timeline (each shot's source file, trim and beat-snapped duration, in order, plus the music bed) as an FCPXML 1.10 project, with the approved captions as a sidecar .srt timed to their shots. Flat cuts only; framing, transitions and caption styles stay render-only and are listed as not carried over.",
+ "evidence": [
+  "https://github.com/MakeMyClip/editor",
+  "https://github.com/frankShan001/CutVoke",
+  "https://lumalabs.ai/news/new-luma-mcp"
+ ],
+ "effort": "medium",
+ "would_enable": "A how-to: 'Claude cuts the Short in funkbox, you finish it in Resolve: 3 steps', showing the exported .fcpxml and .srt."
+}

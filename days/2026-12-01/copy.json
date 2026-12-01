@@ -1,0 +1,26 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "What Claude calls\nto make a video"
+  },
+  "p1": {
+   "text": "One MCP server,\n58 tools"
+  },
+  "p2": {
+   "text": "A loop: list, sheet,\npreview, render"
+  },
+  "p3": {
+   "text": "loop_render:\na seamless MP4 loop"
+  },
+  "end_head": {
+   "text": "Works with Claude"
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

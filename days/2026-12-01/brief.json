@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-01",
+ "format": "feature-spotlight",
+ "selling_point": "S3",
+ "candidates": [
+  "feature-spotlight S3 | 'What Claude calls to make a video' | the real tool table and loop tool chain from the funk-studio skill, riding the wave of agent-operated MCP video editors (chosen)",
+  "tip S10 | 'A product still from one sentence, on a laptop' | FastSD stills with no NVIDIA card (passed: S10 has less fresh trend backing today, and the seed sd-0003 NVIDIA angle is S2, used 11-28)",
+  "behind-the-scenes S4 | 'Every caption in this Short, checked byte for byte' | the text audit count (passed: S4 ran twice in the last 14 days)",
+  "how-to S7 | 'A Short that speaks: 3 steps' | local voiceover ducking music (passed: how-to ran 11-28 and S7 11-26)"
+ ],
+ "trend": {
+  "summary": "AI agents now operate video tools over MCP: Luma launched an MCP connector that runs its video and image workflows inside Claude and ChatGPT (Nov 3), and open-source editors such as MakeMyClip (v0.6.0, November 2026, commits through Dec 1) let Claude Code and other MCP clients cut and caption video on a timeline.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video shows funkbox's own version of this: the real tool table Claude reads from skills/funk-studio/SKILL.md (one MCP server, 58 tools), the loop tool chain loop_list -> loop_sheet -> loop_preview -> loop_render from the same file, then a seamless shader loop funkbox rendered today, as loop_render produces.",
+  "sources": [
+   {
+    "title": "Connect Luma to ChatGPT and Claude (Luma MCP)",
+    "url": "https://lumalabs.ai/news/new-luma-mcp",
+    "date": "2026-11-03"
+   },
+   {
+    "title": "MakeMyClip editor: open-source AI video editor for Claude Code and any MCP client",
+    "url": "https://github.com/MakeMyClip/editor",
+    "date": "2026-12-01"
+   }
+  ]
+ },
+ "angle": "Agent-driven video is a genre now; funkbox shows what the agent actually calls: one local MCP server, 58 tools, and the four-call path to a seamless loop, all on screen from a real file.",
+ "hook": "What Claude calls to make a video",
+ "novelty": "No post in the last 14 days was about the MCP side (S3); none showed the skill file's tool table or a concrete tool-call chain. The 58-tool count is new on screen.",
+ "claims": [
+  {
+   "text": "Claude drives funkbox over MCP (What Claude calls to make a video; Works with Claude)",
+   "fact": "F4"
+  },
+  {
+   "text": "One MCP server, 58 tools",
+   "fact": "M-tools"
+  },
+  {
+   "text": "A loop: list, sheet, preview, render (loop_list, loop_sheet, loop_preview, loop_render, shown from skills/funk-studio/SKILL.md)",
+   "fact": "F4"
+  },
+  {
+   "text": "loop_render: a seamless MP4 loop",
+   "fact": "F6"
+  },
+  {
+   "text": "Every tool also has a command line",
+   "fact": "F4"
+  },
+  {
+   "text": "Free, open source",
+   "fact": "F1"
+  },
+  {
+   "text": "Runs locally, no API keys",
+   "fact": "F2"
+  }
+ ]
+}

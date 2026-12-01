@@ -1,0 +1,45 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 115.99,
+  "grid": "detected",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 12.3,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "tools",
+      "frame": 93,
+      "time_s": 3.1,
+      "beat_s": 3.1073,
+      "offset_ms": -7.3,
+      "ok": true
+    },
+    {
+      "cut": "chain",
+      "frame": 217,
+      "time_s": 7.2333,
+      "beat_s": 7.2456,
+      "offset_ms": -12.3,
+      "ok": true
+    },
+    {
+      "cut": "loop",
+      "frame": 326,
+      "time_s": 10.8667,
+      "beat_s": 10.8666,
+      "offset_ms": 0.1,
+      "ok": true
+    },
+    {
+      "cut": "end_card",
+      "frame": 450,
+      "time_s": 15.0,
+      "beat_s": 15.0049,
+      "offset_ms": -4.9,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "What Claude calls to make a video: one MCP server, 58 tools (funkbox)",
+  "description": "What Claude calls to make a video: one MCP server, 58 tools.\nA seamless loop is four calls: loop_list, loop_sheet, loop_preview, loop_render. Every tool also has a command line.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "Claude",
+   "MCP",
+   "Claude Code",
+   "shader loop",
+   "open source",
+   "local video",
+   "AI video"
+  ]
+ },
+ "x": {
+  "text": "What Claude calls to make a video in IsraelWebDev/funkbox: one MCP server, 58 tools.\n\nA seamless loop is four calls: loop_list, loop_sheet, loop_preview, loop_render. Every tool also has a command line. Free, runs locally.\n\n#ClaudeCode #MCP"
+ }
+}

@@ -1,0 +1,180 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 92,
+      "text": "What Claude calls\nto make a video",
+      "complete_frame": 55,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "What Claude calls",
+        "to make a video"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        92
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "tools",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 99,
+      "last_frame": 216,
+      "text": "One MCP server,\n58 tools",
+      "complete_frame": 148,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One MCP server,",
+        "58 tools"
+      ],
+      "text_exact": true,
+      "frames": [
+        99,
+        216
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "chain",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 222,
+      "last_frame": 325,
+      "text": "A loop: list, sheet,\npreview, render",
+      "complete_frame": 280,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A loop: list, sheet,",
+        "preview, render"
+      ],
+      "text_exact": true,
+      "frames": [
+        222,
+        325
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "loop",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 332,
+      "last_frame": 449,
+      "text": "loop_render:\na seamless MP4 loop",
+      "complete_frame": 398,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "loop_render:",
+        "a seamless MP4",
+        "loop"
+      ],
+      "text_exact": true,
+      "frames": [
+        332,
+        449
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 450,
+      "last_frame": 554,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 450,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        450,
+        554
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 450,
+      "last_frame": 554,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 450,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        450,
+        554
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 460,
+      "last_frame": 554,
+      "text": "Works with Claude",
+      "complete_frame": 494,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Works",
+        "with",
+        "Claude"
+      ],
+      "text_exact": true,
+      "frames": [
+        460,
+        554
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 500,
+      "last_frame": 554,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 500,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        500,
+        554
+      ]
+    }
+  ]
+}

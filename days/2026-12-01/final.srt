@@ -1,0 +1,19 @@
+1
+00:00:00,167 --> 00:00:03,100
+What Claude calls
+to make a video
+
+2
+00:00:03,300 --> 00:00:07,233
+One MCP server,
+58 tools
+
+3
+00:00:07,400 --> 00:00:10,867
+A loop: list, sheet,
+preview, render
+
+4
+00:00:11,067 --> 00:00:15,000
+loop_render:
+a seamless MP4 loop
