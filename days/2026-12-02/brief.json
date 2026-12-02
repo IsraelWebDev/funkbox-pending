@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-02",
+ "format": "how-to",
+ "selling_point": "S11",
+ "candidates": [
+  "how-to + S11 + 'Finish this Short in your editor: 3 steps': run the new reel export-timeline on this very Short and show its real .fcpxml and .srt (chosen: new this week, the proof is this video's own export, and it repeats the numbered 3-step how-to the owner's notes want tested on a new topic)",
+  "myth-vs-fact + S1 + 'AI video doesn't have to bill by the second': free, no accounts, no credits, riding this month's per-second-priced video model launches (passed: it leans on another product's price, which FACTS.md rules out, and it is commentary, not a demo)",
+  "use-case + S10 + 'A holiday ornament still from a laptop': FastSD stills riding the AI Christmas-ornament genre (passed: the genre sources found are from December 2025, older than 30 days, and FastSD is not installed on this runner to make a fresh one)",
+  "tip + S4 + 'Your subtitles file, byte for byte': the .srt export carries the approved copy (passed as its own post: S4 was used 2026-11-22; folded into the chosen how-to as step 3's proof)"
+ ],
+ "trend": null,
+ "angle": "AI editing tools now hand off rough cuts as editable timelines; funkbox's new reel export-timeline does that for a funkbox Short. This Short exports itself: three steps, and the cards show its real FCPXML spine and .srt.",
+ "hook": "Finish this Short in your editor: 3 steps",
+ "novelty": "First post about the timeline export (merged today, PR #89); no earlier promo showed funkbox handing a cut to another editor, and the cards are this very Short's own exported files.",
+ "claims": [
+  {"text": "funkbox reel export-timeline gives the cut as FCPXML 1.10 plus an .srt file", "fact": "M-commits"},
+  {"text": "The .srt holds this Short's approved captions", "fact": "M-commits"},
+  {"text": "Make a Short from a shot list (9:16 ad from one edit)", "fact": "F9"},
+  {"text": "This Short was made with funkbox", "fact": "F18"},
+  {"text": "Free, open source", "fact": "F1"},
+  {"text": "Runs locally", "fact": "F2"}
+ ]
+}

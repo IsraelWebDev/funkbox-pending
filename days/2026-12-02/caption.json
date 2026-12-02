@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "Finish a funkbox Short in your own editor: export the cut as FCPXML 1.10 plus an .srt, in 3 steps",
+  "description": "Finish this Short in your editor: 3 steps.\n1. Make a Short from a shot list. 2. Run funkbox reel export-timeline. 3. Get the cut as FCPXML 1.10 plus an .srt file holding the approved captions. The cards in this video are this Short's own export.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "FCPXML",
+   "srt subtitles",
+   "export timeline",
+   "video editing",
+   "open source",
+   "local video",
+   "shorts"
+  ]
+ },
+ "x": {
+  "text": "Finish this Short in your own editor, 3 steps:\n\n1. Make it from a shot list in IsraelWebDev/funkbox\n2. Run: funkbox reel export-timeline\n3. Get the cut as FCPXML 1.10 plus an .srt of the approved captions\n\nThe cards: this Short's own export.\n\n#opensource"
+ }
+}

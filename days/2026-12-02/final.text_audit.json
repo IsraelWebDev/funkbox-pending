@@ -1,0 +1,204 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 86,
+      "text": "Finish this Short\nin your editor: 3 steps",
+      "complete_frame": 51,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Finish this Short",
+        "in your editor: 3 steps"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        86
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "make",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 92,
+      "last_frame": 191,
+      "text": "1. Make a Short\nfrom a shot list.",
+      "complete_frame": 148,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. Make a Short",
+        "from a shot list."
+      ],
+      "text_exact": true,
+      "frames": [
+        92,
+        191
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "run",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 197,
+      "last_frame": 296,
+      "text": "2. Run:\nfunkbox reel\nexport-timeline",
+      "complete_frame": 253,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. Run:",
+        "funkbox reel",
+        "export-timeline"
+      ],
+      "text_exact": true,
+      "frames": [
+        197,
+        296
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "fcpxml",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 302,
+      "last_frame": 401,
+      "text": "3. Get the cut as FCPXML 1.10\nplus an .srt file.",
+      "complete_frame": 358,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. Get the cut as",
+        "FCPXML 1.10",
+        "plus an .srt file."
+      ],
+      "text_exact": true,
+      "frames": [
+        302,
+        401
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "srt",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 407,
+      "last_frame": 506,
+      "text": "The .srt holds this\nShort's approved captions.",
+      "complete_frame": 463,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The .srt holds this",
+        "Short's approved",
+        "captions."
+      ],
+      "text_exact": true,
+      "frames": [
+        407,
+        506
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 507,
+      "last_frame": 611,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 507,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        507,
+        611
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 507,
+      "last_frame": 611,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 507,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        507,
+        611
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 517,
+      "last_frame": 611,
+      "text": "Your cut, your editor.",
+      "complete_frame": 562,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Your",
+        "cut,",
+        "your",
+        "editor."
+      ],
+      "text_exact": true,
+      "frames": [
+        517,
+        611
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 568,
+      "last_frame": 611,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 568,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        568,
+        611
+      ]
+    }
+  ]
+}

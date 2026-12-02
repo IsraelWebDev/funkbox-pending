@@ -1,0 +1,53 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 103.0,
+  "grid": "detected",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 14.8,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "make",
+      "frame": 87,
+      "time_s": 2.9,
+      "beat_s": 2.9148,
+      "offset_ms": -14.8,
+      "ok": true
+    },
+    {
+      "cut": "run",
+      "frame": 192,
+      "time_s": 6.4,
+      "beat_s": 6.41,
+      "offset_ms": -10.0,
+      "ok": true
+    },
+    {
+      "cut": "fcpxml",
+      "frame": 297,
+      "time_s": 9.9,
+      "beat_s": 9.9051,
+      "offset_ms": -5.1,
+      "ok": true
+    },
+    {
+      "cut": "srt",
+      "frame": 402,
+      "time_s": 13.4,
+      "beat_s": 13.4003,
+      "offset_ms": -0.3,
+      "ok": true
+    },
+    {
+      "cut": "end_card",
+      "frame": 507,
+      "time_s": 16.9,
+      "beat_s": 16.8954,
+      "offset_ms": 4.6,
+      "ok": true
+    }
+  ]
+}

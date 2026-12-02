@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Finish this Short\nin your editor: 3 steps"
+  },
+  "p1": {
+   "text": "1. Make a Short\nfrom a shot list."
+  },
+  "p2": {
+   "text": "2. Run:\nfunkbox reel\nexport-timeline"
+  },
+  "p3": {
+   "text": "3. Get the cut as FCPXML 1.10\nplus an .srt file."
+  },
+  "p4": {
+   "text": "The .srt holds this\nShort's approved captions."
+  },
+  "end_head": {
+   "text": "Your cut, your editor."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "observation": "AI editing tools now hand their rough cut to a desktop editor as an editable timeline instead of a flat MP4: invideo's agent exports the base cut as a Premiere / Final Cut / Resolve project with media linked, Eddie AI's Night Shift delivers an overnight rough cut for the same three editors, and Descript exports FCPXML. Editors keep the AI's decisions and finish by hand. funkbox's new reel export-timeline does this, but running it on today's promo printed 'run: frame motion not carried over': the push-ins, funkbox's signature move on screen recordings and code cards, arrive as static full frames.",
+ "suggestion": "Carry `frame` push-ins into the FCPXML: write each framed shot's window as an adjust-transform (scale and position) with keyframes at the shot's `at` start and end, so the push-in plays in the editor and stays adjustable there. Keep the 'not carried over' note for keyed (`keys`) and eased motion the export cannot match exactly, and for kenburns and parallax.",
+ "evidence": [
+  "https://invideo.io/blog/how-to-create-a-rough-cut-with-ai-guide/",
+  "https://nofilmschool.com/reimagining-post-ai-powered-rough-cuts-editing-overnight",
+  "https://help.descript.com/export-and-share/timeline-exports.md",
+  "https://invideo.io/editor/save-and-export/"
+ ],
+ "effort": "medium",
+ "would_enable": "A tip: 'Your push-in survives the handoff': the same shot moving in funkbox's render and in the exported timeline, side by side."
+}

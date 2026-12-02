@@ -1,0 +1,25 @@
+1
+00:00:00,167 --> 00:00:02,900
+Finish this Short
+in your editor: 3 steps
+
+2
+00:00:03,067 --> 00:00:06,400
+1. Make a Short
+from a shot list.
+
+3
+00:00:06,567 --> 00:00:09,900
+2. Run:
+funkbox reel
+export-timeline
+
+4
+00:00:10,067 --> 00:00:13,400
+3. Get the cut as FCPXML 1.10
+plus an .srt file.
+
+5
+00:00:13,567 --> 00:00:16,900
+The .srt holds this
+Short's approved captions.
