@@ -8,5 +8,6 @@
   "https://invideo.io/editor/save-and-export/"
  ],
  "effort": "medium",
- "would_enable": "A tip: 'Your push-in survives the handoff': the same shot moving in funkbox's render and in the exported timeline, side by side."
+ "would_enable": "A tip: 'Your push-in survives the handoff': the same shot moving in funkbox's render and in the exported timeline, side by side.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/90"
 }
