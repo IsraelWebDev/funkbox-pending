@@ -7,5 +7,6 @@
   "https://vmake.ai/ai-video-resizer"
  ],
  "effort": "small",
- "would_enable": "A promo that takes one wide screen recording to 9:16, 1:1 and 4:5 with the crop following the action, with no hand-measured focus point in the shot list."
+ "would_enable": "A promo that takes one wide screen recording to 9:16, 1:1 and 4:5 with the crop following the action, with no hand-measured focus point in the shot list.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/93"
 }
