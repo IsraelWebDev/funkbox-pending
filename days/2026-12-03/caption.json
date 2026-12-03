@@ -1,0 +1,10 @@
+{
+ "youtube": {
+  "title": "One edit, four feed sizes: the same ad rendered at 9:16, 1:1, 4:5 and 16:9 with funkbox",
+  "description": "One edit. Four feed sizes.\nOne shot list in funkbox renders the same ad at 9:16, 1:1, 4:5 and 16:9. The grid in this Short shows all four renders of one small clip.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["funkbox", "aspect ratio", "vertical video", "video ads", "open source", "local video", "shorts", "video editing"]
+ },
+ "x": {
+  "text": "One edit. Four feed sizes.\n\nOne shot list in IsraelWebDev/funkbox renders the same ad at 9:16, 1:1, 4:5 and 16:9. The grid in this video: all four renders of one clip.\n\nFree, open source, runs locally. #opensource #videoediting"
+ }
+}

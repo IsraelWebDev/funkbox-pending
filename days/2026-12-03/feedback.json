@@ -1,0 +1,11 @@
+{
+ "observation": "Holiday-season ad guides tell sellers to make each vertical version on purpose instead of centre-cropping a wide one (BuzzVideo's Black Friday playbook, verified 2026-11-27), and the reframing tools creators compare all sell the same thing: the crop follows the subject when the aspect ratio changes (OpusClip AI Reframe, Vmake's resizer). In funkbox a reel can declare 9:16, 1:1, 4:5 and 16:9 in one edit, but a video source is centre-cropped unless someone measures `reel activity` by hand and pastes a `focus` point per shot.",
+ "suggestion": "Let a video source say \"focus\": \"auto\": when the reel loads, funkbox runs the existing `reel activity` detection over the shot's trim and uses the centre of the region that changes as the crop centre, in every declared format. Validate reports the focus it found, so the number is still visible and can be pinned.",
+ "evidence": [
+  "https://buzzvideo.ai/blog/black-friday-video-ads",
+  "https://www.opus.pro/tools/change-video-aspect-ratio",
+  "https://vmake.ai/ai-video-resizer"
+ ],
+ "effort": "small",
+ "would_enable": "A promo that takes one wide screen recording to 9:16, 1:1 and 4:5 with the crop following the action, with no hand-measured focus point in the shot list."
+}

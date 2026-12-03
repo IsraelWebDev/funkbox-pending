@@ -1,0 +1,261 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 6,
+      "last_frame": 95,
+      "text": "One edit.\nFour feed sizes.",
+      "complete_frame": 56,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One edit.",
+        "Four feed sizes."
+      ],
+      "text_exact": true,
+      "frames": [
+        6,
+        95
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "demo",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 102,
+      "last_frame": 210,
+      "text": "Ads in 9:16, 16:9,\n1:1 and 4:5",
+      "complete_frame": 163,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Ads in 9:16, 16:9,",
+        "1:1 and 4:5"
+      ],
+      "text_exact": true,
+      "frames": [
+        102,
+        210
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "grid",
+      "slot": "grid_label",
+      "instance": "0",
+      "copy_id": "l916",
+      "first_frame": 212,
+      "last_frame": 363,
+      "text": "9:16",
+      "complete_frame": 212,
+      "opaque_frame": 219,
+      "drawn_lines": [
+        "9:16"
+      ],
+      "text_exact": true,
+      "frames": [
+        212,
+        363
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "grid",
+      "slot": "grid_label",
+      "instance": "1",
+      "copy_id": "l11",
+      "first_frame": 231,
+      "last_frame": 363,
+      "text": "1:1",
+      "complete_frame": 231,
+      "opaque_frame": 238,
+      "drawn_lines": [
+        "1:1"
+      ],
+      "text_exact": true,
+      "frames": [
+        231,
+        363
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "grid",
+      "slot": "grid_label",
+      "instance": "2",
+      "copy_id": "l45",
+      "first_frame": 250,
+      "last_frame": 363,
+      "text": "4:5",
+      "complete_frame": 250,
+      "opaque_frame": 257,
+      "drawn_lines": [
+        "4:5"
+      ],
+      "text_exact": true,
+      "frames": [
+        250,
+        363
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "grid",
+      "slot": "grid_label",
+      "instance": "3",
+      "copy_id": "l169",
+      "first_frame": 269,
+      "last_frame": 363,
+      "text": "16:9",
+      "complete_frame": 269,
+      "opaque_frame": 276,
+      "drawn_lines": [
+        "16:9"
+      ],
+      "text_exact": true,
+      "frames": [
+        269,
+        363
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "wide",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 369,
+      "last_frame": 478,
+      "text": "The same edit,\nrendered four times.",
+      "complete_frame": 431,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The same edit,",
+        "rendered four times."
+      ],
+      "text_exact": true,
+      "frames": [
+        369,
+        478
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "made",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 484,
+      "last_frame": 574,
+      "text": "This Short too:\nmade with funkbox.",
+      "complete_frame": 535,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short too:",
+        "made with funkbox."
+      ],
+      "text_exact": true,
+      "frames": [
+        484,
+        574
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 575,
+      "last_frame": 679,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 575,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        575,
+        679
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 575,
+      "last_frame": 679,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 575,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        575,
+        679
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 585,
+      "last_frame": 679,
+      "text": "Cut once.\nPost four sizes.",
+      "complete_frame": 639,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Cut",
+        "once.",
+        "Post",
+        "four",
+        "sizes."
+      ],
+      "text_exact": true,
+      "frames": [
+        585,
+        679
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 645,
+      "last_frame": 679,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 645,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        645,
+        679
+      ]
+    }
+  ]
+}

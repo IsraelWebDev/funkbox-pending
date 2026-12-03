@@ -1,0 +1,166 @@
+{
+  "version": 3,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_area": "reels"
+  },
+  "brand": {
+    "from": "assets/key.png",
+    "primary": "#e0245e",
+    "secondary": "#12141c",
+    "text": "#ffffff"
+  },
+  "copy": "copy.json",
+  "audio": {
+    "music": "assets/music.mp3",
+    "snap_cuts_to_beats": true,
+    "voiceover": false,
+    "music_gain_db": -10
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "source": {
+        "video": "assets/loop-liquid-disco.mp4",
+        "loop": true
+      },
+      "duration": "beats:5",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "hook",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "auto"
+      }
+    },
+    {
+      "id": "demo",
+      "source": {
+        "video": "assets/demo-ad.mp4",
+        "trim": [
+          3.5,
+          5.55
+        ],
+        "speed": 0.55
+      },
+      "duration": "beats:6",
+      "transition_in": "auto",
+      "motion": {
+        "type": "frame",
+        "from": [
+          0.25,
+          0.3,
+          0.7,
+          0.7
+        ],
+        "to": [
+          0.38,
+          0.42,
+          0.55,
+          0.55
+        ],
+        "at": [
+          0.05,
+          0.9
+        ],
+        "ease": "out"
+      },
+      "caption": {
+        "copy_id": "p1",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "grid",
+      "duration": "beats:8",
+      "transition_in": "auto",
+      "source": {
+        "pad": "#12141c",
+        "grid": {
+          "cols": 2,
+          "rows": 2,
+          "gap": 0.02,
+          "reveal": "sequence",
+          "stagger": "beats:1",
+          "ease": "out",
+          "cells": [
+            {
+              "video": "assets/fourway/sale-9x16.mp4",
+              "fit": "contain",
+              "label": "l916"
+            },
+            {
+              "video": "assets/fourway/sale-1x1.mp4",
+              "fit": "contain",
+              "label": "l11"
+            },
+            {
+              "video": "assets/fourway/sale-4x5.mp4",
+              "fit": "contain",
+              "label": "l45"
+            },
+            {
+              "video": "assets/fourway/sale-16x9.mp4",
+              "fit": "contain",
+              "label": "l169"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wide",
+      "source": {
+        "video": "assets/fourway/sale-16x9.mp4",
+        "fit": "contain",
+        "pad": "#12141c"
+      },
+      "duration": "beats:6",
+      "transition_in": "auto",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "p3",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "made",
+      "source": {
+        "video": "assets/loop-acid-plasma.mp4",
+        "loop": true
+      },
+      "duration": "beats:5",
+      "transition_in": "auto",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "p4",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "auto"
+      }
+    }
+  ],
+  "end_card": {
+    "template": "brand-split",
+    "duration": 3.5,
+    "audio": "keep",
+    "copy": {
+      "headline": "end_head",
+      "sub": "end_sub",
+      "url": "url"
+    },
+    "headline_reveal": "typewriter"
+  }
+}

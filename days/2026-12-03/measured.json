@@ -1,0 +1,71 @@
+{
+  "day": "2026-12-03",
+  "measured_at": "2026-12-03T13:53:26Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 58,
+      "say": "Claude drives it through 58 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 12,
+      "say": "12 shader effects to layer"
+    },
+    "M-commits": {
+      "value": [
+        "520b3bd Release 4.5.0: version bump and release notes (#92)",
+        "900b942 README: standard structure, current features, hosted version (#91)"
+      ],
+      "say": "changes since the last promo: Release 4.5.0: version bump and release notes (#92); README: standard structure, current features, hosted version (#91)"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 22.67,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "23 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 12,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 12 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 5,
+        "bpm": 93.96,
+        "grid": "detected",
+        "max_offset_ms": 11.3,
+        "within_ms": 12,
+        "ok": true
+      },
+      "say": "every cut lands within 12 ms of the detected beat (5 cuts at 94 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 46.2,
+        "frames": 680,
+        "under": 50
+      },
+      "say": "this video rendered in 46 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 50 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}

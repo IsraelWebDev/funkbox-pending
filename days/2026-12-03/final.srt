@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:03,200
+One edit.
+Four feed sizes.
+
+2
+00:00:03,400 --> 00:00:07,033
+Ads in 9:16, 16:9,
+1:1 and 4:5
+
+3
+00:00:12,300 --> 00:00:15,967
+The same edit,
+rendered four times.
+
+4
+00:00:16,133 --> 00:00:19,167
+This Short too:
+made with funkbox.

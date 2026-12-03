@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-03",
+ "format": "use-case",
+ "selling_point": "S5",
+ "candidates": [
+  "use-case + S5 + 'One edit. Four feed sizes.': render one small sale clip from a single shot list in 9:16, 1:1, 4:5 and 16:9 with funkbox and show all four side by side (chosen: S5 has not been the focus in the last 14 posts, it is a job every seller has after the holiday-sale rush, and the four renders on screen are the proof)",
+  "myth-vs-fact + S4 + 'AI video misspells your words': text in generated clips comes out misspelled (Adobe Firefly community threads), answered with the text audit (passed: S4 was shown on 2026-11-21 and 2026-11-22, and the threads are months old, not this week)",
+  "trend-reaction + S2 + owner seed sd-0003 'No NVIDIA card?' (passed: 2026-11-28 already made that exact point with doctor --bench)",
+  "behind-the-scenes + S7 + 'this Short's cuts vs the beat' (passed: 2026-11-26 already did the measured-beats Short)"
+ ],
+ "trend": null,
+ "angle": "Ad guides for the holiday season tell sellers to post the same ad as vertical, square and wide versions for each placement. funkbox renders one shot list at 9:16, 1:1, 4:5 and 16:9; this Short shows the four real renders of one small clip side by side.",
+ "hook": "One edit. Four feed sizes.",
+ "novelty": "No earlier promo showed the formats feature: the last 14 posts never had S5, and this is the first Short that puts four renders of the same edit on screen at once (a 2x2 grid of the real 9:16, 1:1, 4:5 and 16:9 files).",
+ "claims": [
+  {"text": "One edit renders ads in 9:16, 16:9, 1:1 and 4:5", "fact": "F9"},
+  {"text": "The same edit, rendered four times (the grid shows the four renders)", "fact": "F9"},
+  {"text": "This Short too: made with funkbox", "fact": "F18"},
+  {"text": "Free, open source", "fact": "F1"},
+  {"text": "Runs locally", "fact": "F2"}
+ ]
+}

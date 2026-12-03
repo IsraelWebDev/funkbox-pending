@@ -1,0 +1,16 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "One edit.\nFour feed sizes."},
+  "p1": {"text": "Ads in 9:16, 16:9,\n1:1 and 4:5"},
+  "l916": {"text": "9:16"},
+  "l11": {"text": "1:1"},
+  "l45": {"text": "4:5"},
+  "l169": {"text": "16:9"},
+  "p3": {"text": "The same edit,\nrendered four times."},
+  "p4": {"text": "This Short too:\nmade with funkbox."},
+  "end_head": {"text": "Cut once.\nPost four sizes."},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}
