@@ -1,0 +1,208 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 6,
+      "last_frame": 105,
+      "text": "This dog was\none sentence.",
+      "complete_frame": 59,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This dog was",
+        "one sentence."
+      ],
+      "text_exact": true,
+      "frames": [
+        6,
+        105
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "prompt",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 110,
+      "last_frame": 253,
+      "text": "The prompt: golden retriever lying on\na clean beige carpet in a sunny\nliving room, photorealistic",
+      "complete_frame": 191,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The prompt: golden",
+        "retriever lying on",
+        "a clean beige carpet",
+        "in a sunny",
+        "living room,",
+        "photorealistic"
+      ],
+      "text_exact": true,
+      "frames": [
+        110,
+        253
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "six",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 259,
+      "last_frame": 359,
+      "text": "Every scene in the ad\nwas a FastSD still.",
+      "complete_frame": 316,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every scene in the ad",
+        "was a FastSD still."
+      ],
+      "text_exact": true,
+      "frames": [
+        259,
+        359
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "inad",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 364,
+      "last_frame": 465,
+      "text": "In the ad, the still became a shot\nwith a slow Ken Burns zoom.",
+      "complete_frame": 422,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "In the ad, the still",
+        "became a shot",
+        "with a slow Ken Burns",
+        "zoom."
+      ],
+      "text_exact": true,
+      "frames": [
+        364,
+        465
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 471,
+      "last_frame": 571,
+      "text": "No video model.\nFree, runs on your computer.",
+      "complete_frame": 528,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No video model.",
+        "Free, runs on your",
+        "computer."
+      ],
+      "text_exact": true,
+      "frames": [
+        471,
+        571
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 572,
+      "last_frame": 676,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 572,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        572,
+        676
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 572,
+      "last_frame": 676,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 572,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        572,
+        676
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 582,
+      "last_frame": 676,
+      "text": "Write a sentence.\nGet a scene.",
+      "complete_frame": 644,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Write a",
+        "sentence.",
+        "Get a",
+        "scene."
+      ],
+      "text_exact": true,
+      "frames": [
+        582,
+        676
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 650,
+      "last_frame": 676,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 650,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        650,
+        676
+      ]
+    }
+  ]
+}

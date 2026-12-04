@@ -1,0 +1,25 @@
+1
+00:00:00,200 --> 00:00:03,533
+This dog was
+one sentence.
+
+2
+00:00:03,667 --> 00:00:08,467
+The prompt: golden retriever lying on
+a clean beige carpet in a sunny
+living room, photorealistic
+
+3
+00:00:08,633 --> 00:00:12,000
+Every scene in the ad
+was a FastSD still.
+
+4
+00:00:12,133 --> 00:00:15,533
+In the ad, the still became a shot
+with a slow Ken Burns zoom.
+
+5
+00:00:15,700 --> 00:00:19,067
+No video model.
+Free, runs on your computer.

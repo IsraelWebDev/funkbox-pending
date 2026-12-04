@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Checked: 18+ frames over final.mp4 plus a per-frame scan of the ad shot (22.57 s, 1080x1920 vertical, 30 fps; no black frames per blackdetect, no flash of the ad's end card or its own red caption 'SAFE FOR WOOL, KIDS AND PAWS.' in the trimmed 18.92-19.88 clip, captions legible and fully on screen, end card headline/sub/url readable). text_audit ok:true (9 strings exact), lint OK, voiceover false. Claims: p1 prompt matches examples/mimic/README.md dog prompt word for word (F16); scene-dog.jpg and scene-machine.jpg are byte-identical to examples/mimic/shots/dog.jpg and machine.jpg, so 'every scene in the ad was a FastSD still' holds (F16, README 'shots/*.jpg: FastSD CPU'); p3 'Ken Burns zoom' matches mimic.reel.json s12 (kenburns 1.12->1.02; F10); 'no video model' F19; free/open source/runs locally F1/F2; end card 'Write a sentence. Get a scene.' F8. Previous FAIL items (misquoted prompt, parallax claim, iGPU claim, competing ad caption) are all fixed. YouTube title 90 chars, X text 248 chars with no URL, spelling clean, no superlatives/competitors/testimonials. trend null. Not a repeat: S10/FastSD not featured in last 14 posts (11-27..12-03). No owner_approval.json needed. Minor, not blocking: in shot inad the push-in crops the GLOWMOP bottle label at the left edge ('OWMOP'); 'slow' is generous for the ad's ~1.1 s zoom, which the promo plays at 0.27x.",
+  "video_sha256": "afe278dd5ca951773f7640e8ef1c05e3c9938ccb39f568c5127d0659ab90769d",
+  "caption_sha256": "3f2469cb0c68f7439ff3cf7b30db18bee2175c4c7d11695b5f3a704cf1428952",
+  "at": "2026-12-04T13:54:02+00:00"
+}

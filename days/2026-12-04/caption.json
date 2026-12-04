@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "This dog was one sentence: a FastSD still became a shot in an ad, no video model (funkbox)",
+  "description": "This dog was one sentence.\nThe prompt: \"golden retriever lying on a clean beige carpet in a sunny living room, photorealistic\". FastSD drew the still; in the demo ad, funkbox moves it with a slow Ken Burns zoom. No video model.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "FastSD",
+   "text to image",
+   "AI stills",
+   "Ken Burns",
+   "open source",
+   "local AI",
+   "shorts"
+  ]
+ },
+ "x": {
+  "text": "This dog was one sentence:\n\n\"golden retriever lying on a clean beige carpet in a sunny living room, photorealistic\"\n\nFastSD drew the still; IsraelWebDev/funkbox made it a shot in an ad with a slow Ken Burns zoom. No video model.\n\n#opensource #AIart"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-04",
+ "format": "feature-spotlight",
+ "selling_point": "S10",
+ "candidates": [
+  "feature-spotlight + S10 + 'This dog was one sentence.': show one real FastSD prompt from the demo ad's README, the still it made, and that still moving as a shot in the GLOWMOP ad (chosen: S10 has not been the focus in any of the last 14 posts, and start-frame/image-to-video workflows are what creators keep writing guides about)",
+  "trend-reaction + S8 + 'Check the seam before the long render': looping music-visualizer guides say to check the loop's join early (passed: the guides are undated vendor pages, too thin for a dated genre, and 2026-11-29 already did a loop Short)",
+  "myth-vs-fact + S1 + 'Every AI video costs credits': credit-priced generators keep launching (passed: answering it means naming or implying other products, which the Never list rules out)",
+  "trend-reaction + S2 + owner seed sd-0003 'No NVIDIA card?' (passed: 2026-11-28 already made that point with doctor --bench)"
+ ],
+ "trend": null,
+ "angle": "Creators now build AI videos frames-first: a still for each scene, then motion. funkbox does this on an ordinary computer: the GLOWMOP demo ad's scenes are FastSD stills, each from one written prompt, moved by camera moves (Ken Burns, parallax) instead of a video model. This Short follows one prompt (the golden retriever) from its exact words, to the still, to its shot in the ad.",
+ "hook": "This dog was one sentence.",
+ "novelty": "No post in the last 14 showed FastSD or stills from a description (S10). It is the first one to put a real prompt on screen next to the picture it made and the ad shot that used it.",
+ "claims": [
+  {
+   "text": "This dog was one sentence (the scene came from one written prompt)",
+   "fact": "F16"
+  },
+  {
+   "text": "The prompt, quoted word for word from examples/mimic/README.md",
+   "fact": "F16"
+  },
+  {
+   "text": "Every scene in the ad was a FastSD still",
+   "fact": "F16"
+  },
+  {
+   "text": "Pictures from a description with FastSD",
+   "fact": "F8"
+  },
+  {
+   "text": "In the ad, the still became a shot with a slow Ken Burns zoom",
+   "fact": "F10"
+  },
+  {
+   "text": "No video model: motion comes from camera moves and edits",
+   "fact": "F19"
+  },
+  {
+   "text": "Free, open source",
+   "fact": "F1"
+  },
+  {
+   "text": "Runs locally",
+   "fact": "F2"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

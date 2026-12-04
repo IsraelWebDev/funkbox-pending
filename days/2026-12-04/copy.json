@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "This dog was\none sentence."
+  },
+  "p1": {
+   "text": "The prompt: golden retriever lying on\na clean beige carpet in a sunny\nliving room, photorealistic"
+  },
+  "p2": {
+   "text": "Every scene in the ad\nwas a FastSD still."
+  },
+  "p3": {
+   "text": "In the ad, the still became a shot\nwith a slow Ken Burns zoom."
+  },
+  "p4": {
+   "text": "No video model.\nFree, runs on your computer."
+  },
+  "end_head": {
+   "text": "Write a sentence.\nGet a scene."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}
