@@ -8,5 +8,6 @@
   "https://dreamina.capcut.com/ai-video/ai-video-guide-from-start-to-end"
  ],
  "effort": "small",
- "would_enable": "A promo that shows the actual recipe file beside each scene of an ad (prompt and seed on screen as a code card), and a how-to that remakes a scene from its recipe with one changed word."
+ "would_enable": "A promo that shows the actual recipe file beside each scene of an ad (prompt and seed on screen as a code card), and a how-to that remakes a scene from its recipe with one changed word.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/94"
 }
