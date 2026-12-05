@@ -1,0 +1,12 @@
+{
+ "observation": "Holiday-card makers this season finish their AI cards at a print service: MolyPix (4 Dec) sells editable text layers on top of AI art, and the card guides (God of Prompt, updated 1 Dec; Make-Influencer, updated 23 Nov) all end with 'check the spelling before you print'; Brookhollow's guide says printing and mailing services turn the digital design into finished cards. funkbox already types the text exactly and exports a vector PDF, but its PDF page is sized at 96 dpi from pixels (a 1080x1920 card becomes an 11.25 x 20 inch page) and its only print preset is a4-150dpi, so a 5x7 card for a print shop has to be resized by hand.",
+ "suggestion": "Add print sizes to posters: canvas presets for common cards at 300 dpi (card-5x7: 1500x2100, card-4x6: 1200x1800, a6-300dpi: 1240x1748) and an export option `pdf_dpi` (default 96, unchanged) so the PDF page comes out at its real size (1500x2100 at 300 dpi = a 5 x 7 inch page).",
+ "evidence": [
+  "https://molypix.ai/blog/ai-christmas-card-generator/",
+  "https://godofprompt.ai/blog/chatgpt-christmas-photo-prompts/",
+  "https://make-influencer.ai/guides/ai-christmas-photo-prompts",
+  "https://www.brookhollowcards.com/how-to-make-ai-art.aspx"
+ ],
+ "effort": "small",
+ "would_enable": "A how-to: 'A 5x7 holiday card for the print shop in 3 steps': canvas card-5x7, exact greeting, export a PDF that opens at 5 x 7 inches."
+}

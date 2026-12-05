@@ -1,0 +1,3 @@
+$ python -m funkbox poster render work/card-wrong-font.poster.json
+error: text layer 'he' (copy 'he'): neither the display font (Anton-400.ttf) nor the fallback (Oswald-600.ttf) has 'ח' (U+05D7 Hebrew Letter Het), 'נ' (U+05E0 Hebrew Letter Nun), 'ו' (U+05D5 Hebrew Letter Vav), 'כ' (U+05DB Hebrew Letter Kaf), 'ה' (U+05D4 Hebrew Letter He), 'ש' (U+05E9 Hebrew Letter Shin), 'מ' (U+05DE Hebrew Letter Mem); pick a font that covers them
+exit code: 1

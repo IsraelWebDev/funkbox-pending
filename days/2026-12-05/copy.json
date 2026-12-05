@@ -1,0 +1,26 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Card guides say:\ncheck every letter"
+  },
+  "p1": {
+   "text": "Here the Hebrew\nis typed, exact"
+  },
+  "p2": {
+   "text": "Wrong font? It stops,\nnaming each letter"
+  },
+  "p3": {
+   "text": "Then a vector PDF,\nsharp at any size"
+  },
+  "end_head": {
+   "text": "funkbox"
+  },
+  "end_sub": {
+   "text": "Exact text, Hebrew too. Free."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

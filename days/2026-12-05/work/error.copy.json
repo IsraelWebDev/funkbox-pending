@@ -1,0 +1,35 @@
+{
+ "brand_name": "log",
+ "lines": {
+  "cmd": {
+   "text": "$ funkbox poster render \\"
+  },
+  "cmd2": {
+   "text": "    card-wrong-font.poster.json"
+  },
+  "e1": {
+   "text": "error: text layer 'he' (copy 'he'):"
+  },
+  "e2": {
+   "text": "neither the display font (Anton-400.ttf)"
+  },
+  "e3": {
+   "text": "nor the fallback (Oswald-600.ttf) has"
+  },
+  "e4": {
+   "text": "U+05D7 Hebrew Letter Het"
+  },
+  "e5": {
+   "text": "U+05E0 Hebrew Letter Nun"
+  },
+  "e6": {
+   "text": "U+05D5 Hebrew Letter Vav ..."
+  },
+  "e8": {
+   "text": "pick a font that covers them"
+  },
+  "ex": {
+   "text": "exit code: 1"
+  }
+ }
+}

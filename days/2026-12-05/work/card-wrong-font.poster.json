@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "name": "card-wrong-font",
+ "canvas": {
+  "preset": "story",
+  "background": "#0b1030"
+ },
+ "brand": {
+  "primary": "#ffd23f",
+  "secondary": "#0b1030",
+  "text": "#f4efe4",
+  "font_display": "Anton",
+  "font_caption": "Oswald:600",
+  "font_fallback": "Oswald:600"
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "type": "gradient",
+   "kind": "radial",
+   "cx": 0.5,
+   "cy": 0.42,
+   "radius": 0.9,
+   "stops": [
+    "#1c2a5e",
+    "#0b1030",
+    "#05060f"
+   ]
+  },
+  {
+   "id": "stem",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.488,
+     0.4625
+    ],
+    [
+     0.512,
+     0.5395
+    ]
+   ],
+   "fill": "#e8b84a"
+  },
+  {
+   "id": "foot",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.36,
+     0.5368
+    ],
+    [
+     0.64,
+     0.5477
+    ]
+   ],
+   "fill": "#e8b84a"
+  },
+  {
+   "id": "bar",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.12,
+     0.4543
+    ],
+    [
+     0.88,
+     0.4636
+    ]
+   ],
+   "fill": "#e8b84a"
+  },
+  {
+   "id": "c0",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.12400000000000001,
+     0.3965
+    ],
+    [
+     0.15600000000000003,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f0",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.12400000000000001,
+     0.369
+    ],
+    [
+     0.15600000000000003,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g0",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.133,
+     0.38
+    ],
+    [
+     0.14700000000000002,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c1",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.21400000000000002,
+     0.3965
+    ],
+    [
+     0.246,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f1",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.21400000000000002,
+     0.369
+    ],
+    [
+     0.246,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g1",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.223,
+     0.38
+    ],
+    [
+     0.23700000000000002,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c2",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.304,
+     0.3965
+    ],
+    [
+     0.336,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f2",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.304,
+     0.369
+    ],
+    [
+     0.336,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g2",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.313,
+     0.38
+    ],
+    [
+     0.327,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c3",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.394,
+     0.3965
+    ],
+    [
+     0.42600000000000005,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f3",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.394,
+     0.369
+    ],
+    [
+     0.42600000000000005,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g3",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.403,
+     0.38
+    ],
+    [
+     0.41700000000000004,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c4",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.484,
+     0.3745
+    ],
+    [
+     0.516,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f4",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.484,
+     0.347
+    ],
+    [
+     0.516,
+     0.3712
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g4",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.493,
+     0.358
+    ],
+    [
+     0.507,
+     0.369
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c5",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.574,
+     0.3965
+    ],
+    [
+     0.606,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f5",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.574,
+     0.369
+    ],
+    [
+     0.606,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g5",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.583,
+     0.38
+    ],
+    [
+     0.597,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c6",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.664,
+     0.3965
+    ],
+    [
+     0.6960000000000001,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f6",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.664,
+     0.369
+    ],
+    [
+     0.6960000000000001,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g6",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.673,
+     0.38
+    ],
+    [
+     0.687,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c7",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.754,
+     0.3965
+    ],
+    [
+     0.786,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f7",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.754,
+     0.369
+    ],
+    [
+     0.786,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g7",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.763,
+     0.38
+    ],
+    [
+     0.777,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "c8",
+   "type": "shape",
+   "kind": "rect",
+   "points": [
+    [
+     0.844,
+     0.3965
+    ],
+    [
+     0.876,
+     0.4543
+    ]
+   ],
+   "fill": "#f4efe4"
+  },
+  {
+   "id": "f8",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.844,
+     0.369
+    ],
+    [
+     0.876,
+     0.3932
+    ]
+   ],
+   "fill": "#ffd23f"
+  },
+  {
+   "id": "g8",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.853,
+     0.38
+    ],
+    [
+     0.867,
+     0.391
+    ]
+   ],
+   "fill": "#ff8a3d"
+  },
+  {
+   "id": "he",
+   "type": "text",
+   "copy_id": "he",
+   "style": "display",
+   "size": 0.13,
+   "x": 0.06,
+   "y": 0.07,
+   "max_width": 0.88,
+   "align": "center",
+   "color": "#ffd23f",
+   "wrap": false
+  },
+  {
+   "id": "en",
+   "type": "text",
+   "copy_id": "en",
+   "style": "caption",
+   "size": 0.05,
+   "x": 0.1,
+   "y": 0.195,
+   "max_width": 0.8,
+   "align": "center",
+   "color": "#f4efe4",
+   "wrap": false
+  },
+  {
+   "id": "sub",
+   "type": "text",
+   "copy_id": "sub",
+   "style": "display",
+   "size": 0.045,
+   "x": 0.1,
+   "y": 0.245,
+   "max_width": 0.8,
+   "align": "center",
+   "color": "#9fb0ff",
+   "wrap": false
+  }
+ ],
+ "export": {
+  "formats": [
+   "png",
+   "pdf"
+  ]
+ },
+ "copy": "card.copy.json"
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,167 --> 00:00:04,033
+Card guides say:
+check every letter
+
+2
+00:00:04,233 --> 00:00:08,100
+Here the Hebrew
+is typed, exact
+
+3
+00:00:08,267 --> 00:00:12,800
+Wrong font? It stops,
+naming each letter
+
+4
+00:00:12,967 --> 00:00:16,867
+Then a vector PDF,
+sharp at any size

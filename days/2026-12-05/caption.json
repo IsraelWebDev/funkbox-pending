@@ -1,0 +1,10 @@
+{
+ "youtube": {
+  "title": "A Hanukkah card where the Hebrew is typed, not guessed: exact, right to left, vector PDF (funkbox)",
+  "description": "Card guides say: check every letter before you print.\nIn funkbox the greeting is typed, so חנוכה שמח comes out right to left and letter-exact, checked by the text audit. Fonts are picked by Google Fonts name (Rubik:800); a font that cannot draw Hebrew stops the render and names each missing letter. The card exports as a vector PDF.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox. No video model; this Short rendered in under 40 seconds on a 4-core CPU with no GPU.",
+  "tags": ["Hanukkah", "holiday card", "Hebrew typography", "greeting card", "poster design", "open source", "AI design", "funkbox"]
+ },
+ "x": {
+  "text": "Card guides say: check every letter before you print.\n\nIn IsraelWebDev/funkbox the greeting is typed: חנוכה שמח comes out right to left, letter-exact. Pick a font without Hebrew and the render stops, naming each missing letter.\n\n#Hanukkah #typography"
+ }
+}

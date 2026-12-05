@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-05",
+ "format": "trend-reaction",
+ "selling_point": "S9",
+ "candidates": [
+  "trend-reaction + S9 + 'Card guides say: check every letter': ride this season's AI holiday-card guides (they say image models still scramble greetings: check every letter before you print, regenerate if one is off) by making a Hanukkah card (Hanukkah began 4 Dec) with funkbox: Hebrew typed right to left from a Google Font by name, a wrong-font render that stops and names each missing letter, and a vector PDF [chosen]",
+  "how-to + S2 + 'No NVIDIA card? Render on 4 CPU cores': owner seed sd-0003 (NVIDIA-first local-video guides) [passed: the 2026-11-28 how-to already rode this seed with doctor --bench, and S2/CPU render time was 11-02 and 11-28]",
+  "tip + S8 + 'A loop for X's new in-app video editor': X adding an in-app short-form vertical editor (TrendHunter, 27 Nov) [passed: funkbox's link is only 'make a loop and upload it'; loops were 11-29's post]",
+  "behind-the-scenes + S7 + 'Lo-fi at 89 BPM: every cut on the beat': today's M-beats [passed: beat-measured cuts were 11-26's behind-the-scenes, too close a repeat]"
+ ],
+ "trend": {
+  "summary": "A genre this season: people making holiday greeting cards with AI image tools. This season's card guides all deal with the lettering: MolyPix (4 Dec) says pure AI art generators 'often scramble holiday text' and bake misspelled text into a flat picture; God of Prompt's ChatGPT Christmas guide (updated 1 Dec) says 'Check every letter before you print, and if one is off, run the same prompt again'; Make-Influencer's guide (updated 23 Nov) says keep the greeting to a few words, check the spelling before you print and regenerate if a letter is wrong.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "funkbox makes one of these cards in the video: a 1080x1920 Hanukkah card (Hanukkah began the evening of 4 Dec) with a menorah drawn from shapes and three typed strings, חנוכה שמח / HAPPY HANUKKAH / חג אורים, Hebrew laid out right to left in Rubik:800 fetched by Google Fonts name, all three checked by the poster's text audit (assets/card/card.text_audit.json); then the same card with fonts that lack Hebrew (Anton + Oswald fallback), whose render stops and names each missing letter (work/wrong-font.log, shown as an excerpt card assets/error/error.png); then the card again for its vector PDF export (assets/card/card.pdf).",
+  "sources": [
+   {
+    "title": "Free AI Christmas Card Generator: Make Custom Cards 2026 (MolyPix blog)",
+    "url": "https://molypix.ai/blog/ai-christmas-card-generator/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "30 ChatGPT Christmas Photo Prompts That Keep Your Face (God of Prompt)",
+    "url": "https://godofprompt.ai/blog/chatgpt-christmas-photo-prompts/",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "AI Christmas Photo Prompts: 35 Copy-Paste Ideas (Make-Influencer)",
+    "url": "https://make-influencer.ai/guides/ai-christmas-photo-prompts",
+    "date": "2026-11-23"
+   }
+  ]
+ },
+ "angle": "This season's AI card guides end with the same chore: check every letter before you print, and regenerate if one is off. funkbox's answer, made on screen for Hanukkah: the greeting is typed, not generated, so the Hebrew comes out right to left and letter-exact; a font that cannot draw Hebrew stops the render and names each missing letter instead of printing empty boxes; and the card exports as a vector PDF.",
+ "hook": "Card guides say: check every letter",
+ "novelty": "First holiday greeting card and first Hanukkah post, and the first time the channel shows funkbox refusing to render: a real error naming each Hebrew letter the font lacks (F20), instead of the result. Earlier Hebrew posts (10-31, 11-01) were about redrawing an emblem; the 11-14 poster was a Black Friday sale banner.",
+ "claims": [
+  {
+   "text": "Here the Hebrew is typed, exact (over the card: Hebrew laid out right to left, every string byte-equal in card.text_audit.json)",
+   "fact": "F20 F13"
+  },
+  {
+   "text": "Wrong font? It stops, naming each letter (over an excerpt of the real error in work/wrong-font.log)",
+   "fact": "F20"
+  },
+  {
+   "text": "Then a vector PDF, sharp at any size (assets/card/card.pdf, every layer written as vectors)",
+   "fact": "F22"
+  },
+  {
+   "text": "Exact text, Hebrew too. Free. (end card)",
+   "fact": "F7 F20 F1"
+  },
+  {
+   "text": "fonts picked by Google Fonts name (Rubik:800) (description, X text)",
+   "fact": "F20"
+  },
+  {
+   "text": "Free, open source, runs locally (description)",
+   "fact": "F1 F2"
+  },
+  {
+   "text": "Made with funkbox; no video-generation model (description)",
+   "fact": "F18 F19"
+  },
+  {
+   "text": "this Short rendered in under 40 seconds on a 4-core CPU with no GPU (description)",
+   "fact": "M-render M-machine"
+  },
+  {
+   "text": "the text audit checks the greeting (description)",
+   "fact": "F13"
+  }
+ ]
+}
