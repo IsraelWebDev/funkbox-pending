@@ -8,5 +8,6 @@
   "https://www.brookhollowcards.com/how-to-make-ai-art.aspx"
  ],
  "effort": "small",
- "would_enable": "A how-to: 'A 5x7 holiday card for the print shop in 3 steps': canvas card-5x7, exact greeting, export a PDF that opens at 5 x 7 inches."
+ "would_enable": "A how-to: 'A 5x7 holiday card for the print shop in 3 steps': canvas card-5x7, exact greeting, export a PDF that opens at 5 x 7 inches.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/95"
 }
