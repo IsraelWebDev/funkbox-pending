@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "format": "whats-new",
+  "selling_point": "S6",
+  "candidates": [
+    "whats-new + S6 + 'A wide recording. The action is off to one side.': today's #93, \"focus\": \"auto\", shown as a before/after on a real 1920x1080 screen recording made in this run: the default centre crop vs the crop funkbox found (chosen)",
+    "tip + S8 + 'Watch the seam, not the clip': loop guides (LoopDesk, updated 2026-11-13) call the seam the hard part; show the loop check's measured seam step on a fresh loop. Passed on: the 2026-11-29 post already showed the loop check",
+    "behind-the-scenes + S4 + 'Every word in this Short, checked': ad tools are fixing misspelled AI ad text after the fact (Photta, 2026-11-15); show this video's text audit. Passed on: exact text was the heart of the 11-30 and 12-05 posts",
+    "use-case + S9 + 'A card you can print at real size': #95 print presets at 300 dpi. Passed on: S9 was used on 12-05 (lint variety rule)"
+  ],
+  "trend": null,
+  "angle": "New in funkbox this week (#93): a video source in a shot list can say \"focus\": \"auto\", and funkbox crops it around the part of the picture that changes. The Short is a before/after on a real wide screen recording made in this run: an xterm session on the right of a 1920x1080 screen. The default centre crop to 9:16 shows mostly empty screen; the same clip with \"focus\": \"auto\" lands on the terminal. Then the docs lines for it, and the uncut wide recording to show framing only crops and scales.",
+  "hook": "A wide recording. The action is off to one side.",
+  "novelty": "No promo has shown a before/after of a crop, or funkbox choosing the crop itself: the 11-25 tip pushed in by hand with a frame line. This feature shipped today, and the Short's 'after' shot is its first real use.",
+  "claims": [
+    {
+      "text": "\"focus\": \"auto\" crops around the part that changes",
+      "fact": "M-commits"
+    },
+    {
+      "text": "New in funkbox this week. Works in every format.",
+      "fact": "M-commits"
+    },
+    {
+      "text": "It only crops and scales (the recording is unchanged)",
+      "fact": "F14"
+    },
+    {
+      "text": "Free, open source, runs locally",
+      "fact": "F1"
+    },
+    {
+      "text": "Runs locally, on your own computer",
+      "fact": "F2"
+    },
+    {
+      "text": "Made with funkbox",
+      "fact": "F18"
+    },
+    {
+      "text": "This Short rendered in under a minute on a 4-core CPU with no GPU",
+      "fact": "M-render"
+    }
+  ]
+}

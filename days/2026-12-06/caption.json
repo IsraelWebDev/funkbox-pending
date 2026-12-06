@@ -1,0 +1,18 @@
+{
+  "youtube": {
+    "title": "A wide recording, the action off to one side: \"focus\": \"auto\" crops to it (new in funkbox)",
+    "description": "A wide recording. The action is off to one side.\nA centre crop to 9:16 shows mostly empty screen; with \"focus\": \"auto\" in the shot list, funkbox crops around the part that changes. Framing only crops and scales: the recording is unchanged.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+    "tags": [
+      "funkbox",
+      "vertical video",
+      "shorts",
+      "screen recording",
+      "open source",
+      "video editing",
+      "reframe"
+    ]
+  },
+  "x": {
+    "text": "A wide recording, the action off to one side.\n\nA centre crop to 9:16 shows mostly empty screen. New in IsraelWebDev/funkbox: \"focus\": \"auto\" crops around the part that changes. It only crops and scales.\n\n#opensource #videoediting"
+  }
+}

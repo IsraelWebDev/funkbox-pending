@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "A wide recording.\nThe action is off to one side."
+  },
+  "p1": {
+   "text": "A centre crop to 9:16\nmostly shows empty screen."
+  },
+  "p2": {
+   "text": "\"focus\": \"auto\" crops around\nthe part that changes."
+  },
+  "p3": {
+   "text": "New in funkbox this week.\nWorks in every format."
+  },
+  "p4": {
+   "text": "It only crops and scales."
+  },
+  "end_head": {
+   "text": "Crop to the action."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

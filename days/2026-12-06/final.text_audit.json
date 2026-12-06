@@ -1,0 +1,205 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "wide",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 104,
+      "text": "A wide recording.\nThe action is off to one side.",
+      "complete_frame": 61,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A wide recording.",
+        "The action is off to",
+        "one side."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        104
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "centre",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 110,
+      "last_frame": 209,
+      "text": "A centre crop to 9:16\nmostly shows empty screen.",
+      "complete_frame": 166,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A centre crop to 9:16",
+        "mostly shows empty",
+        "screen."
+      ],
+      "text_exact": true,
+      "frames": [
+        110,
+        209
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "auto",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 215,
+      "last_frame": 329,
+      "text": "\"focus\": \"auto\" crops around\nthe part that changes.",
+      "complete_frame": 280,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "\"focus\": \"auto\" crops",
+        "around",
+        "the part that changes."
+      ],
+      "text_exact": true,
+      "frames": [
+        215,
+        329
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "docs",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 335,
+      "last_frame": 434,
+      "text": "New in funkbox this week.\nWorks in every format.",
+      "complete_frame": 391,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "New in funkbox this",
+        "week.",
+        "Works in every",
+        "format."
+      ],
+      "text_exact": true,
+      "frames": [
+        335,
+        434
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "same",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 441,
+      "last_frame": 539,
+      "text": "It only crops and scales.",
+      "complete_frame": 492,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "It only crops and",
+        "scales."
+      ],
+      "text_exact": true,
+      "frames": [
+        441,
+        539
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 540,
+      "last_frame": 644,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 540,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        540,
+        644
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 540,
+      "last_frame": 644,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 540,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        540,
+        644
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 550,
+      "last_frame": 644,
+      "text": "Crop to the action.",
+      "complete_frame": 589,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Crop to",
+        "the",
+        "action."
+      ],
+      "text_exact": true,
+      "frames": [
+        550,
+        644
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 595,
+      "last_frame": 644,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 595,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        595,
+        644
+      ]
+    }
+  ]
+}

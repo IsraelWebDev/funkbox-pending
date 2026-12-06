@@ -1,0 +1,23 @@
+1
+00:00:00,167 --> 00:00:03,500
+A wide recording.
+The action is off to one side.
+
+2
+00:00:03,667 --> 00:00:07,000
+A centre crop to 9:16
+mostly shows empty screen.
+
+3
+00:00:07,167 --> 00:00:11,000
+"focus": "auto" crops around
+the part that changes.
+
+4
+00:00:11,167 --> 00:00:14,500
+New in funkbox this week.
+Works in every format.
+
+5
+00:00:14,700 --> 00:00:18,000
+It only crops and scales.
