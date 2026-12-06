@@ -1,0 +1,12 @@
+{
+  "observation": "Reframing guides for turning wide video into 9:16 keep making the same point: a fixed crop 'beheads your speaker the moment they lean left' and is 'fine for static shots and fatal for anything that moves' (LoopDesk's AI video cropping guide, updated 2026-11-13); the tools creators compare track the action as it moves. funkbox's new \"focus\": \"auto\" (#93) picks ONE crop centre per shot, so when the action moves across a wide recording (typing in one window, then output in another), the shot has to be split by hand into several shots with their own trims.",
+  "suggestion": "Add `funkbox reel activity --windows N` (and `--json` with a `windows` list): split the trim into N equal windows and print each window's rect and focus, so a creator (or Claude) can see where the action moves and turn it into a frame push-in from one window's rect to the next, or into separate shots, without measuring by hand. It reuses the existing activity scan per window.",
+  "evidence": [
+    "https://loopdesk.ai/blog/ai-video-cropping-tools-2026",
+    "https://github.com/KazKozDev/auto-vertical-reframe",
+    "https://eliro.pro/blog/top-10-tools-making-vertical-videos"
+  ],
+  "effort": "small",
+  "would_enable": "A promo where one shot follows the action from one side of a wide recording to the other with a frame push-in planned from `reel activity --windows`, shown next to the numbers it printed.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/97"
+}
