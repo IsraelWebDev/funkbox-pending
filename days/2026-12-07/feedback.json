@@ -7,5 +7,6 @@
   "https://www.developersdigest.tech/blog/kokoro-local-tts-cpu-friendly"
  ],
  "effort": "small",
- "would_enable": "A tip promo: one approved line in three local voices side by side, pick one, render."
+ "would_enable": "A tip promo: one approved line in three local voices side by side, pick one, render.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/99"
 }
