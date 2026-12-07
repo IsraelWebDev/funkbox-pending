@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-07",
+ "format": "how-to",
+ "selling_point": "S7",
+ "candidates": [
+  "how-to + S7 + 'A voice for your Short, no cloud: 3 steps': faceless Shorts narrated by a local Kokoro voice are a genre (awesome-faceless's $0 and self-hosted stacks, a creator's Kokoro template submitted to Remotion's docs); the how-to shows the 3 real shot-list lines (voiceover on, a vo line per shot, render) and this Short is narrated by that local voice on a 4-core CPU with no GPU [chosen: the numbered 3-step how-to the owner's notes want tested on a new topic; no voiced post in the last 14 days, and no earlier promo showed the voice as steps someone can copy]",
+  "myth-vs-fact + S4 + 'Myth: AI captions are close enough': the text audit checks every caption byte for byte, riding the 'AI label / burned-in captions' guides [passed: S4 ran three times already, and the sources are vendor marketing about labels, not about exactness]",
+  "use-case + S8 + 'A stream background that loops forever': seamless shader loops for lo-fi and stream backdrops (Renderforest, Artlist Endless Loop) [passed: loop use-cases ran on 2026-11-15 and 2026-11-29]",
+  "feature-spotlight + S11 + 'Where does the clip change?': the new reel activity --windows N (#97) [passed: a close sibling of yesterday's focus auto post; two framing posts in a row]"
+ ],
+ "trend": {
+  "summary": "Faceless vertical Shorts narrated by a local, CPU-run Kokoro voice instead of a paid cloud voice: creator tool lists put Kokoro-82M in their $0 and self-hosted stacks, and creators share Kokoro-based pipelines that time captions to the voice.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "This Short is itself one: a faceless vertical Short whose narration is spoken by funkbox's local Kokoro voice (af_heart) over shader loops and code cards, with the same lines on screen as captions.",
+  "sources": [
+   {
+    "title": "Remotion PR #13268 (closed 16 Nov, not merged): a creator's Kokoro TTS template that runs locally and times captions from the voice, plus their faceless-Shorts pipeline with a local Kokoro voice",
+    "url": "https://github.com/remotion-dev/remotion/pull/13268",
+    "date": "2026-11-11"
+   },
+   {
+    "title": "awesome-faceless: AI tools and open-source pipelines for faceless YouTube Shorts and TikTok (Kokoro-82M listed as the local voice in the $0 and self-hosted stacks; updated November 2026)",
+    "url": "https://github.com/medevs/awesome-faceless",
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ "angle": "Faceless Shorts with a local Kokoro voice are a genre; funkbox does it from the shot list. A numbered 3-step how-to with the real lines from the repo's voiceover example (voiceover on with kokoro:af_heart, a vo line on each shot, render), narrated by that same local voice, which ran on a 4-core CPU with no GPU.",
+ "hook": "A voice for your Short, no cloud: 3 steps",
+ "novelty": "No post in the last 14 days spoke. The only earlier voiced promo (2026-11-21) was a spotlight about the voice; this is the first how-to someone can copy: the three real shot-list lines on screen, read aloud by the local voice they switch on.",
+ "claims": [
+  {
+   "text": "A voice for your Short, no cloud",
+   "fact": "F11"
+  },
+  {
+   "text": "No cloud, no keys",
+   "fact": "F2"
+  },
+  {
+   "text": "1. Turn the voice on in the shot list (voiceover true, voice kokoro:af_heart)",
+   "fact": "F11"
+  },
+  {
+   "text": "2. Give each shot a line from the approved copy",
+   "fact": "F12"
+  },
+  {
+   "text": "3. Render: it speaks, the music ducks under it",
+   "fact": "F11"
+  },
+  {
+   "text": "This voice ran on this computer",
+   "fact": "M-voice"
+  },
+  {
+   "text": "a 4-core CPU with no GPU",
+   "fact": "M-machine"
+  },
+  {
+   "text": "Each spoken line heard back as written",
+   "fact": "M-voice"
+  },
+  {
+   "text": "Free, open source, runs locally",
+   "fact": "F1"
+  }
+ ]
+}

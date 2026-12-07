@@ -1,0 +1,36 @@
+{
+  "video_sha256": "0052152ae6ed96ecfa8a56d8d13563a87b782e6d057817ac3475169de41b7752",
+  "model": "faster-whisper base.en",
+  "min_similarity": 0.85,
+  "ok": true,
+  "lines": [
+    {
+      "copy_id": "hook",
+      "expected": "A voice for your Short, no cloud. Three steps.",
+      "heard": "A voice for your short, no cloud. Three steps.",
+      "similarity": 1.0,
+      "ok": true
+    },
+    {
+      "copy_id": "p1",
+      "expected": "One. Turn the voice on in the shot list.",
+      "heard": "1. Turn the voice on in the shot list",
+      "similarity": 0.931,
+      "ok": true
+    },
+    {
+      "copy_id": "p2",
+      "expected": "Two. Give each shot a line from the approved copy.",
+      "heard": "2. Give each shot a line from the approved copy",
+      "similarity": 0.947,
+      "ok": true
+    },
+    {
+      "copy_id": "p3",
+      "expected": "Three. Render. It speaks, and the music ducks under it.",
+      "heard": "3. Render. It speaks and the music ducks under it.",
+      "similarity": 0.925,
+      "ok": true
+    }
+  ]
+}

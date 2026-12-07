@@ -1,0 +1,286 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": {
+    "mode": "kokoro",
+    "voice": "kokoro:af_heart"
+  },
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "voiceover",
+      "shot": "hook",
+      "slot": "voiceover",
+      "instance": "hook",
+      "copy_id": "hook",
+      "text": "A voice for your Short, no cloud. Three steps.",
+      "deck_text": "A voice for\nyour Short, no cloud:\n3 steps",
+      "say_declared": true,
+      "pronounce_declared": false,
+      "text_exact": true,
+      "first_frame": 3,
+      "last_frame": 90,
+      "complete_frame": 90,
+      "frames": [
+        3,
+        90
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 119,
+      "text": "A voice for\nyour Short, no cloud:\n3 steps",
+      "complete_frame": 70,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A voice for",
+        "your Short, no cloud:",
+        "3 steps"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        119
+      ]
+    },
+    {
+      "kind": "voiceover",
+      "shot": "step1",
+      "slot": "voiceover",
+      "instance": "p1",
+      "copy_id": "p1",
+      "text": "One. Turn the voice on in the shot list.",
+      "deck_text": "1. Turn the voice on\nin the shot list",
+      "say_declared": true,
+      "pronounce_declared": false,
+      "text_exact": true,
+      "first_frame": 123,
+      "last_frame": 194,
+      "complete_frame": 194,
+      "frames": [
+        123,
+        194
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "step1",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 125,
+      "last_frame": 239,
+      "text": "1. Turn the voice on\nin the shot list",
+      "complete_frame": 190,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. Turn the voice on",
+        "in the shot list"
+      ],
+      "text_exact": true,
+      "frames": [
+        125,
+        239
+      ]
+    },
+    {
+      "kind": "voiceover",
+      "shot": "step2",
+      "slot": "voiceover",
+      "instance": "p2",
+      "copy_id": "p2",
+      "text": "Two. Give each shot a line from the approved copy.",
+      "deck_text": "2. Give each shot\na line from the\napproved copy",
+      "say_declared": true,
+      "pronounce_declared": false,
+      "text_exact": true,
+      "first_frame": 243,
+      "last_frame": 334,
+      "complete_frame": 334,
+      "frames": [
+        243,
+        334
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "step2",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 245,
+      "last_frame": 376,
+      "text": "2. Give each shot\na line from the\napproved copy",
+      "complete_frame": 319,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. Give each shot",
+        "a line from the",
+        "approved copy"
+      ],
+      "text_exact": true,
+      "frames": [
+        245,
+        376
+      ]
+    },
+    {
+      "kind": "voiceover",
+      "shot": "step3",
+      "slot": "voiceover",
+      "instance": "p3",
+      "copy_id": "p3",
+      "text": "Three. Render. It speaks, and the music ducks under it.",
+      "deck_text": "3. Render: it speaks,\nthe music ducks\nunder it",
+      "say_declared": true,
+      "pronounce_declared": false,
+      "text_exact": true,
+      "first_frame": 380,
+      "last_frame": 491,
+      "complete_frame": 491,
+      "frames": [
+        380,
+        491
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "step3",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 382,
+      "last_frame": 513,
+      "text": "3. Render: it speaks,\nthe music ducks\nunder it",
+      "complete_frame": 456,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. Render: it speaks,",
+        "the music ducks",
+        "under it"
+      ],
+      "text_exact": true,
+      "frames": [
+        382,
+        513
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "proof",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 519,
+      "last_frame": 616,
+      "text": "This voice ran on\na 4-core CPU.\nNo GPU, no cloud.",
+      "complete_frame": 574,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This voice ran on",
+        "a 4-core CPU.",
+        "No GPU, no cloud."
+      ],
+      "text_exact": true,
+      "frames": [
+        519,
+        616
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 617,
+      "last_frame": 736,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 617,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        617,
+        736
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 617,
+      "last_frame": 736,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 617,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        617,
+        736
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 625,
+      "last_frame": 736,
+      "text": "Your script, read aloud\non your computer",
+      "complete_frame": 625,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Your",
+        "script,",
+        "read",
+        "aloud",
+        "on your",
+        "computer"
+      ],
+      "text_exact": true,
+      "frames": [
+        625,
+        736
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 631,
+      "last_frame": 736,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 631,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        631,
+        736
+      ]
+    }
+  ]
+}

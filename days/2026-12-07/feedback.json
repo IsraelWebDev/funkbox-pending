@@ -1,0 +1,11 @@
+{
+ "observation": "Creators making faceless Shorts with a local voice choose a narrator first: the open-source lists put Kokoro-82M (54 voices across 8+ languages) at the centre of the $0 and self-hosted stacks (awesome-faceless, updated November 2026), and a creator's Kokoro template submitted to Remotion's docs (PR #13268, opened 11 Nov, closed unmerged 16 Nov) renders one WAV per line so the creator hears each line before the video. In funkbox the only way to hear a line in a different voice is to render the whole reel again with another \"voice\".",
+ "suggestion": "Add `funkbox reel voices <reel.json> --line <copy id> [--voices a,b,c]`: it speaks one approved copy line (its say form and pronounce rules, as the render would) in each approved voice (or the listed Kokoro voices), writes <reel>.voices/<voice>.wav and prints each clip's length, so a creator picks the narrator before rendering. It uses the existing per-voice line cache and never touches the copy.",
+ "evidence": [
+  "https://github.com/medevs/awesome-faceless",
+  "https://github.com/remotion-dev/remotion/pull/13268",
+  "https://www.developersdigest.tech/blog/kokoro-local-tts-cpu-friendly"
+ ],
+ "effort": "small",
+ "would_enable": "A tip promo: one approved line in three local voices side by side, pick one, render."
+}

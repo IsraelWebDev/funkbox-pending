@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "A voice for your Short, no cloud: 3 steps with a local Kokoro voice (funkbox)",
+  "description": "A voice for your Short, no cloud: 3 steps.\n1. Turn the voice on in the shot list. 2. Give each shot a line from the approved copy. 3. Render: it speaks, and the music ducks under it.\nThis voice ran on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "text to speech",
+   "kokoro tts",
+   "voiceover",
+   "faceless shorts",
+   "open source",
+   "local ai",
+   "shorts"
+  ]
+ },
+ "x": {
+  "text": "A voice for your Short, no cloud: 3 steps\n\n1. Turn the voice on in the shot list\n2. Give each shot a line from the approved copy\n3. Render: it speaks, the music ducks under it\n\nThis voice ran in IsraelWebDev/funkbox on a 4-core CPU. No GPU.\n\n#TTS"
+ }
+}

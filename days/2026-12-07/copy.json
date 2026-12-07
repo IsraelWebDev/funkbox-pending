@@ -1,0 +1,33 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "A voice for\nyour Short, no cloud:\n3 steps",
+   "say": "A voice for your Short, no cloud. Three steps."
+  },
+  "p1": {
+   "text": "1. Turn the voice on\nin the shot list",
+   "say": "One. Turn the voice on in the shot list."
+  },
+  "p2": {
+   "text": "2. Give each shot\na line from the\napproved copy",
+   "say": "Two. Give each shot a line from the approved copy."
+  },
+  "p3": {
+   "text": "3. Render: it speaks,\nthe music ducks\nunder it",
+   "say": "Three. Render. It speaks, and the music ducks under it."
+  },
+  "p4": {
+   "text": "This voice ran on\na 4-core CPU.\nNo GPU, no cloud."
+  },
+  "end_head": {
+   "text": "Your script, read aloud\non your computer"
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+1
+00:00:00,167 --> 00:00:04,000
+A voice for
+your Short, no cloud:
+3 steps
+
+2
+00:00:04,167 --> 00:00:08,000
+1. Turn the voice on
+in the shot list
+
+3
+00:00:08,167 --> 00:00:12,567
+2. Give each shot
+a line from the
+approved copy
+
+4
+00:00:12,733 --> 00:00:17,133
+3. Render: it speaks,
+the music ducks
+under it
+
+5
+00:00:17,300 --> 00:00:20,567
+This voice ran on
+a 4-core CPU.
+No GPU, no cloud.
