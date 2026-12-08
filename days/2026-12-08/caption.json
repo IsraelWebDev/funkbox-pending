@@ -1,0 +1,19 @@
+{
+ "youtube": {
+  "title": "Myth: let AI edit your video and it changes your words. Fact: the copy lock (funkbox)",
+  "description": "Myth: let AI edit your video and it changes your words.\nIn funkbox, Claude can only propose the wording. You approve it, the approved copy is hash-locked, and every render writes a text audit proving each on-screen string matches it byte for byte. This Short: 9 strings checked, all exact.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "AI video",
+   "Claude",
+   "captions",
+   "open source",
+   "video editing",
+   "MCP",
+   "shorts"
+  ]
+ },
+ "x": {
+  "text": "Myth: let AI edit your video and it changes your words.\n\nIn IsraelWebDev/funkbox, Claude only proposes the words. You approve them, they are hash-locked, and each render proves every caption matches.\n\nThis Short: 9 strings checked, all exact. #ClaudeCode"
+ }
+}

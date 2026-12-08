@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Myth: let AI edit\nyour video and it\nchanges your words."
+  },
+  "p1": {
+   "text": "Fact: Claude can\nonly propose words.\nYou approve them."
+  },
+  "p2": {
+   "text": "The approved copy\nis hash-locked."
+  },
+  "p3": {
+   "text": "Each render proves\nthe captions match,\nbyte for byte."
+  },
+  "p4": {
+   "text": "This Short:\n9 strings checked,\nall exact."
+  },
+  "end_head": {
+   "text": "funkbox"
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

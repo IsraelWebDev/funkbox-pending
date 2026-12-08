@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Re-render (sha 09ece235..., differs from the earlier FAILed render as expected). Check 1: 15 frames extracted across 0-22.6 s and looked at; 22.7 s, 1080x1920 vertical, 30 fps; blackdetect finds no black frames. The previous end-card fault is fixed: brand-split now renders #e0245e panel with white 'funkbox' and 'Free, open source, runs locally.' on #12141c, and both github.com/IsraelWebDev/funkbox URL bars are white on dark and clearly readable. All five captions are legible, inside the frame, in opaque boxes clear of the code-card text; no background text shows beside a box. The audit-shot zoom puts the docs/reel.md title bar close to the top edge, but the bar and its text are fully visible. Check 2: text_audit ok=true (9 entries, all text_exact), lint: OK, voiceover false. Check 3: claims map to F12 (propose/approve/hash-locked), F13 (byte-for-byte audit), M-audit (9 strings, ok, matches the 9 audit entries), F1/F2 and F18; there are no say fields, superlatives, competitors or Anthropic claims, and the in-repo example card text (GLOWMOP) is a funkbox example, not a claim. Check 4: trend is null. Check 5: spelling clean, X text 254 chars with no URL, YouTube title 85 chars. Check 6: the last 14 log entries (12-01 to 12-07) contain no myth-vs-fact or copy-lock (S4) post, so the angle is new. Check 7: there is no owner_approval.json and nothing objectionable in frames or caption.json.",
+  "video_sha256": "09ece235fe7cadf871655344020317f3a5a05ee33da6dd41c7c38b78f2151a6f",
+  "caption_sha256": "4beb58f25ae71d11b3c9aea75251e62e8bfbd55c7b5fa32e5c1e2377d05e4226",
+  "at": "2026-12-08T13:49:24+00:00"
+}

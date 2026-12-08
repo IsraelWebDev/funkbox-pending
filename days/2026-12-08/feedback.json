@@ -1,0 +1,10 @@
+{
+ "observation": "Creators making lo-fi, study and streaming backgrounds are told not to generate an hour of footage: Renderforest's guide to AI visuals for lo-fi and streaming loops (2026-09-08) says a clean 6-10 s master loop 'repeated for an hour is usually more reliable', the audio should stay one continuous file, and the first and last frames must be checked for drift before publishing. Loop presets such as Artlist's 'Endless Loop' sell the same short-loop-as-master workflow. funkbox renders machine-checked seamless loops but stops at the short clip; the long upload is left to the user's editor or OBS.",
+ "suggestion": "Add `funkbox loop extend LOOP.mp4 --minutes 60 [--audio mix.mp3] -o long.mp4`: it first runs the existing seam check on the clip (refusing one that jumps at the join), then repeats it to the target length with a stream copy (no re-encode, seconds not minutes), optionally laying one continuous audio file under it and trimming to the audio's length.",
+ "evidence": [
+  "https://www.renderforest.com/blog/ai-visuals-lofi-streaming-loops",
+  "https://artlist.io/ai/presets/endless-loop"
+ ],
+ "effort": "small",
+ "would_enable": "A use-case promo: one 4-second funkbox loop becomes a 60-minute lo-fi stream background in seconds, with the seam check shown on screen."
+}

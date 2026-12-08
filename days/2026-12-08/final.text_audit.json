@@ -1,0 +1,202 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 107,
+      "text": "Myth: let AI edit\nyour video and it\nchanges your words.",
+      "complete_frame": 63,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Myth: let AI edit",
+        "your video and it",
+        "changes your words."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        107
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "deck",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 113,
+      "last_frame": 233,
+      "text": "Fact: Claude can\nonly propose words.\nYou approve them.",
+      "complete_frame": 181,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Fact: Claude can",
+        "only propose words.",
+        "You approve them."
+      ],
+      "text_exact": true,
+      "frames": [
+        113,
+        233
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "lock",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 239,
+      "last_frame": 341,
+      "text": "The approved copy\nis hash-locked.",
+      "complete_frame": 297,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The approved copy",
+        "is hash-locked."
+      ],
+      "text_exact": true,
+      "frames": [
+        239,
+        341
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "audit",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 347,
+      "last_frame": 467,
+      "text": "Each render proves\nthe captions match,\nbyte for byte.",
+      "complete_frame": 415,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Each render proves",
+        "the captions match,",
+        "byte for byte."
+      ],
+      "text_exact": true,
+      "frames": [
+        347,
+        467
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "proof",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 473,
+      "last_frame": 575,
+      "text": "This Short:\n9 strings checked,\nall exact.",
+      "complete_frame": 531,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short:",
+        "9 strings checked,",
+        "all exact."
+      ],
+      "text_exact": true,
+      "frames": [
+        473,
+        575
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 576,
+      "last_frame": 680,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 576,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        576,
+        680
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 576,
+      "last_frame": 680,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 576,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        576,
+        680
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 586,
+      "last_frame": 680,
+      "text": "funkbox",
+      "complete_frame": 599,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        586,
+        680
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 605,
+      "last_frame": 680,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 605,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        605,
+        680
+      ]
+    }
+  ]
+}

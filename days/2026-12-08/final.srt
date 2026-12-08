@@ -1,0 +1,28 @@
+1
+00:00:00,167 --> 00:00:03,600
+Myth: let AI edit
+your video and it
+changes your words.
+
+2
+00:00:03,767 --> 00:00:07,800
+Fact: Claude can
+only propose words.
+You approve them.
+
+3
+00:00:07,967 --> 00:00:11,400
+The approved copy
+is hash-locked.
+
+4
+00:00:11,567 --> 00:00:15,600
+Each render proves
+the captions match,
+byte for byte.
+
+5
+00:00:15,767 --> 00:00:19,200
+This Short:
+9 strings checked,
+all exact.

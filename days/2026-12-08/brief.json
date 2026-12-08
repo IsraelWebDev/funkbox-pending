@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-08",
+ "format": "myth-vs-fact",
+ "selling_point": "S4",
+ "candidates": [
+  "myth-vs-fact + S4 + 'Myth: hand AI your video edit and you lose control of the words': answered with the copy lock (F12: Claude only proposes wording, you approve it, it is hash-locked) and this Short's own text audit (F13, M-audit). CHOSEN: neither the myth-vs-fact format nor S4 appears in the last 14 posts, and the proof is this very video.",
+  "trend-reaction (genre) + S8 + 'A 10-second loop for an hour-long lo-fi stream': lo-fi and streaming-loop guides (Renderforest, 2026-09-08) teach repeating one clean short loop for an hour, but the guide is older than the 30-day genre window and S8 ran on 11-29; kept as today's product feedback instead.",
+  "owner seed sd-0003 + S2 + 'No NVIDIA card? Time your machine first': still unused, but 11-28 already made that exact how-to from the seed, so it would read as a repeat.",
+  "trend-reaction (event) + S3 + 'December model news': searches for this week's AI video releases returned nothing dated in the last 7 days, so no honest event to ride."
+ ],
+ "trend": null,
+ "angle": "A common worry about letting AI edit your video is that it will change your words. In funkbox it cannot: Claude only proposes wording, you approve it, the approved copy is hash-locked, and every render writes a text audit proving each on-screen string equals that copy byte for byte. This Short's own audit is the proof.",
+ "hook": "Myth: let AI edit your video and it changes your words.",
+ "novelty": "First myth-vs-fact post and the first built around the copy lock (S4) in the last 14 posts: earlier posts quoted the audit's count in passing (11-26), none explained who writes the words and that the approved deck is hash-locked.",
+ "claims": [
+  {"text": "Claude can only propose the words. You approve them.", "fact": "F12"},
+  {"text": "The approved copy is hash-locked.", "fact": "F12"},
+  {"text": "Every render proves each caption matches the approved copy, byte for byte.", "fact": "F13"},
+  {"text": "This Short: 9 strings checked, all exact.", "fact": "M-audit"},
+  {"text": "Free, open source, runs locally", "fact": "F1, F2"},
+  {"text": "Made with funkbox", "fact": "F18"}
+ ]
+}
