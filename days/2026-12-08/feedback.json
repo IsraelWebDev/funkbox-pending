@@ -6,5 +6,6 @@
   "https://artlist.io/ai/presets/endless-loop"
  ],
  "effort": "small",
- "would_enable": "A use-case promo: one 4-second funkbox loop becomes a 60-minute lo-fi stream background in seconds, with the seam check shown on screen."
+ "would_enable": "A use-case promo: one 4-second funkbox loop becomes a 60-minute lo-fi stream background in seconds, with the seam check shown on screen.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/100"
 }
