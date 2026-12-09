@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Looked at 13 frames over final.mp4 (24.23 s, 1080x1920 vertical, 30 fps): captions legible, nothing cut off, no black or glitched frames (one frame mid-wipe transition at 17.1 s, as expected), end card readable (headline, sub, URL top and bottom). Terminal card text sits clear of the bottom-anchored captions and nothing peeks out beside a caption box. text_audit ok:true (9 strings exact) and lint: OK. No voiceover. Claims: loop extend is commit a3985ed (M-commits); funkbox/loops/extend.py checks the seam first, refuses on FAIL, then uses -stream_loop with -c:v copy (no re-encode is true); the CLI prints exactly the format on the card. I re-ran the seam check on assets/loop-lava-lamp.mp4 myself and got the identical line (step 9.90 vs typical 9.76); the clip probes at 4.0 s, so 3600 s = 900 repeats. 4-core CPU, no GPU matches M-machine; free/open source/runs locally is F1/F2; Made with funkbox is F18. No superlatives, competitors or invented numbers. trend null. Spelling clean; X text 249 chars, no URL; YouTube title 77 chars. Not a repeat: no earlier post showed loop extend or long-form output (12-06 was the last whats-new, on focus auto). No owner_approval.json needed; nothing I would not post under the owner's name. Note: the hour file was 21.8 GB (feedback.json); the promo makes no claim about file size, so it is not misleading.",
+  "video_sha256": "3117efe316f26dbc3b13f54e1476b0be083a5b0c8287ec15d0d665d4f5186466",
+  "caption_sha256": "841eb218de69e16170e233f17ae6d5de2497d402e3874ae22395f737b5bba205",
+  "at": "2026-12-09T13:49:32+00:00"
+}

@@ -1,0 +1,2 @@
+ok   seam: seamless: last frame to first is a step of 9.90 vs a typical 9.76
+hour.mp4: 3600 s, the loop 900.0 times

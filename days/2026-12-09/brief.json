@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "format": "whats-new",
+  "selling_point": "S11",
+  "candidates": [
+    "whats-new + S11 + 'A 4-second loop. An hour-long video.': yesterday's loop extend, run for real on today's lava-lamp loop, its terminal output on screen (CHOSEN: new since the last promo, the proof is a real run)",
+    "trend-reaction + S8 + 'The yule log is back. This one is a shader.': ride the holiday fireplace/ambient long-video genre (passed: the sources found were a year or more old, too old for lint's 30-day genre rule)",
+    "feature-spotlight + S2 + 'No NVIDIA card? Your laptop still renders.': owner seed sd-0003 (passed: S2 was the 2026-11-28 how-to's selling point and today has a newer, unseen feature)",
+    "use-case + S1 + 'A study-stream background with no credits': free/local long backgrounds (passed: weaker proof than showing the new command run)"
+  ],
+  "trend": null,
+  "angle": "New in funkbox: loop extend turns a short seamless loop into a long video. Show today's 4 s lava-lamp loop, then the real terminal output of extending it to an hour: seam checked, 3600 s, the loop 900 times, no re-encode.",
+  "hook": "A 4-second loop. An hour-long video.",
+  "novelty": "No post has shown loop extend (added 2026-12-08) or a long-form output; earlier loop posts (11-29 Canvas) were about 3-8 s clips.",
+  "claims": [
+    {"text": "New in funkbox: loop extend repeats a seamless loop into a long video, no re-encode", "fact": "M-commits"},
+    {"text": "The seam is checked by machine first (the real output on screen: ok seam: seamless)", "fact": "F6"},
+    {"text": "Today's 4 s loop became an hour-long video, the loop 900 times (the real run on screen)", "fact": "M-commits"},
+    {"text": "This Short was made on a 4-core CPU with no GPU", "fact": "M-machine"},
+    {"text": "Free, open source, runs locally", "fact": "F1"},
+    {"text": "Made with funkbox", "fact": "F18"}
+  ]
+}

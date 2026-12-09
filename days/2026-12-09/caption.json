@@ -1,0 +1,13 @@
+{
+ "youtube": {
+  "title": "A 4-second loop, an hour-long video: new loop extend in funkbox, no re-encode",
+  "description": "A 4-second loop. An hour-long video.\nNew in funkbox: loop extend checks the loop's seam first, then repeats it with no re-encode. On screen, the real run for this Short: an hour of video, the loop 900 times.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["funkbox", "seamless loop", "lofi background", "shader art", "open source", "video editing", "ambient video", "shorts"]
+ },
+ "x": {
+  "text": "A 4-second loop. An hour-long video.\n\nNew in IsraelWebDev/funkbox: loop extend checks the seam first, then repeats the loop with no re-encode.\n\nThe real run in this Short: an hour, the loop 900 times. Made on a 4-core CPU, no GPU.\n\n#opensource #lofi"
+ },
+ "instagram": {
+  "text": "A 4-second loop. An hour-long video.\nNew in funkbox: loop extend checks the loop's seam by machine first, then repeats it with no re-encode. The terminal on screen is the real run for this Short: an hour of video, the loop 900 times.\nThis Short was made on a 4-core CPU with no GPU.\nFree, open source, runs locally. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#opensource #lofi #seamlessloop #shaderart"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "A 4-second loop.\nAn hour-long video."},
+  "p1": {"text": "New in funkbox:\nloop extend"},
+  "p2": {"text": "Seam checked first.\nThen an hour:\nthe loop 900 times."},
+  "p3": {"text": "No re-encode.\nThe loop just repeats."},
+  "p4": {"text": "This Short: a 4-core\nCPU, no GPU."},
+  "end_head": {"text": "One loop. One hour."},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}

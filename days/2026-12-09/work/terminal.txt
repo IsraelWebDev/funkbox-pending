@@ -1,0 +1,3 @@
+$ python -m funkbox loop extend lava.mp4 --minutes 60 -o hour.mp4
+ok   seam: seamless: last frame to first is a step of 9.90 vs a typical 9.76
+hour.mp4: 3600 s, the loop 900.0 times

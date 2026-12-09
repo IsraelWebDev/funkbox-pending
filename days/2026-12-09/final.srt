@@ -1,0 +1,25 @@
+1
+00:00:00,167 --> 00:00:03,700
+A 4-second loop.
+An hour-long video.
+
+2
+00:00:03,900 --> 00:00:08,133
+New in funkbox:
+loop extend
+
+3
+00:00:08,300 --> 00:00:12,600
+Seam checked first.
+Then an hour:
+the loop 900 times.
+
+4
+00:00:12,800 --> 00:00:17,033
+No re-encode.
+The loop just repeats.
+
+5
+00:00:17,200 --> 00:00:20,733
+This Short: a 4-core
+CPU, no GPU.

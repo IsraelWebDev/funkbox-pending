@@ -1,0 +1,203 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 110,
+      "text": "A 4-second loop.\nAn hour-long video.",
+      "complete_frame": 65,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A 4-second loop.",
+        "An hour-long video."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        110
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "cmd",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 117,
+      "last_frame": 243,
+      "text": "New in funkbox:\nloop extend",
+      "complete_frame": 172,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "New in funkbox:",
+        "loop extend"
+      ],
+      "text_exact": true,
+      "frames": [
+        117,
+        243
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "result",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 249,
+      "last_frame": 377,
+      "text": "Seam checked first.\nThen an hour:\nthe loop 900 times.",
+      "complete_frame": 321,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Seam checked first.",
+        "Then an hour:",
+        "the loop 900 times."
+      ],
+      "text_exact": true,
+      "frames": [
+        249,
+        377
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "repeat",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 384,
+      "last_frame": 510,
+      "text": "No re-encode.\nThe loop just repeats.",
+      "complete_frame": 455,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No re-encode.",
+        "The loop just",
+        "repeats."
+      ],
+      "text_exact": true,
+      "frames": [
+        384,
+        510
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 516,
+      "last_frame": 621,
+      "text": "This Short: a 4-core\nCPU, no GPU.",
+      "complete_frame": 576,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short: a 4-core",
+        "CPU, no GPU."
+      ],
+      "text_exact": true,
+      "frames": [
+        516,
+        621
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 622,
+      "last_frame": 726,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 622,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        622,
+        726
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 622,
+      "last_frame": 726,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 622,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        622,
+        726
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 632,
+      "last_frame": 726,
+      "text": "One loop. One hour.",
+      "complete_frame": 671,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One",
+        "loop.",
+        "One",
+        "hour."
+      ],
+      "text_exact": true,
+      "frames": [
+        632,
+        726
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 677,
+      "last_frame": 726,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 677,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        677,
+        726
+      ]
+    }
+  ]
+}

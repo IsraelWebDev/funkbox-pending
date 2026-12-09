@@ -1,0 +1,11 @@
+{
+  "observation": "Ambient/long-background creators (lo-fi, study, sleep, holiday fireplace uploads) render one short master loop and repeat it for an hour or more (renderforest's lo-fi guide says you do not need to generate an hour of footage; freebeat sells seamless loops capped at 6 minutes for YouTube). Running funkbox's new loop extend on today's promo loop showed the catch: the 4 s lava-lamp loop is a 24 MB, roughly 48 Mbit/s file, so the stream-copied hour was 21.8 GB, impractical to upload, and the command printed nothing about size before writing it.",
+  "suggestion": "Give `funkbox loop extend` a `--bitrate` (e.g. 8M) that re-encodes only the short loop once, keyframe-aligned, before the stream-copy repeat (so an hour still takes seconds), and print the projected output size before writing, warning when it is over a few GB.",
+  "evidence": [
+    "https://www.renderforest.com/blog/ai-visuals-lofi-streaming-loops",
+    "https://freebeat.ai/performance/loop-videos-background-loops",
+    "https://blog.youtube/culture-and-trends/ambient-music/"
+  ],
+  "effort": "small",
+  "would_enable": "A 'one loop, one hour, under 4 GB' promo showing the size before and after, and an honest how-to for study-stream backgrounds."
+}
