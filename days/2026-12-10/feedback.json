@@ -7,5 +7,6 @@
   "https://www.revid.ai/tools/ai-winter-vibe-generator"
  ],
  "effort": "small",
- "would_enable": "A promo showing one loop in every palette on one sheet, then the chosen one rendered and seam-checked: 'pick the colourway before you render'."
+ "would_enable": "A promo showing one loop in every palette on one sheet, then the chosen one rendered and seam-checked: 'pick the colourway before you render'.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/104"
 }
