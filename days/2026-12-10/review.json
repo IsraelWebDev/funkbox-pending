@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames: extracted 14 frames across final.mp4 (1080x1920 vertical, 22.8 s). Captions legible once typed, nothing cut off, no black/glitched frames, end card readable (URL top and bottom, headline, sub). The code card shows the real work/tip.sh, and no background text shows beside the caption box. Audit and lint: final.text_audit.json ok:true (10 strings exact), lint: OK, beat audit ok (max 15.2 ms), no voiceover. Claims: ice/gold are both frozen-kaleido seed 12, and the sidecars are identical except for the palette. I re-ran validate_loop on both recipes and both came back seamless (max_diff 0), so 'Both checked seamless by machine' holds (F6). The maker's separate check-*.log runs errored, but the render's own loop_check and my re-run agree. 12 looks = M-presets = len(PRESETS) 12. 'Under 60 seconds on a 4-core CPU with no GPU' = M-render say_rough (52.9 s) + M-machine. Free/open source/runs locally F1/F2, no video model F19, made with funkbox F18. No superlatives, competitors or Anthropic claims. Trend null. Text: X 242 chars with no URL, YT title 77, IG 341 with no URL or domain, spelling clean. Novelty: first tip format in the last 14 posts. The 12-09 loop post was loop extend, so a single setting changed before/after is a new angle. Nothing off-brand. Minor note: the two script lines also differ in --name (the output filename), so 'one word' refers to the one look setting. The card shows this openly and it is not misleading.",
+  "video_sha256": "5bd26b23df4130462516fce79c8398bfe8a1abded62708e57ade571b1ba1dd21",
+  "caption_sha256": "a7ad3c695e61f565799d957a1c8bd749650a1e7f993443f528e445122bd61225",
+  "at": "2026-12-10T13:49:33+00:00"
+}

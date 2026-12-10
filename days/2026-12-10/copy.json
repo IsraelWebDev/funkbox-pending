@@ -1,0 +1,14 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "Tip: change one word,\nget a new loop"},
+  "p1": {"text": "Same preset. Same seed.\nOnly the palette differs."},
+  "p2": {"text": "palette=ice"},
+  "p3": {"text": "palette=gold"},
+  "p4": {"text": "Both checked seamless\nby machine"},
+  "p5": {"text": "12 ready-made looks\nto start from"},
+  "end_head": {"text": "One word. A new look."},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}

@@ -1,0 +1,2 @@
+usage: funkbox loop fits [-h] --target {canvas,square} [--json] file
+funkbox loop fits: error: the following arguments are required: --target

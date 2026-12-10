@@ -1,0 +1,11 @@
+{
+ "observation": "People making seasonal screen and ambience loops (Christmas screensavers, winter backgrounds) pick a look by regenerating: Morphic's Christmas-screensaver guide says to tweak the prompt and 'regenerate variations', and to keep a short clean loop whose last frame matches the first; CapCut and Revid sell one-off Christmas/winter background generators. Choosing a seasonal colourway is the step they repeat. In funkbox today that means one render per palette: making this Short's ice/gold pair took two full renders, and `loop sheet` only varies the seed, never the palette.",
+ "suggestion": "Add `--palettes` to `funkbox loop sheet` (and a `palettes` argument to the loop_sheet MCP tool): one look and one seed drawn once per palette into a labelled contact sheet (e.g. `loop sheet --preset frozen-kaleido --seed 12 --palettes ice,gold,sunset,candy`), so a creator or Claude can pick the colourway from one still before rendering any loop.",
+ "evidence": [
+  "https://morphic.com/resources/videos/christmas-screensaver",
+  "https://www.capcut.com/create/ai-christmas-backgrounds-snow-effects-videos",
+  "https://www.revid.ai/tools/ai-winter-vibe-generator"
+ ],
+ "effort": "small",
+ "would_enable": "A promo showing one loop in every palette on one sheet, then the chosen one rendered and seam-checked: 'pick the colourway before you render'."
+}

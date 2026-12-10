@@ -1,0 +1,27 @@
+1
+00:00:00,167 --> 00:00:03,433
+Tip: change one word,
+get a new loop
+
+2
+00:00:03,600 --> 00:00:07,600
+Same preset. Same seed.
+Only the palette differs.
+
+3
+00:00:07,800 --> 00:00:10,333
+palette=ice
+
+4
+00:00:10,533 --> 00:00:13,100
+palette=gold
+
+5
+00:00:13,267 --> 00:00:16,567
+Both checked seamless
+by machine
+
+6
+00:00:16,733 --> 00:00:19,300
+12 ready-made looks
+to start from

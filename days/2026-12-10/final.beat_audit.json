@@ -1,0 +1,61 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 86.98,
+  "grid": "detected",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 15.2,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "card",
+      "frame": 103,
+      "time_s": 3.4333,
+      "beat_s": 3.4485,
+      "offset_ms": -15.2,
+      "ok": true
+    },
+    {
+      "cut": "ice",
+      "frame": 228,
+      "time_s": 7.6,
+      "beat_s": 7.5873,
+      "offset_ms": 12.7,
+      "ok": true
+    },
+    {
+      "cut": "gold",
+      "frame": 310,
+      "time_s": 10.3333,
+      "beat_s": 10.3466,
+      "offset_ms": -13.3,
+      "ok": true
+    },
+    {
+      "cut": "check",
+      "frame": 393,
+      "time_s": 13.1,
+      "beat_s": 13.1058,
+      "offset_ms": -5.8,
+      "ok": true
+    },
+    {
+      "cut": "looks",
+      "frame": 497,
+      "time_s": 16.5667,
+      "beat_s": 16.5549,
+      "offset_ms": 11.8,
+      "ok": true
+    },
+    {
+      "cut": "end_card",
+      "frame": 579,
+      "time_s": 19.3,
+      "beat_s": 19.3142,
+      "offset_ms": -14.2,
+      "ok": true
+    }
+  ]
+}

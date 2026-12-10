@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "format": "tip",
+ "selling_point": "S8",
+ "candidates": [
+  "tip + S8 + 'Tip: change one word, get a new loop': the same preset (frozen-kaleido) and seed rendered twice from a real two-line script, palette=ice then palette=gold; both pass funkbox's machine seam check [chosen: first tip in 15 days, first before/after of a look setting, proof is two real loops and their loop_check results]",
+  "trend-reaction (genre) + S8 + 'Animated logo reveals, written as code': ride the Claude Code motion-graphics genre (kinetic title cards, logo reveals) by filling a wordmark with a shader loop [passed: only one source within 30 days (autoae.online, 25 Nov 2026; MindStudio's logo-reveal guide is from July), and text-filled loops were the 11-11 post]",
+  "trend-reaction (genre) + S8 + 'A winter screen loop, seam checked': ride the AI Christmas-ambience/screensaver loops genre [passed: the sources are undated vendor pages, and long ambient loops were yesterday's (12-09) post]",
+  "use-case + S1 + 'A holiday product ad with no credits': ride the 2026 'product photo to video ad' guides [passed: the demo ad and a still-to-ad shot were shown on 11-18 and 12-04; nothing new to prove today]"
+ ],
+ "trend": null,
+ "angle": "A tip for anyone picking a look for a loop: keep the preset and the seed, change one word. The video shows the real two-line script (work/tip.sh) that rendered frozen-kaleido at seed 12 twice, palette=ice and palette=gold, then both loops, each of which passed funkbox's automatic seam check (loop_check 'seamless' in assets/tip/tip-ice.json and tip-gold.json), then a third look from the 12 ready-made presets.",
+ "hook": "Tip: change one word, get a new loop",
+ "novelty": "The first tip post in 15 days and the first before/after of a single look setting: the same loop shown in two palettes side by side in time, from a script whose two lines differ by one word. Earlier loop posts showed a preset grid (11-05), a text mask (11-11), a Spotify Canvas (11-29) and loop length (12-09), never one setting changed.",
+ "claims": [
+  {
+   "text": "Tip: change one word, get a new loop (over the ice loop; the card shows the two commands differ only in palette=ice / palette=gold)",
+   "fact": "F6"
+  },
+  {
+   "text": "Same preset. Same seed. Only the palette differs. (over the real work/tip.sh lines 1-3)",
+   "fact": "F4 F6"
+  },
+  {
+   "text": "palette=ice / palette=gold (each over its own render)",
+   "fact": "F6"
+  },
+  {
+   "text": "Both checked seamless by machine (loop_check status ok, reason 'seamless' in both sidecars)",
+   "fact": "F6"
+  },
+  {
+   "text": "12 ready-made looks to start from",
+   "fact": "M-presets"
+  },
+  {
+   "text": "Free, open source, runs locally (end card, description, X)",
+   "fact": "F1 F2"
+  },
+  {
+   "text": "No video model: the motion is shaders (description, X, Instagram)",
+   "fact": "F19"
+  },
+  {
+   "text": "this Short rendered in under 60 seconds on a 4-core CPU with no GPU (description)",
+   "fact": "M-render M-machine"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

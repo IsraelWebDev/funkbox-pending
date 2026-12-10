@@ -1,0 +1,225 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 102,
+      "text": "Tip: change one word,\nget a new loop",
+      "complete_frame": 60,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Tip: change one",
+        "word,",
+        "get a new loop"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        102
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "card",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 108,
+      "last_frame": 227,
+      "text": "Same preset. Same seed.\nOnly the palette differs.",
+      "complete_frame": 175,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Same preset. Same",
+        "seed.",
+        "Only the palette",
+        "differs."
+      ],
+      "text_exact": true,
+      "frames": [
+        108,
+        227
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "ice",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 234,
+      "last_frame": 309,
+      "text": "palette=ice",
+      "complete_frame": 255,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "palette=ice"
+      ],
+      "text_exact": true,
+      "frames": [
+        234,
+        309
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "gold",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 316,
+      "last_frame": 392,
+      "text": "palette=gold",
+      "complete_frame": 339,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "palette=gold"
+      ],
+      "text_exact": true,
+      "frames": [
+        316,
+        392
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "check",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 398,
+      "last_frame": 496,
+      "text": "Both checked seamless\nby machine",
+      "complete_frame": 454,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Both checked",
+        "seamless",
+        "by machine"
+      ],
+      "text_exact": true,
+      "frames": [
+        398,
+        496
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "looks",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p5",
+      "first_frame": 502,
+      "last_frame": 578,
+      "text": "12 ready-made looks\nto start from",
+      "complete_frame": 546,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "12 ready-made",
+        "looks",
+        "to start from"
+      ],
+      "text_exact": true,
+      "frames": [
+        502,
+        578
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 579,
+      "last_frame": 683,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 579,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        579,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 579,
+      "last_frame": 683,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 579,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        579,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 589,
+      "last_frame": 683,
+      "text": "One word. A new look.",
+      "complete_frame": 632,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One",
+        "word. A",
+        "new",
+        "look."
+      ],
+      "text_exact": true,
+      "frames": [
+        589,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 638,
+      "last_frame": 683,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 638,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        638,
+        683
+      ]
+    }
+  ]
+}

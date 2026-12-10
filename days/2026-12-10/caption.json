@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "Tip: change one word, get a new loop (palette=ice to palette=gold in funkbox)",
+  "description": "Tip: change one word, get a new loop.\nSame preset, same seed, only the palette changed: both renders passed funkbox's machine seam check. No video model: the motion is shaders. This Short rendered in under 60 seconds on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "shader art",
+   "seamless loop",
+   "open source",
+   "GLSL",
+   "loop video",
+   "motion design",
+   "generative art"
+  ]
+ },
+ "x": {
+  "text": "Tip: change one word, get a new loop.\n\nSame preset, same seed in IsraelWebDev/funkbox. Only --set palette=ice became palette=gold, and both renders passed the machine seam check.\n\nNo video model: the motion is shaders.\n\n#shaderart #opensource"
+ },
+ "instagram": {
+  "text": "Tip: change one word, get a new loop.\nSame preset, same seed: only palette=ice became palette=gold, and both renders passed funkbox's machine seam check. No video model, the motion is shaders.\nFree, open source, runs locally. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#shaderart #seamlessloop #generativeart #opensource"
+ }
+}
