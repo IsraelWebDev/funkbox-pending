@@ -1,0 +1,33 @@
+1
+00:00:00,133 --> 00:00:03,200
+AI that writes SVG
+made news this week.
+This sticker was
+exported as SVG.
+
+2
+00:00:03,367 --> 00:00:06,433
+Every layer written
+as vector: shapes
+and lettering
+
+3
+00:00:06,600 --> 00:00:09,100
+PNG, zoomed in:
+soft edges
+
+4
+00:00:09,267 --> 00:00:11,800
+SVG, same zoom:
+still sharp
+
+5
+00:00:11,933 --> 00:00:15,000
+Letters saved as
+outlines: no fonts
+needed to open it
+
+6
+00:00:15,167 --> 00:00:17,667
+Made on a 4-core
+CPU, no GPU

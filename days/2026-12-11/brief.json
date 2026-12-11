@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-11",
+ "format": "trend-reaction",
+ "selling_point": "S9",
+ "candidates": [
+  "trend-reaction + S9 + 'AI that writes SVG made news this week': Alibaba's Qwen team announced Qwen-SVG on 10 Dec (pictures, motion, text and sound written as one SVG file); funkbox's honest link: its posters already export to SVG and PDF with every shape and letter as vector paths, shown by a sticker made on screen and a PNG-vs-SVG zoom at the same magnification [chosen]",
+  "how-to + S2 + 'No NVIDIA card? Check your machine first': owner seed sd-0003 (NVIDIA-first local AI video guides) [passed: 2026-11-28's how-to already rode this seed with doctor --bench]",
+  "use-case + S1 + 'Cut the ums without uploading the talk': cloud filler-word removers with monthly caps (vendor pages) vs F25/F26 on your own computer [passed: filler cuts were 11-23 and 11-24, and the sources were undated vendor pages]",
+  "trend-reaction + S10 + 'FLUX 3.1 Video tops a leaderboard': this week's video-model release [passed: funkbox makes no generated motion (L1, F19), so it could only comment, not show]"
+ ],
+ "trend": {
+  "summary": "Event: on 10 December 2026 Alibaba's Qwen team announced Qwen-SVG, an experimental framework that writes pictures, motion, text and sound as code in one SVG file a browser can open (a technical report and a GitHub page; no weights, code or API released yet). It drew wide coverage the same day (getillustrations, AlphaSignal, MLQ.ai; MLQ.ai reports 650+ GitHub stars and Hacker News discussion). The talk is about pictures as editable vector code instead of pixels.",
+  "kind": "event",
+  "origin": "web",
+  "sources": [
+   {
+    "title": "Qwen SVG vs Unlimited SVG: AI SVG Models Tested (getillustrations)",
+    "url": "https://getillustrations.com/blog/qwen-svg-vs-unlimited-svg/",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Alibaba's Qwen-SVG Packs Images, Video, and Audio Into One Editable File (AlphaSignal)",
+    "url": "https://alphasignal.ai/news/alibaba-s-qwen-svg-packs-images-video-and-audio-into-one-editable-file",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Alibaba's Qwen-SVG Packs Images, Video, and Audio Into One Code File (MLQ.ai)",
+    "url": "https://mlq.ai/news/alibabas-qwen-svg-packs-images-video-and-audio-into-one-code-file/",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "angle": "AI that writes SVG is this week's news. funkbox's honest link is the vector side, not the AI model: a round sticker designed as a funkbox poster (shapes plus ring lettering) is exported as SVG and PDF, the real render log shows every layer written as vector, and the same region zoomed in shows the 1080 px PNG going soft while the exported SVG (placed back into funkbox) stays sharp; the ring lettering is drawn from its outlines, so no fonts are needed to open the file. The video never names another product.",
+ "hook": "AI that writes SVG made news this week. This sticker was exported as SVG.",
+ "novelty": "The first promo about vector export itself, with the proof on screen: the same region of one sticker, zoomed, as PNG (soft) and as SVG (sharp), and the render log listing every layer as vector. Earlier posts only mentioned a vector PDF in passing (12-05); the first round sticker on the channel, and the first tie-in to an AI SVG announcement.",
+ "claims": [
+  {
+   "text": "This sticker was exported as SVG (hook, over the sticker drawn from its exported sticker.svg; assets/vec/sticker.svg, sticker.pdf)",
+   "fact": "F22"
+  },
+  {
+   "text": "Every layer written as vector: shapes and lettering (over the real render log, work/render.log lines 2-3: svg and pdf vector lists hold all 6 layers, pixels {})",
+   "fact": "F22"
+  },
+  {
+   "text": "PNG, zoomed in: soft edges / SVG, same zoom: still sharp (same region at the same magnification: the 1080 px PNG enlarged by an image layer vs the exported SVG drawn as vectors; assets/vec/zoom-png.png, zoom-svg.png)",
+   "fact": "F22"
+  },
+  {
+   "text": "Letters saved as outlines: no fonts needed to open it (text written as shaped glyph outlines; sticker.svg holds 6 paths and no <text> element)",
+   "fact": "F22"
+  },
+  {
+   "text": "Made on a 4-core CPU, no GPU (this Short)",
+   "fact": "M-machine"
+  },
+  {
+   "text": "Sharp at any size. (end card)",
+   "fact": "F22"
+  },
+  {
+   "text": "Free, open source, runs locally (end card, description)",
+   "fact": "F1 F2"
+  },
+  {
+   "text": "posters export to SVG and PDF (description, X, Instagram)",
+   "fact": "F22"
+  },
+  {
+   "text": "Made with funkbox (description)",
+   "fact": "F18"
+  }
+ ]
+}

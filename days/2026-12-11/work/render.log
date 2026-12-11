@@ -1,0 +1,8 @@
+1080x1080 (transparent), 6 layers
+text audit: 3 string(s), all byte-equal to their source
+vector: {"svg": {"vector": ["cut", "disc", "ring", "top", "bottom", "name"], "pixels": {}, "warnings": []}, "pdf": {"vector": ["cut", "disc", "ring", "top", "bottom", "name"], "pixels": {}, "warnings": []}}
+png: /root/promo-state/days/2026-12-11/assets/vec/sticker.png
+svg: /root/promo-state/days/2026-12-11/assets/vec/sticker.svg
+pdf: /root/promo-state/days/2026-12-11/assets/vec/sticker.pdf
+text_audit: /root/promo-state/days/2026-12-11/assets/vec/sticker.text_audit.json
+sidecar: /root/promo-state/days/2026-12-11/assets/vec/sticker.poster.json

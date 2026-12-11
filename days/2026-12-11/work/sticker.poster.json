@@ -1,0 +1,121 @@
+{
+ "version": 1,
+ "name": "sticker",
+ "casual": true,
+ "canvas": {
+  "width": 1080,
+  "height": 1080,
+  "background": "transparent"
+ },
+ "brand": {
+  "primary": "#ffd23f",
+  "secondary": "#0b1a33",
+  "text": "#ffffff",
+  "font_display": "Rubik:900",
+  "font_caption": "Oswald:600"
+ },
+ "layers": [
+  {
+   "id": "cut",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.03,
+     0.03
+    ],
+    [
+     0.97,
+     0.97
+    ]
+   ],
+   "fill": "#ffffff"
+  },
+  {
+   "id": "disc",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.07,
+     0.07
+    ],
+    [
+     0.93,
+     0.93
+    ]
+   ],
+   "fill": "#0b1a33"
+  },
+  {
+   "id": "ring",
+   "type": "shape",
+   "kind": "ellipse",
+   "points": [
+    [
+     0.235,
+     0.235
+    ],
+    [
+     0.765,
+     0.765
+    ]
+   ],
+   "fill": "#e0245e",
+   "stroke": "#ffd23f",
+   "stroke_px": 10
+  },
+  {
+   "id": "top",
+   "type": "text",
+   "text": "FREE \u00b7 OPEN SOURCE",
+   "style": "display",
+   "size": 0.064,
+   "color": "#ffd23f",
+   "wrap": false,
+   "letter_spacing": 0.06,
+   "ring": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.35,
+    "side": "top"
+   }
+  },
+  {
+   "id": "bottom",
+   "type": "text",
+   "text": "RUNS LOCALLY",
+   "style": "display",
+   "size": 0.064,
+   "color": "#ffd23f",
+   "wrap": false,
+   "letter_spacing": 0.06,
+   "ring": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.35,
+    "side": "bottom"
+   }
+  },
+  {
+   "id": "name",
+   "type": "text",
+   "text": "funkbox",
+   "style": "display",
+   "size": 0.1,
+   "x": 0.27,
+   "y": 0.43,
+   "max_width": 0.46,
+   "align": "center",
+   "color": "#ffffff",
+   "wrap": false
+  }
+ ],
+ "export": {
+  "formats": [
+   "png",
+   "svg",
+   "pdf"
+  ]
+ }
+}

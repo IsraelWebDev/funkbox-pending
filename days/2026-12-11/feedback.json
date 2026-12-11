@@ -1,0 +1,11 @@
+{
+ "observation": "On 10 Dec Alibaba's Qwen team announced Qwen-SVG, which writes pictures AND motion as code in one SVG file a browser plays (CodeVideo animates shapes with <animateTransform>); it was covered the same day by AlphaSignal, MLQ.ai and getillustrations, with 650+ GitHub stars and Hacker News discussion (MLQ.ai). The appetite is for animation that stays an editable, resolution-free vector file instead of an MP4. funkbox posters already have a motion block (enter effects, tracks) and already export still SVG, but the animation only comes out as MP4 frames.",
+ "suggestion": "Export an animated poster as an animated SVG: `funkbox poster animate X.poster.json --formats svg` (and the poster_animate tool) writes the poster's vector SVG with its `enter` effects (fade, rise, drop, slide-left, slide-right, pop) as SMIL <animate>/<animateTransform> on each layer's group, with the same timing and easing, looping or holding like the MP4. Start with enter effects on vector layers; layers that are pixels stay pictures, and tracks can follow later.",
+ "evidence": [
+  "https://alphasignal.ai/news/alibaba-s-qwen-svg-packs-images-video-and-audio-into-one-editable-file",
+  "https://mlq.ai/news/alibabas-qwen-svg-packs-images-video-and-audio-into-one-code-file/",
+  "https://getillustrations.com/blog/qwen-svg-vs-unlimited-svg/"
+ ],
+ "effort": "medium",
+ "would_enable": "A promo where the sticker's lettering rises in as a single animated SVG that plays in any browser at any size, with the file size beside the MP4's."
+}

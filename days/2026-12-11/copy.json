@@ -1,0 +1,32 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "AI that writes SVG\nmade news this week.\nThis sticker was\nexported as SVG."
+  },
+  "p1": {
+   "text": "Every layer written\nas vector: shapes\nand lettering"
+  },
+  "p2": {
+   "text": "PNG, zoomed in:\nsoft edges"
+  },
+  "p3": {
+   "text": "SVG, same zoom:\nstill sharp"
+  },
+  "p4": {
+   "text": "Letters saved as\noutlines: no fonts\nneeded to open it"
+  },
+  "p5": {
+   "text": "Made on a 4-core\nCPU, no GPU"
+  },
+  "end_head": {
+   "text": "Sharp at any size."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

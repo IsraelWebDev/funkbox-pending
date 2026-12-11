@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "name": "zoom-mid",
+ "casual": true,
+ "canvas": {
+  "width": 1080,
+  "height": 1080,
+  "background": "transparent"
+ },
+ "layers": [
+  {
+   "id": "sticker",
+   "type": "svg",
+   "path": "/root/promo-state/days/2026-12-11/assets/vec/sticker.svg",
+   "x": -1.5629629629629629,
+   "y": -1.4222222222222223,
+   "width": 4.0
+  }
+ ],
+ "export": {
+  "formats": [
+   "svg"
+  ]
+ }
+}

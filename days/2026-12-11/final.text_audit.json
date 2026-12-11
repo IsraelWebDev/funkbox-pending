@@ -1,0 +1,224 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 4,
+      "last_frame": 95,
+      "text": "AI that writes SVG\nmade news this week.\nThis sticker was\nexported as SVG.",
+      "complete_frame": 58,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "AI that writes SVG",
+        "made news this week.",
+        "This sticker was",
+        "exported as SVG."
+      ],
+      "text_exact": true,
+      "frames": [
+        4,
+        95
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "card",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 101,
+      "last_frame": 192,
+      "text": "Every layer written\nas vector: shapes\nand lettering",
+      "complete_frame": 153,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every layer written",
+        "as vector: shapes",
+        "and lettering"
+      ],
+      "text_exact": true,
+      "frames": [
+        101,
+        192
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "png",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 198,
+      "last_frame": 272,
+      "text": "PNG, zoomed in:\nsoft edges",
+      "complete_frame": 240,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "PNG, zoomed in:",
+        "soft edges"
+      ],
+      "text_exact": true,
+      "frames": [
+        198,
+        272
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "svg",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 278,
+      "last_frame": 353,
+      "text": "SVG, same zoom:\nstill sharp",
+      "complete_frame": 321,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "SVG, same zoom:",
+        "still sharp"
+      ],
+      "text_exact": true,
+      "frames": [
+        278,
+        353
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "outlines",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 358,
+      "last_frame": 449,
+      "text": "Letters saved as\noutlines: no fonts\nneeded to open it",
+      "complete_frame": 410,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Letters saved as",
+        "outlines: no fonts",
+        "needed to open it"
+      ],
+      "text_exact": true,
+      "frames": [
+        358,
+        449
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p5",
+      "first_frame": 455,
+      "last_frame": 529,
+      "text": "Made on a 4-core\nCPU, no GPU",
+      "complete_frame": 498,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Made on a 4-core",
+        "CPU, no GPU"
+      ],
+      "text_exact": true,
+      "frames": [
+        455,
+        529
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 530,
+      "last_frame": 634,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 530,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        530,
+        634
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 530,
+      "last_frame": 634,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 530,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        530,
+        634
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 540,
+      "last_frame": 634,
+      "text": "Sharp at any size.",
+      "complete_frame": 577,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Sharp at",
+        "any size."
+      ],
+      "text_exact": true,
+      "frames": [
+        540,
+        634
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 583,
+      "last_frame": 634,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 583,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        583,
+        634
+      ]
+    }
+  ]
+}

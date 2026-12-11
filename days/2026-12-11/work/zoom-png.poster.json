@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "name": "zoom-png",
+ "casual": true,
+ "canvas": {
+  "width": 1080,
+  "height": 1920,
+  "background": "#070b16"
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "type": "gradient",
+   "kind": "radial",
+   "stops": [
+    "#1d2b4f",
+    "#070b16"
+   ],
+   "cx": 0.5,
+   "cy": 0.45,
+   "radius": 0.8
+  },
+  {
+   "id": "sticker",
+   "type": "image",
+   "path": "/root/promo-state/days/2026-12-11/assets/vec/sticker.png",
+   "fit": "cover",
+   "pre": [
+    {
+     "op": "crop",
+     "x": 0.4740740740740741,
+     "y": 0.4398148148148148,
+     "w": 0.08333333333333333,
+     "h": 0.14814814814814814
+    }
+   ]
+  }
+ ],
+ "export": {
+  "formats": [
+   "png"
+  ]
+ }
+}
