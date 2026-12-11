@@ -7,5 +7,6 @@
   "https://getillustrations.com/blog/qwen-svg-vs-unlimited-svg/"
  ],
  "effort": "medium",
- "would_enable": "A promo where the sticker's lettering rises in as a single animated SVG that plays in any browser at any size, with the file size beside the MP4's."
+ "would_enable": "A promo where the sticker's lettering rises in as a single animated SVG that plays in any browser at any size, with the file size beside the MP4's.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/105"
 }
