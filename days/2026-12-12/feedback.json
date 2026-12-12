@@ -6,5 +6,6 @@
   "https://createmotion.io/"
  ],
  "effort": "medium",
- "would_enable": "A promo where the same shader is an MP4 Short and a live web page: 'one shader, a video and a website background'."
+ "would_enable": "A promo where the same shader is an MP4 Short and a live web page: 'one shader, a video and a website background'.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/106"
 }
