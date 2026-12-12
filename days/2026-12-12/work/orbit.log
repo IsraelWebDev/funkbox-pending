@@ -1,0 +1,5 @@
+120 frames 1080x1920 in 10.8s (11.1 fps)
+  mp4  out/orbit-dots.mp4
+  png  out/orbit-dots.png
+  json out/orbit-dots.json
+loop_check: ok seamless

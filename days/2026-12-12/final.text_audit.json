@@ -1,0 +1,224 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 88,
+      "text": "Motion graphics\nwritten as code:\n3 steps",
+      "complete_frame": 52,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Motion graphics",
+        "written as code:",
+        "3 steps"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        88
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "shader",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 94,
+      "last_frame": 195,
+      "text": "1. Claude writes\na GLSL shader",
+      "complete_frame": 151,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. Claude writes",
+        "a GLSL shader"
+      ],
+      "text_exact": true,
+      "frames": [
+        94,
+        195
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "render",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 201,
+      "last_frame": 284,
+      "text": "2. funkbox renders\nit at 1080x1920",
+      "complete_frame": 248,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. funkbox renders",
+        "it at 1080x1920"
+      ],
+      "text_exact": true,
+      "frames": [
+        201,
+        284
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "seam",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 290,
+      "last_frame": 373,
+      "text": "3. A machine\nchecks the seam",
+      "complete_frame": 337,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. A machine",
+        "checks the seam"
+      ],
+      "text_exact": true,
+      "frames": [
+        290,
+        373
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "loop",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 379,
+      "last_frame": 480,
+      "text": "The last frame flows\ninto the first",
+      "complete_frame": 436,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The last frame flows",
+        "into the first"
+      ],
+      "text_exact": true,
+      "frames": [
+        379,
+        480
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "mcp",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p5",
+      "first_frame": 486,
+      "last_frame": 569,
+      "text": "Ask for one in\nClaude Code:\n58 MCP tools",
+      "complete_frame": 533,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Ask for one in",
+        "Claude Code:",
+        "58 MCP tools"
+      ],
+      "text_exact": true,
+      "frames": [
+        486,
+        569
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 570,
+      "last_frame": 674,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 570,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        570,
+        674
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 570,
+      "last_frame": 674,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 570,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        570,
+        674
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 580,
+      "last_frame": 674,
+      "text": "Your shader. A seamless loop.",
+      "complete_frame": 640,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Your",
+        "shader. A",
+        "seamless",
+        "loop."
+      ],
+      "text_exact": true,
+      "frames": [
+        580,
+        674
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 646,
+      "last_frame": 674,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 646,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        646,
+        674
+      ]
+    }
+  ]
+}

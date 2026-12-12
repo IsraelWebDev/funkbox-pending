@@ -1,0 +1,31 @@
+1
+00:00:00,167 --> 00:00:02,967
+Motion graphics
+written as code:
+3 steps
+
+2
+00:00:03,133 --> 00:00:06,533
+1. Claude writes
+a GLSL shader
+
+3
+00:00:06,700 --> 00:00:09,500
+2. funkbox renders
+it at 1080x1920
+
+4
+00:00:09,667 --> 00:00:12,467
+3. A machine
+checks the seam
+
+5
+00:00:12,633 --> 00:00:16,033
+The last frame flows
+into the first
+
+6
+00:00:16,200 --> 00:00:19,000
+Ask for one in
+Claude Code:
+58 MCP tools

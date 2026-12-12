@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 4.0,
+    "seed": 12
+  },
+  "palette": {
+    "name": "vapor",
+    "cycles": 1
+  },
+  "layers": [
+    {
+      "type": "shader",
+      "shader": "orbit_dots.frag",
+      "source": "// orbit_dots: rings of glowing dots, each ring turning a whole number of times per loop\nuniform int k_rings; // @param 7 11 10\nuniform int k_dots;  // @param 8 16 12\nvec4 effect(vec2 p) {\n  float r = length(p), a = atan(p.y, p.x);\n  vec3 col = vec3(0.02, 0.01, 0.05);\n  for (int i = 1; i <= 11; i++) {\n    if (i > k_rings) break;\n    float fi = float(i);\n    float R = 0.15 * fi;\n    float dir = (i % 2 == 0) ? 1.0 : -1.0;\n    float n = float(k_dots + 2 * i);\n    float aa = a + dir * iPhase * float(1 + i % 3) / n;\n    float cell = fract(aa * n / 6.2831853 + 0.5) - 0.5;\n    float d = length(vec2(cell * 6.2831853 * R / n, r - R));\n    float pulse = 0.5 + 0.5 * sin(fi * 0.9 - 2.0 * iPhase);\n    float glow = 0.0009 / (d * d + 0.00025) * (0.3 + 0.7 * pulse);\n    col += palette(fi / 11.0 + 0.08 * cell) * glow * 0.5;\n  }\n  col += palette(r * 0.4 + 0.5) * 0.12 * smoothstep(1.8, 0.0, r);\n  return vec4(1.0 - exp(-col * 1.6), 1.0);\n}\n",
+      "source_sha256": "03cf159416ccc4a62b649ccb10d4765f6f4d4b4d2b6a8a3cb54ae13aeb40732f",
+      "params": {
+        "k_rings": 10,
+        "k_dots": 10
+      },
+      "blend": "normal",
+      "opacity": 1.0
+    }
+  ],
+  "post": [],
+  "outputs": {
+    "mp4": "out/orbit-dots.mp4",
+    "png": "out/orbit-dots.png",
+    "json": "out/orbit-dots.json"
+  },
+  "loop_check": {
+    "status": "ok",
+    "max_diff": 1,
+    "bad_pixel_frac": 0.0,
+    "seam_step": 1.5143,
+    "typical_step": 1.3735,
+    "reason": "seamless"
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Motion graphics\nwritten as code:\n3 steps"
+  },
+  "p1": {
+   "text": "1. Claude writes\na GLSL shader"
+  },
+  "p2": {
+   "text": "2. funkbox renders\nit at 1080x1920"
+  },
+  "p3": {
+   "text": "3. A machine\nchecks the seam"
+  },
+  "p4": {
+   "text": "The last frame flows\ninto the first"
+  },
+  "p5": {
+   "text": "Ask for one in\nClaude Code:\n58 MCP tools"
+  },
+  "end_head": {
+   "text": "Your shader. A seamless loop."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-12",
+ "format": "how-to",
+ "selling_point": "S3",
+ "candidates": [
+  "how-to + S3 + 'Motion graphics written as code: 3 steps': ride the Claude-made motion-graphics genre (galleries of animations Claude writes as code) with a NEW GLSL shader written in this run, rendered by funkbox at 1080x1920 and passed by its machine seam check [chosen: first promo in 14 days with a shader written that day; the code, the command and the seam check on screen are the real files]",
+  "use-case + S6 + 'Shop photos to a vertical promo': ride Google Labs' Pomelli video formats (7 Dec) with stills moved by framing that only crops and scales [passed: still-to-motion with the same FastSD stills was shown on 11-18 and 12-04; nothing new to prove]",
+  "behind-the-scenes + S7 + 'Every cut in this Short is within N ms of the beat': the day's M-beats [passed: beat-cut posts on 11-21 and 11-26, and S7 was used 12-07]",
+  "myth-vs-fact + S1 + provenance/AI-marking talk this week (SynthID Detector update, EU marking rule) [passed: regulation is close to politics, and F19 'no video model' was the 12-10 line]"
+ ],
+ "trend": {
+  "summary": "A genre this season: motion graphics made by Claude writing the animation as code (HTML/Canvas, SVG, Three.js, WebGL and shaders) and rendering every frame, with no video model. Galleries collect them: the motif 'Motion Index' lists 5,452 videos from 3,858 creators, updated daily from X and Reddit (last update Dec 11, 2026, with a 'WebGL & shaders' category); Awesome Claude's gallery lists 487 videos by 396 creators (updated Nov 30, 2026) and says Claude writes the animation as code.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video shows funkbox making a piece in this style: a GLSL fragment shader (rings of dots turning a whole number of times per loop) written in this run (work/orbit_dots.frag), rendered by the real command (work/orbit.sh) to a 1080x1920 4 s loop, whose printed output and loop_check 'ok seamless' are shown (work/orbit.log); the hook, loop and closing shots are that rendered loop.",
+  "sources": [
+   {
+    "title": "motif: The Motion Index, animations and motion graphics made with Claude",
+    "url": "https://createmotion.io/",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Claude motion graphics gallery (Awesome Claude)",
+    "url": "https://awesomeclaude.ai/claude-motion-graphics",
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ "angle": "People are making motion graphics by having Claude write code. funkbox is that workflow for seamless loops, in 3 real steps: Claude writes a GLSL shader (the real file from this run), funkbox renders it at 1080x1920 (the real command), and a machine checks that the last frame flows into the first (the real output: loop_check ok seamless). Then the loop itself, and how to ask for one in Claude Code (58 MCP tools).",
+ "hook": "Motion graphics written as code: 3 steps",
+ "novelty": "No post in the last 14 showed a shader written that day: the loop posts used preset looks (12-09, 12-10). It is the first numbered how-to on loops, and the first to put the shader source, the render command and the seam check result on screen in order.",
+ "claims": [
+  {
+   "text": "Motion graphics written as code: 3 steps (over the loop rendered from the shader on screen)",
+   "fact": "F6"
+  },
+  {
+   "text": "1. Claude writes a GLSL shader (over work/orbit_dots.frag lines 4-16, written in this run)",
+   "fact": "F4 F6"
+  },
+  {
+   "text": "2. funkbox renders it at 1080x1920 (over the real command, work/orbit.sh)",
+   "fact": "F6"
+  },
+  {
+   "text": "3. A machine checks the seam (over work/orbit.log: loop_check ok seamless)",
+   "fact": "F6"
+  },
+  {
+   "text": "The last frame flows into the first",
+   "fact": "F6"
+  },
+  {
+   "text": "Ask for one in Claude Code: 58 MCP tools",
+   "fact": "F4 M-tools"
+  },
+  {
+   "text": "Your shader. A seamless loop. / Free, open source, runs locally (end card, description, X)",
+   "fact": "F6 F1 F2"
+  },
+  {
+   "text": "No video model: the motion is a shader (description, X, Instagram)",
+   "fact": "F19"
+  },
+  {
+   "text": "This Short rendered in under 60 seconds on a 4-core CPU with no GPU (description)",
+   "fact": "M-render M-machine"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

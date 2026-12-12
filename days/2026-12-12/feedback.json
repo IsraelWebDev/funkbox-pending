@@ -1,0 +1,10 @@
+{
+ "observation": "Creators making Claude motion graphics write them as browser code (HTML/Canvas, SVG, Three.js, WebGL): the galleries say Claude writes the animation as code and a headless browser renders it to MP4 (Awesome Claude gallery, 30 Nov), and the motif archive of 5,452 Claude-made videos has a 'WebGL & shaders' category (updated 11 Dec). Their output lives on web pages as much as in feeds. funkbox's shader loops only come out as MP4/GIF/WebM/APNG files, so a loop cannot be dropped into a web page as live, sharp-at-any-size code.",
+ "suggestion": "Add `funkbox loop export-html`: write one self-contained .html file that runs a single-shader loop recipe live in the browser with WebGL2 (the same GLSL, palette, params and seed, iPhase driven by the clock with the same period), so the loop that was rendered to MP4 can also be a website background or hero at any resolution. Start with one shader layer and no post passes; refuse recipes it cannot reproduce.",
+ "evidence": [
+  "https://awesomeclaude.ai/claude-motion-graphics",
+  "https://createmotion.io/"
+ ],
+ "effort": "medium",
+ "would_enable": "A promo where the same shader is an MP4 Short and a live web page: 'one shader, a video and a website background'."
+}

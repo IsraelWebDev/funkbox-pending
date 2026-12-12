@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "Motion graphics written as code: a GLSL shader to a seamless loop in 3 steps (funkbox)",
+  "description": "Motion graphics written as code: 3 steps.\n1. Claude writes a GLSL shader. 2. funkbox renders it at 1080x1920. 3. A machine checks the seam: the last frame flows into the first. No video model: the motion is the shader. This Short rendered in under 60 seconds on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "GLSL",
+   "shader art",
+   "motion graphics",
+   "Claude Code",
+   "seamless loop",
+   "open source",
+   "MCP"
+  ]
+ },
+ "x": {
+  "text": "Motion graphics written as code: 3 steps\n\n1. Claude writes a GLSL shader\n2. IsraelWebDev/funkbox renders it at 1080x1920\n3. A machine checks the seam: the last frame flows into the first\n\nNo video model, the motion is the shader.\n\n#ClaudeCode #shaderart"
+ },
+ "instagram": {
+  "text": "Motion graphics written as code: 3 steps.\n1. Claude writes a GLSL shader. 2. funkbox renders it at 1080x1920. 3. A machine checks the seam: the last frame flows into the first.\nNo video model, the motion is the shader. Free, open source, runs locally. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#shaderart #motiongraphics #glsl #ClaudeCode #opensource"
+ }
+}
