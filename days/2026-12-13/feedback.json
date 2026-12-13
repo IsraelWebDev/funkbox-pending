@@ -8,5 +8,6 @@
   "https://www.producthunt.com/products/whispercaptions"
  ],
  "effort": "small",
- "would_enable": "A promo that reads a script aloud, transcribes it on the CPU and shows the exact words where the take and the script differ, with their times."
+ "would_enable": "A promo that reads a script aloud, transcribes it on the CPU and shows the exact words where the take and the script differ, with their times.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/107"
 }
