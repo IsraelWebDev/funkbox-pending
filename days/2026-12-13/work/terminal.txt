@@ -1,0 +1,4 @@
+$ python -m funkbox video transcribe demo-ad.mp4 --language en --out .
+26 words, 23.4s, language en, model small, average confidence 0.90
+words: /root/promo-state/days/2026-12-13/work/demo-ad-transcript.words.json
+srt: /root/promo-state/days/2026-12-13/work/demo-ad-transcript.srt

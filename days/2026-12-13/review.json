@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Re-render reviewed (video sha ef7bc2ea..., differs from the earlier FAIL as expected). Check 1: 22.83 s, 1080x1920 vertical, 30 fps; looked at 14 frames incl. the last frame of the run shot (n=318) and words shot (n=458) at full res. The earlier FAIL is fixed: terminal card now wraps the output line ('26 words, 23.4s, language en, model / small, average confidence 0.90') and nothing reaches the right edge at the end of the push-in; traffic-light dots and title bar intact. Captions legible, no background text peeking beside caption boxes, end card readable (headline, sub, URL top/bottom), ffmpeg blackdetect finds no black segments, no glitches. Check 2: text_audit ok:true (9 strings exact), lint: OK, voiceover false. Check 3: claims map to F25 (transcribe, word-level timings, local), F26 (proposes filler cut, you approve), F1/F2 (free, open source, no cloud, no API keys), M-machine; no superlatives/competitors/testimonials. On-screen terminal and words.json match work/terminal.txt and work/demo-ad-transcript.words.json ('Look' 0.0-0.26, 'closer.' 0.26-0.74), and the demo-ad clip shown says 'Look closer.'. Check 4: trend null. Check 5: spelling fine; X 242 chars no URL; YT title 76; IG 389 no URL/domain. Check 6: speech-to-text transcript angle is new vs the last 14 posts (12-07..12-12: voice, copy lock, loop extend, palette tip, SVG, GLSL). Check 7: nothing objectionable; no owner_approval needed.",
+  "video_sha256": "ef7bc2eae536c8f8cc195346cc01a788c527abfb92d35931648e752a58091cae",
+  "caption_sha256": "9d4e40b511720247cff574929a95d81b2b70ef31adc5fb1f346f4b266a0d3a03",
+  "at": "2026-12-13T13:53:03+00:00"
+}

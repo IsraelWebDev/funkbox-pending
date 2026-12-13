@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "Speech to text, word by word, on your own computer: funkbox video transcribe",
+  "description": "Speech to text, word by word, on your own computer.\nfunkbox video transcribe ran on our demo ad for this Short: every word got a start and an end in seconds, and the audio never left the machine. From there it can propose cutting the ums, for you to approve.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "speech to text",
+   "transcription",
+   "whisper",
+   "captions",
+   "open source",
+   "local AI",
+   "video editing",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "Speech to text, word by word, on your own computer.\n\nIsraelWebDev/funkbox transcribed our demo ad for this Short: every word with its start and end in seconds. No cloud, no API keys. Next it can propose cutting the ums.\n\n#opensource #captions"
+ },
+ "instagram": {
+  "text": "Speech to text, word by word, on your own computer.\nfunkbox transcribed our demo ad for this Short: every word got a start and an end in seconds, and the audio never left the machine. From there it can propose cutting the ums, for you to approve.\nFree, open source, no cloud. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#speechtotext #captions #videoediting #opensource"
+ }
+}

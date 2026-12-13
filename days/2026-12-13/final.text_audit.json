@@ -1,0 +1,205 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 119,
+      "text": "Speech to text,\nword by word,\non your own computer",
+      "complete_frame": 70,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Speech to text,",
+        "word by word,",
+        "on your own computer"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        119
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "ad",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 125,
+      "last_frame": 199,
+      "text": "Our demo ad says\nthis out loud",
+      "complete_frame": 168,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Our demo ad says",
+        "this out loud"
+      ],
+      "text_exact": true,
+      "frames": [
+        125,
+        199
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "run",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 205,
+      "last_frame": 319,
+      "text": "One command.\nThe audio never\nleaves your computer.",
+      "complete_frame": 269,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One command.",
+        "The audio never",
+        "leaves your computer."
+      ],
+      "text_exact": true,
+      "frames": [
+        205,
+        319
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "words",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 325,
+      "last_frame": 459,
+      "text": "Every word gets\na start and an end,\nin seconds",
+      "complete_frame": 401,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every word gets",
+        "a start and an end,",
+        "in seconds"
+      ],
+      "text_exact": true,
+      "frames": [
+        325,
+        459
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "cut",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 465,
+      "last_frame": 579,
+      "text": "Then it proposes\ncutting the ums.\nYou approve the cut.",
+      "complete_frame": 529,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Then it proposes",
+        "cutting the ums.",
+        "You approve the cut."
+      ],
+      "text_exact": true,
+      "frames": [
+        465,
+        579
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 580,
+      "last_frame": 684,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 580,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        580,
+        684
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 580,
+      "last_frame": 684,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 580,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        580,
+        684
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 590,
+      "last_frame": 684,
+      "text": "Speech to text\non your computer",
+      "complete_frame": 654,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Speech to",
+        "text",
+        "on your",
+        "computer"
+      ],
+      "text_exact": true,
+      "frames": [
+        590,
+        684
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 660,
+      "last_frame": 684,
+      "text": "Free, open source, no cloud.",
+      "complete_frame": 660,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source, no",
+        "cloud."
+      ],
+      "text_exact": true,
+      "frames": [
+        660,
+        684
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-13",
+ "format": "feature-spotlight",
+ "selling_point": "S1",
+ "candidates": [
+  "feature-spotlight + S1 + 'Speech to text, word by word, on your own computer': funkbox video transcribe run on the demo ad for this Short, its real terminal line and words.json on screen, then the filler cut it proposes (F25, F26, F2) [chosen: no promo has ever shown the transcriber's output; creators keep reaching for local Whisper caption tools to avoid uploads and caption paywalls]",
+  "feature-spotlight + S7 + 'References in, one short with sound': ride Black Forest Labs' FLUX 3.1 Video launch (9 Dec, reference-to-video from up to 8 images, clips and audio) with funkbox's stills + clips + music cut on the beat [passed: funkbox generates no video, so the tie-in is forced, and 'no video model' was 12-12's line]",
+  "use-case + S5 + 'Holiday hours for a local shop, one edit, four feed sizes' (Creatify's holiday-ads guide: real hours and prices on the end card) [passed: 'one edit, four feed sizes' posted on 12-03]",
+  "behind-the-scenes + S7 + 'Every cut within 2 ms of the beat' (today's M-beats) [passed: beat accuracy already ran on 11-26 and was passed over twice since as a repeat]",
+  "how-to + S2 (owner seed sd-0003, no NVIDIA card) [passed: how-to ran yesterday, and the seed was ridden on 11-28 with doctor --bench]"
+ ],
+ "trend": null,
+ "angle": "Creators who want captions and transcripts keep looking for Whisper tools that run locally instead of uploading. funkbox has one built in: this Short runs funkbox video transcribe on its own demo ad and shows the real result, the terminal line and the words.json with each word's start and end, then names the next step it enables (a filler cut proposed for approval).",
+ "hook": "Speech to text, word by word, on your own computer",
+ "novelty": "No promo has shown funkbox's speech to text: the earlier filler-cut post (11-24) showed a before/after, never the transcript. This is the first time the real words.json, with word-level start and end times, is on screen, from a run made for this Short.",
+ "claims": [
+  {"text": "Speech to text, word by word, on your own computer", "fact": "F25"},
+  {"text": "Our demo ad says this out loud (its voiceover, transcribed in this run)", "fact": "F25"},
+  {"text": "One command. The audio never leaves your computer.", "fact": "F25"},
+  {"text": "Every word gets a start and an end, in seconds", "fact": "F25"},
+  {"text": "Then it proposes cutting the ums. You approve the cut.", "fact": "F26"},
+  {"text": "Free, open source, no cloud", "fact": "F1"},
+  {"text": "no accounts, no API keys", "fact": "F2"},
+  {"text": "made on a 4-core CPU with no GPU", "fact": "M-machine"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "Speech to text,\nword by word,\non your own computer"},
+  "p1": {"text": "Our demo ad says\nthis out loud"},
+  "p2": {"text": "One command.\nThe audio never\nleaves your computer."},
+  "p3": {"text": "Every word gets\na start and an end,\nin seconds"},
+  "p4": {"text": "Then it proposes\ncutting the ums.\nYou approve the cut."},
+  "end_head": {"text": "Speech to text\non your computer"},
+  "end_sub": {"text": "Free, open source, no cloud."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}

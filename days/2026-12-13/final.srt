@@ -1,0 +1,28 @@
+1
+00:00:00,167 --> 00:00:04,000
+Speech to text,
+word by word,
+on your own computer
+
+2
+00:00:04,167 --> 00:00:06,667
+Our demo ad says
+this out loud
+
+3
+00:00:06,833 --> 00:00:10,667
+One command.
+The audio never
+leaves your computer.
+
+4
+00:00:10,833 --> 00:00:15,333
+Every word gets
+a start and an end,
+in seconds
+
+5
+00:00:15,500 --> 00:00:19,333
+Then it proposes
+cutting the ums.
+You approve the cut.

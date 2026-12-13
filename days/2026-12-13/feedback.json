@@ -1,0 +1,12 @@
+{
+ "observation": "Creators who caption with local Whisper tools (AutoSubs, Scribe, WhisperCaptions, a browser-tab Whisper on dev.to) mostly start from a script they already wrote, and the transcript gets names wrong. Today funkbox transcribed its own demo ad: the brand GLOWMOP came back as 'Glomop', 'paws' as 'pores' and 'Lifts' as 'Lift'. funkbox's subtitles already draw the script's text and only borrow the times, but nothing tells a creator where the recording and the script disagree (a misread line, a dropped word, or a name the model needs as a prompt).",
+ "suggestion": "Add --script <file> to `funkbox video transcribe` (and a script parameter to the video_transcribe MCP tool): align the transcript with the script word by word (difflib, as promo/hear.py does for the promos) and write <name>.script-check.json plus a printed list of each difference with its time, e.g. '17.6s heard \"pores\", script \"paws\"', so the creator knows which lines to re-record or which names to pass as --prompt.",
+ "evidence": [
+  "https://github.com/tmoroney/auto-subs",
+  "https://dev.to/aralroca/i-stopped-paying-for-subtitle-services-after-running-whisper-in-a-browser-tab-1bd8",
+  "https://hexwright-studios.itch.io/scribe",
+  "https://www.producthunt.com/products/whispercaptions"
+ ],
+ "effort": "small",
+ "would_enable": "A promo that reads a script aloud, transcribes it on the CPU and shows the exact words where the take and the script differ, with their times."
+}
