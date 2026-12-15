@@ -1,0 +1,200 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 106,
+      "text": "Tip: keep the words\nout of the picture.",
+      "complete_frame": 62,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Tip: keep the words",
+        "out of the picture."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        106
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "scenes",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 112,
+      "last_frame": 214,
+      "text": "FastSD drew\nthe scenes for\nour demo ad.",
+      "complete_frame": 170,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "FastSD drew",
+        "the scenes for",
+        "our demo ad."
+      ],
+      "text_exact": true,
+      "frames": [
+        112,
+        214
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "label",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 220,
+      "last_frame": 321,
+      "text": "The bottle's label\nis drawn by code.",
+      "complete_frame": 277,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The bottle's label",
+        "is drawn by code."
+      ],
+      "text_exact": true,
+      "frames": [
+        220,
+        321
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "deck",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 327,
+      "last_frame": 449,
+      "text": "Captions come from\nthe copy you approve.",
+      "complete_frame": 396,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Captions come from",
+        "the copy you approve."
+      ],
+      "text_exact": true,
+      "frames": [
+        327,
+        449
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "audit",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 455,
+      "last_frame": 578,
+      "text": "Every render checks\nthem. This Short:\n9 of 9 exact.",
+      "complete_frame": 524,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every render checks",
+        "them. This Short:",
+        "9 of 9 exact."
+      ],
+      "text_exact": true,
+      "frames": [
+        455,
+        578
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 579,
+      "last_frame": 683,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 579,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        579,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 579,
+      "last_frame": 683,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 579,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        579,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 589,
+      "last_frame": 683,
+      "text": "funkbox",
+      "complete_frame": 602,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        589,
+        683
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 608,
+      "last_frame": 683,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 608,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        608,
+        683
+      ]
+    }
+  ]
+}

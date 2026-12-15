@@ -1,0 +1,26 @@
+1
+00:00:00,167 --> 00:00:03,567
+Tip: keep the words
+out of the picture.
+
+2
+00:00:03,733 --> 00:00:07,167
+FastSD drew
+the scenes for
+our demo ad.
+
+3
+00:00:07,333 --> 00:00:10,733
+The bottle's label
+is drawn by code.
+
+4
+00:00:10,900 --> 00:00:15,000
+Captions come from
+the copy you approve.
+
+5
+00:00:15,167 --> 00:00:19,300
+Every render checks
+them. This Short:
+9 of 9 exact.

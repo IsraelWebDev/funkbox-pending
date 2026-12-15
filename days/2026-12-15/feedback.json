@@ -1,0 +1,12 @@
+{
+ "observation": "Creators still fight misspelled and garbled text inside AI-made pictures and clips. Adobe's community forum in 2026 has repeated threads (one user: 3 of 5 animated text videos came out misspelled; another wasted nearly 2000 credits), and staff answer that text is a known limitation: generate without text and add it afterwards. A research team published GlyphFix on 5 Dec 2026 (arXiv 2612.09040) because 'AI-generated videos can have illegible or temporally unstable text when the scene remains usable'; repairing it by hand is slow enough that their tool's main win is time. CapCut's guide gives the same advice: treat text as an overlay. funkbox already sets captions exactly, but a clip or still that arrives WITH a garbled sign or label has no way to have that region hidden inside the shot list; today the user must fix it in another editor first.",
+ "suggestion": "Add `source.hide` to reel shots: a list of rectangles [x, y, w, h] (fractions of the source) that are blurred out of an image or video source before framing, motion and captions, so a generated picture or clip with garbled lettering can be used as is and the real words laid on top as an audited caption. Validated by `reel validate` (inside 0-1, non-empty), recorded in the text audit's shot entry so the review can see what was hidden, documented in docs/reel.md.",
+ "evidence": [
+  "https://arxiv.org/abs/2612.09040",
+  "https://community.adobe.com/bug-reports-403/even-with-correctly-spelled-words-3-of-5-animated-text-videos-generated-had-incorrectly-spelled-words-in-the-animation-i-am-being-charged-credits-for-junk-essentially-completely-unusable-1554490",
+  "https://community.adobe.com/questions-404/ai-kept-messing-up-my-text-and-have-just-wasted-nearly-2000-credits-on-ai-generations-because-it-won-t-display-text-accurately-1632842",
+  "https://www.capcut.com/create/ai-video-text-and-typography-in-generated-scenes"
+ ],
+ "effort": "small",
+ "would_enable": "A before/after promo: a FastSD picture whose sign came out as gibberish, the sign blurred out by one line in the shot list, and the real words on top as a caption the audit proves exact."
+}

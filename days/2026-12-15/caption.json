@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "Tip: keep the words out of the picture. How funkbox gets every caption exact",
+  "description": "Tip: keep the words out of the picture.\nIn our demo ad, FastSD drew the scenes and the bottle's label is drawn by code. The captions are set on top from the copy you approve, and every render checks each one byte for byte. This Short: 9 strings checked, all exact.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "AI video",
+   "captions",
+   "FastSD",
+   "open source",
+   "Claude",
+   "typography",
+   "shorts"
+  ]
+ },
+ "x": {
+  "text": "Tip: keep the words out of the picture.\n\nIn the IsraelWebDev/funkbox demo ad, FastSD drew the scenes, the bottle's label is drawn by code, and the captions come from the copy you approve.\n\nEvery render checks them. This Short: 9 of 9 exact. #AIvideo"
+ },
+ "instagram": {
+  "text": "Tip: keep the words out of the picture.\nIn our demo ad, FastSD drew the scenes and the bottle's label is drawn by code. The captions come from the copy you approve, and every render checks each one byte for byte: this Short, 9 of 9 exact.\nFree, open source, runs locally: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#AIvideo #opensource #typography #contentcreator"
+ }
+}

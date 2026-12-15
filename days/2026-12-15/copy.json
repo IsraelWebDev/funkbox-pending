@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Tip: keep the words\nout of the picture."
+  },
+  "p1": {
+   "text": "FastSD drew\nthe scenes for\nour demo ad."
+  },
+  "p2": {
+   "text": "The bottle's label\nis drawn by code."
+  },
+  "p3": {
+   "text": "Captions come from\nthe copy you approve."
+  },
+  "p4": {
+   "text": "Every render checks\nthem. This Short:\n9 of 9 exact."
+  },
+  "end_head": {
+   "text": "funkbox"
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

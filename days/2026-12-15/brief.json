@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-15",
+ "format": "tip",
+ "selling_point": "S10",
+ "candidates": [
+  "tip + S10 + 'Tip: keep the words out of the picture': the GLOWMOP demo ad's scenes are FastSD pictures (F8, F16), its bottle label is drawn by code (F16), and every caption comes from the approved copy deck and is audited byte for byte (F12, F13, M-audit). CHOSEN: a concrete trick creators can use anywhere, answering the 2026 complaints about AI tools misspelling on-screen text, shown with real funkbox output; S10 last ran 12-04, tip last ran 12-10.",
+  "trend-reaction (event) + S4 + 'Researchers just built a tool to repair garbled text in AI video': GlyphFix (arXiv, submitted 2026-12-05) is the freshest source, but it is 10 days old, past the 7-day event window, and S4 ran as myth-vs-fact on 12-08, so it would read as a repeat; kept as evidence for today's product feedback.",
+  "trend-reaction (event) + S2 + 'This week's video model needs a datacenter; this Short needed 4 CPU cores': this week's releases (FLUX 3.1 Video 12-09, MAGI-2 12-11) are hosted, paid models; the honest tie-in would be a comparison with a named product (FACTS.md 'Never') and S2 on M-machine already ran 11-02 and 11-28.",
+  "owner seed sd-0003 + S2 + 'No NVIDIA card?': still unused but 11-28 made that exact how-to from it, so it would repeat.",
+  "trend-reaction (genre) + S7 + 'Wrapped-style year-in-review recaps': the sources found are vendor landing pages (no dates, no creators making them), too thin for an honest genre claim."
+ ],
+ "trend": null,
+ "angle": "A tip, not a feature: keep the words out of the generated picture. In funkbox's GLOWMOP demo ad the scenes are FastSD pictures, the bottle's label is drawn by code, and the captions are set on top from the copy deck you approve, so every render can check each string byte for byte. This Short is the proof: its own text audit.",
+ "hook": "Tip: keep the words out of the picture.",
+ "novelty": "First post to show where the words in a funkbox video come from, layer by layer (picture with no words, label drawn by code, captions from the approved deck), as a reusable trick; earlier S10 (12-04) showed a still turning into a shot and 12-08 explained the copy lock, neither showed the bottle label or framed text as something to keep out of the picture.",
+ "claims": [
+  {
+   "text": "The demo ad's scenes are FastSD pictures.",
+   "fact": "F16"
+  },
+  {
+   "text": "Pictures from a description with FastSD on an ordinary laptop.",
+   "fact": "F8"
+  },
+  {
+   "text": "The label on the bottle is drawn by code.",
+   "fact": "F16"
+  },
+  {
+   "text": "Captions come from the copy deck you approve.",
+   "fact": "F12"
+  },
+  {
+   "text": "Every render checks each caption byte for byte.",
+   "fact": "F13"
+  },
+  {
+   "text": "This Short: 9 strings checked, all exact.",
+   "fact": "M-audit"
+  },
+  {
+   "text": "Free, open source, runs locally",
+   "fact": "F1"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}
