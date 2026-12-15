@@ -8,5 +8,6 @@
   "https://www.capcut.com/create/ai-video-text-and-typography-in-generated-scenes"
  ],
  "effort": "small",
- "would_enable": "A before/after promo: a FastSD picture whose sign came out as gibberish, the sign blurred out by one line in the shot list, and the real words on top as a caption the audit proves exact."
+ "would_enable": "A before/after promo: a FastSD picture whose sign came out as gibberish, the sign blurred out by one line in the shot list, and the real words on top as a caption the audit proves exact.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/108"
 }
