@@ -9,7 +9,7 @@
     "use-case + S7 + 'A visualizer that pulses on the beat': music-visualizer loops for releases. Passed on: only undated vendor pages as sources, and 11-17 showed loops pulsing to music"
   ],
   "trend": {
-    "summary": "Event: on 13 December 2026 Simon Willison wrote up the  command of his shot-scraper tool (added earlier in 2026) as a way for AI agents to record videos of their own work from a YAML list of actions, after reading . A weekly AI digest on 14 December covered it as 'It is getting easier for agents to record their own work on video' and 'a practical proof layer for verifying and debugging agent outputs'.",
+    "summary": "Event: on 13 December 2026 Simon Willison wrote up the `video` command of his shot-scraper tool (added earlier in 2026) as a way for AI agents to record videos of their own work from a YAML list of actions, after reading `shot-scraper video --help`. A weekly AI digest on 14 December covered it as 'It is getting easier for agents to record their own work on video' and 'a practical proof layer for verifying and debugging agent outputs'.",
     "kind": "event",
     "origin": "web",
     "sources": [
