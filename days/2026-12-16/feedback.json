@@ -1,0 +1,10 @@
+{
+  "observation": "Agents are being given ways to film their own work: on 13 Dec Simon Willison shipped `shot-scraper video`, which records a browser session from a YAML list of actions so an agent can show what it did, and a 14 Dec AI digest called such recordings 'a practical proof layer' for agent output. Recordings made this way are paced by the machine, not by an editor: they hold on page loads and waits between actions, which is dead air in a 20-second Short. funkbox can frame a recording (focus auto, push-ins, speed ramps) but cannot tell you where nothing happens.",
+  "suggestion": "Add `--idle` to `funkbox reel activity <clip>` (and an `idle` list in its `--json`): diff consecutive frames over the trim, as activity already does, and print each stretch of at least `--min-idle` seconds (default 1.0) where no visible pixel changes, as [start, end] seconds. With that, a reel (or Claude over MCP) can trim the waits out of an agent's screen recording, or speed-ramp through them, instead of guessing.",
+  "evidence": [
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-december-14-2026-2h2f"
+  ],
+  "effort": "small",
+  "would_enable": "A how-to Short: an agent's raw browser recording, its idle stretches listed by funkbox, and the cut-down vertical version, with the time saved measured."
+}

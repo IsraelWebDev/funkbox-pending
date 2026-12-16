@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Agents now make videos\nof their own work."
+  },
+  "p1": {
+   "text": "An agent made this Short\nwith funkbox. Here's its plan:"
+  },
+  "p2": {
+   "text": "Then a second agent\nreviews it."
+  },
+  "p3": {
+   "text": "PASS or FAIL,\nbefore it posts."
+  },
+  "p4": {
+   "text": "The code for this is\nin the repo, under promo/."
+  },
+  "end_head": {
+   "text": "funkbox"
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+1
+00:00:00,167 --> 00:00:03,567
+Agents now make videos
+of their own work.
+
+2
+00:00:03,700 --> 00:00:06,100
+An agent made this Short
+with funkbox. Here's its plan:
+
+3
+00:00:08,800 --> 00:00:12,200
+Then a second agent
+reviews it.
+
+4
+00:00:12,367 --> 00:00:15,767
+PASS or FAIL,
+before it posts.
+
+5
+00:00:15,933 --> 00:00:18,833
+The code for this is
+in the repo, under promo/.

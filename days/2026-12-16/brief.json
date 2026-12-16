@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-16",
+  "format": "behind-the-scenes",
+  "selling_point": "S4",
+  "candidates": [
+    "behind-the-scenes + S4 + 'Agents now make videos of their own work': on 13 Dec Simon Willison added a video command to shot-scraper so an agent can record what it did, and a 14 Dec AI digest called agent recordings 'a practical proof layer'. This Short shows the agent-made, agent-reviewed pipeline behind the channel: the Short's own storyboard, then the reviewer agent's real instructions and PASS/FAIL verdict lines from promo/REVIEW.md (chosen; first cut failed review for repeating the 12-15 copy-file and byte-for-byte beats, so those were cut)",
+    "how-to + S6 + 'Agent's browser recording to a vertical Short: 3 steps': same event, recording a scripted browser session and framing it 9:16 with push-ins that only crop and scale. Passed on: the 12-06 post already turned a wide screen recording into a vertical Short",
+    "myth-vs-fact + S2 + 'A Short with no video model and no GPU': ride this week's HappyWan and FLUX 3.1 Video launches (big video models). Passed on: the 11-24 review failed this framing (funkbox does not generate video, so the GPU 'myth' is real for video models), and S2 was the premise of 11-02 and 11-28",
+    "use-case + S7 + 'A visualizer that pulses on the beat': music-visualizer loops for releases. Passed on: only undated vendor pages as sources, and 11-17 showed loops pulsing to music"
+  ],
+  "trend": {
+    "summary": "Event: on 13 December 2026 Simon Willison wrote up the  command of his shot-scraper tool (added earlier in 2026) as a way for AI agents to record videos of their own work from a YAML list of actions, after reading . A weekly AI digest on 14 December covered it as 'It is getting easier for agents to record their own work on video' and 'a practical proof layer for verifying and debugging agent outputs'.",
+    "kind": "event",
+    "origin": "web",
+    "sources": [
+      {
+        "title": "shot-scraper video, to help agents make videos of their work (Simon Willison)",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Weekly AI digest, December 14, 2026 (DEV Community)",
+        "url": "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-december-14-2026-2h2f",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  "angle": "Agents are starting to make videos of their own work, as proof of what they did. This channel has run that way all along, and today's Short shows the pipeline behind it rather than a feature: an agent made this Short with funkbox (its own storyboard, drawn by funkbox reel storyboard, is on screen), then a second agent reviews it (the real first lines of promo/REVIEW.md, 'You are the reviewer. You did not make this video.'), and writes PASS or FAIL before it posts (the real Verdict lines of promo/REVIEW.md). The code is in the repo under promo/. It makes no claim about shot-scraper itself and names no creator in the video.",
+  "hook": "Agents now make videos of their own work.",
+  "novelty": "No earlier post has shown the review step: the reviewer agent's real instructions and verdict commands on screen, and the Short's own storyboard. Earlier posts about the text audit (12-08, 12-15) showed the copy file and the byte-for-byte check; this one shows neither and says nothing about byte-for-byte checks.",
+  "claims": [
+    {
+      "text": "An agent made this Short with funkbox; its storyboard is on screen",
+      "fact": "F18"
+    },
+    {
+      "text": "Then a second agent reviews it, PASS or FAIL, before it posts",
+      "fact": "F18"
+    },
+    {
+      "text": "The code for this is in the repo, under promo/",
+      "fact": "F18"
+    },
+    {
+      "text": "Free, open source",
+      "fact": "F1"
+    },
+    {
+      "text": "Runs locally, on your own computer",
+      "fact": "F2"
+    }
+  ]
+}

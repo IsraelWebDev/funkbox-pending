@@ -1,0 +1,203 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 106,
+      "text": "Agents now make videos\nof their own work.",
+      "complete_frame": 62,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Agents now make",
+        "videos",
+        "of their own work."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        106
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "made",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 111,
+      "last_frame": 182,
+      "text": "An agent made this Short\nwith funkbox. Here's its plan:",
+      "complete_frame": 152,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "An agent made this",
+        "Short",
+        "with funkbox. Here's",
+        "its plan:"
+      ],
+      "text_exact": true,
+      "frames": [
+        111,
+        182
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "review",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 264,
+      "last_frame": 365,
+      "text": "Then a second agent\nreviews it.",
+      "complete_frame": 321,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Then a second",
+        "agent",
+        "reviews it."
+      ],
+      "text_exact": true,
+      "frames": [
+        264,
+        365
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "verdict",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 371,
+      "last_frame": 472,
+      "text": "PASS or FAIL,\nbefore it posts.",
+      "complete_frame": 428,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "PASS or FAIL,",
+        "before it posts."
+      ],
+      "text_exact": true,
+      "frames": [
+        371,
+        472
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "repo",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 478,
+      "last_frame": 564,
+      "text": "The code for this is\nin the repo, under promo/.",
+      "complete_frame": 527,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The code for this is",
+        "in the repo, under",
+        "promo/."
+      ],
+      "text_exact": true,
+      "frames": [
+        478,
+        564
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 565,
+      "last_frame": 669,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 565,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        565,
+        669
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 565,
+      "last_frame": 669,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 565,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        565,
+        669
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 575,
+      "last_frame": 669,
+      "text": "funkbox",
+      "complete_frame": 588,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        575,
+        669
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 594,
+      "last_frame": 669,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 594,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        594,
+        669
+      ]
+    }
+  ]
+}

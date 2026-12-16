@@ -1,0 +1,22 @@
+{
+  "youtube": {
+    "title": "Agents now make videos of their own work. An agent made this one, and a second agent reviews it",
+    "description": "Agents now make videos of their own work.\nAn agent made this Short with funkbox. Then a second agent reviews it and writes PASS or FAIL before it posts. The reviewer's instructions and the code are in the repo, under promo/.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+    "tags": [
+      "funkbox",
+      "AI agents",
+      "AI video",
+      "open source",
+      "Claude",
+      "agent review",
+      "behind the scenes",
+      "shorts"
+    ]
+  },
+  "x": {
+    "text": "Agents now make videos of their own work.\n\nAn agent made this Short with IsraelWebDev/funkbox. Then a second agent reviewed it: PASS or FAIL, before it posts. The reviewer's instructions are in the repo, under promo/.\n\n#AIagents #opensource"
+  },
+  "instagram": {
+    "text": "Agents now make videos of their own work.\nAn agent made this Short with funkbox. Then a second agent reviews it and writes PASS or FAIL before it posts. The reviewer's instructions and the code are in the repo, under promo/.\nFree, open source, runs locally: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#AIagents #AIvideo #opensource #behindthescenes"
+  }
+}
