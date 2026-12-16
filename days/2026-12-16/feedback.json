@@ -6,5 +6,6 @@
     "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-december-14-2026-2h2f"
   ],
   "effort": "small",
-  "would_enable": "A how-to Short: an agent's raw browser recording, its idle stretches listed by funkbox, and the cut-down vertical version, with the time saved measured."
+  "would_enable": "A how-to Short: an agent's raw browser recording, its idle stretches listed by funkbox, and the cut-down vertical version, with the time saved measured.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/110"
 }
