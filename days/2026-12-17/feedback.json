@@ -6,5 +6,6 @@
   "https://getkeyframes.com/blogs/guides/claude-video-skills"
  ],
  "effort": "small",
- "would_enable": "A how-to Short: an agent's raw recording, one command, and the reel it hands back with every wait ramped through."
+ "would_enable": "A how-to Short: an agent's raw recording, one command, and the reel it hands back with every wait ramped through.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/112"
 }
