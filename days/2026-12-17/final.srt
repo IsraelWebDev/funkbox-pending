@@ -1,0 +1,21 @@
+1
+00:00:00,167 --> 00:00:04,533
+An agent filmed its screen.
+Then it waited.
+
+2
+00:00:04,700 --> 00:00:08,500
+New in funkbox:
+it lists every stretch
+where nothing moves.
+
+3
+00:00:11,500 --> 00:00:14,733
+Then ramp through the waits.
+Nothing is redrawn.
+
+4
+00:00:14,900 --> 00:00:17,533
+Free, open source,
+on your own
+computer.

@@ -1,0 +1,13 @@
+{
+ "youtube": {
+  "title": "An agent filmed its screen, then it waited. New in funkbox: reel activity --idle",
+  "description": "An agent filmed its screen. Then it waited.\nNew in funkbox: reel activity --idle lists every stretch of a recording where nothing moves, so you can trim it out or speed-ramp through it. Framing and speed never redraw what was recorded.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["funkbox", "screen recording", "AI agents", "video editing", "open source", "Claude Code", "shorts"]
+ },
+ "x": {
+  "text": "An agent filmed its screen. Then it waited.\n\nNew in IsraelWebDev/funkbox: reel activity --idle lists every stretch of a recording where nothing moves. Then ramp through the waits; nothing is redrawn.\n\n#AIagents #opensource"
+ },
+ "instagram": {
+  "text": "An agent filmed its screen. Then it waited.\nNew in funkbox: reel activity --idle lists every stretch of a screen recording where nothing moves. Trim them out, or speed-ramp through them; framing and speed never redraw what was recorded.\nFree, open source, on your own computer. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#screenrecording #videoediting #AIagents #opensource"
+ }
+}

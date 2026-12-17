@@ -1,0 +1,26 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "An agent filmed its screen.\nThen it waited."
+  },
+  "p1": {
+   "text": "New in funkbox:\nit lists every stretch\nwhere nothing moves."
+  },
+  "p2": {
+   "text": "Then ramp through the waits.\nNothing is redrawn."
+  },
+  "p3": {
+   "text": "Free, open source,\non your own\ncomputer."
+  },
+  "end_head": {
+   "text": "funkbox"
+  },
+  "end_sub": {
+   "text": "Find the waits. Ramp through them."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

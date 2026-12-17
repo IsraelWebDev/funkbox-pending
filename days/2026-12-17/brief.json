@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-17",
+ "format": "whats-new",
+ "selling_point": "S6",
+ "candidates": [
+  "whats-new + S6 + 'An agent filmed its screen. Then it waited.': agents and Claude video skills now make demo videos from real screens (shot-scraper video, 13 Dec; the Dec 2026 list of Claude video skills with demo tools that record real browser clicks). This week's funkbox change, reel activity --idle, lists where such a recording holds still; the Short records a real headless-browser session, shows the command's real output on it, and speed-ramps through the waits (chosen)",
+  "myth-vs-fact + S2 + 'Local video needs a 16 GB card?': this month's open-weight video model guides quote 8-24 GB of VRAM. Passed on: S2 was the premise of 11-02, 11-24 and 11-28, and the 11-24 review failed this framing because funkbox does not generate video",
+  "trend-reaction + S8 + 'A loop that colour-shifts on the beat': 2026 roundups list music-synced seamless loops among viral AI styles. Passed on: the sources are undated roundups, and shader loops were the premise of 12-10 and 12-12",
+  "use-case + S9 + 'A release poster with the exact version number': release videos and posters in the Claude video skills list. Passed on: S9 was 12-05 and 12-11, and it shows no change in funkbox"
+ ],
+ "trend": {
+  "summary": "A genre this month: agents (and Claude video skills) making demo and release videos from real screens. Simon Willison wrote up shot-scraper video on 13 December 2026 as a way for agents to make videos of their work, recording a browser session from a YAML list of actions; a guide to Claude video skills, updated 16 December 2026, lists product promo and demo tools, among them one that records real browser clicks and others that make demos and release videos from your own screens.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The agent running this promo recorded a real headless-browser session (the funkbox repo page, then docs/reel.md, with its waits), ran funkbox reel activity --idle on it, shows that real output on screen, and then funkbox speed-ramps through the recording at 3x.",
+  "sources": [
+   {"title": "shot-scraper video, to help agents make videos of their work (Simon Willison)", "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/", "date": "2026-12-13"},
+   {"title": "Best Claude Video Skills (Dec 2026): Awesome List, Graded (Keyframes)", "url": "https://getkeyframes.com/blogs/guides/claude-video-skills", "date": "2026-12-16"}
+  ]
+ },
+ "angle": "Agent-made screen recordings are paced by the machine: the page loads, then nothing moves. New in funkbox this week, reel activity --idle lists those still stretches. The Short is the before and after on one real recording: the raw wait, the command's real output on it, and the same recording speed-ramped by funkbox, cropped and scaled only. It names no other tool in the video.",
+ "hook": "An agent filmed its screen. Then it waited.",
+ "novelty": "No post has shown the new reel activity --idle, a speed ramp on a real screen recording, or footage recorded by the agent itself. The last screen-recording post (12-06) was about framing a wide recording, not about time.",
+ "claims": [
+  {"text": "New in funkbox: reel activity --idle lists every stretch of a recording where nothing moves", "fact": "M-commits"},
+  {"text": "Then speed-ramp through the waits", "fact": "F10"},
+  {"text": "Nothing redrawn: framing and speed never change what the recording shows", "fact": "F14"},
+  {"text": "Free, open source", "fact": "F1"},
+  {"text": "On your own computer", "fact": "F2"}
+ ]
+}

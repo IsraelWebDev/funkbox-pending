@@ -1,0 +1,194 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 135,
+      "text": "An agent filmed its screen.\nThen it waited.",
+      "complete_frame": 78,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "An agent filmed its",
+        "screen.",
+        "Then it waited."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        135
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "idle",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 141,
+      "last_frame": 254,
+      "text": "New in funkbox:\nit lists every stretch\nwhere nothing moves.",
+      "complete_frame": 205,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "New in funkbox:",
+        "it lists every stretch",
+        "where nothing moves."
+      ],
+      "text_exact": true,
+      "frames": [
+        141,
+        254
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "ramp",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 345,
+      "last_frame": 441,
+      "text": "Then ramp through the waits.\nNothing is redrawn.",
+      "complete_frame": 400,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Then ramp through",
+        "the waits.",
+        "Nothing is redrawn."
+      ],
+      "text_exact": true,
+      "frames": [
+        345,
+        441
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 447,
+      "last_frame": 525,
+      "text": "Free, open source,\non your own\ncomputer.",
+      "complete_frame": 492,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "on your own",
+        "computer."
+      ],
+      "text_exact": true,
+      "frames": [
+        447,
+        525
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 526,
+      "last_frame": 630,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 526,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        526,
+        630
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 526,
+      "last_frame": 630,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 526,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        526,
+        630
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 536,
+      "last_frame": 630,
+      "text": "funkbox",
+      "complete_frame": 549,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        536,
+        630
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 555,
+      "last_frame": 630,
+      "text": "Find the waits. Ramp through them.",
+      "complete_frame": 555,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Find the waits. Ramp",
+        "through them."
+      ],
+      "text_exact": true,
+      "frames": [
+        555,
+        630
+      ]
+    }
+  ],
+  "hidden": [
+    {
+      "shot": "hook",
+      "rects": [
+        [
+          0.0,
+          0.445,
+          0.42,
+          0.028
+        ]
+      ]
+    }
+  ]
+}

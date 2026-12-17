@@ -1,0 +1,10 @@
+{
+ "observation": "Agents and Claude video skills are making demo videos from real screens: Simon Willison's 13 Dec write-up of shot-scraper video (an agent records a browser session from a YAML list of actions), and the Keyframes guide to Claude video skills (updated 16 Dec) lists demo tools that record real browser clicks next to editing skills that cut dead space after you approve a plan. Such recordings hold still on every load and wait: today's 17.9 s agent recording was still for 12.5 s. funkbox's new `reel activity --idle` lists those stretches, but turning them into shots is still hand work: one trim and speed per stretch, typed into reel.json.",
+ "suggestion": "Add `--shots` to `funkbox reel activity CLIP --idle` (with `--idle-speed N`, default 4): print a ready-to-paste JSON list of reel shots that covers the clip in order, each active stretch at 1x and each still stretch at N x, every one with its `trim` and `speed`, so a reel (or Claude over MCP) gets the waits ramped through in one step. Read-only, like the rest of `reel activity`.",
+ "evidence": [
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "https://getkeyframes.com/blogs/guides/claude-video-skills"
+ ],
+ "effort": "small",
+ "would_enable": "A how-to Short: an agent's raw recording, one command, and the reel it hands back with every wait ramped through."
+}
