@@ -1,0 +1,203 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 94,
+      "text": "Your poster drifted.\nBy how much?",
+      "complete_frame": 56,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Your poster drifted.",
+        "By how much?"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        94
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "score",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 100,
+      "last_frame": 207,
+      "text": "poster compare scores it:\n72.7 of 100",
+      "complete_frame": 161,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "poster compare",
+        "scores it:",
+        "72.7 of 100"
+      ],
+      "text_exact": true,
+      "frames": [
+        100,
+        207
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "heat",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 214,
+      "last_frame": 321,
+      "text": "and maps where they differ",
+      "complete_frame": 267,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "and maps where",
+        "they differ"
+      ],
+      "text_exact": true,
+      "frames": [
+        214,
+        321
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "fit",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 327,
+      "last_frame": 435,
+      "text": "poster fit tunes it:\n72.7 to 94.2",
+      "complete_frame": 388,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "poster fit tunes it:",
+        "72.7 to 94.2"
+      ],
+      "text_exact": true,
+      "frames": [
+        327,
+        435
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "fitted",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 442,
+      "last_frame": 530,
+      "text": "Every letter still exact",
+      "complete_frame": 491,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every letter still",
+        "exact"
+      ],
+      "text_exact": true,
+      "frames": [
+        442,
+        530
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 531,
+      "last_frame": 635,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 531,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        531,
+        635
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 531,
+      "last_frame": 635,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 531,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        531,
+        635
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 541,
+      "last_frame": 635,
+      "text": "A number, not a guess.",
+      "complete_frame": 586,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A",
+        "number,",
+        "not a",
+        "guess."
+      ],
+      "text_exact": true,
+      "frames": [
+        541,
+        635
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 592,
+      "last_frame": 635,
+      "text": "Free, open source, runs on your computer",
+      "complete_frame": 592,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs on your",
+        "computer"
+      ],
+      "text_exact": true,
+      "frames": [
+        592,
+        635
+      ]
+    }
+  ]
+}

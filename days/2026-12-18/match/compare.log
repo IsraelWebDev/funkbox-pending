@@ -1,0 +1,4 @@
+$ python -m funkbox poster compare draft.png approved.png
+overall 72.7/100  (structure 78.8, colour 80.0, layout 57.4)
+$ python -m funkbox poster compare fitted.png approved.png
+overall 94.2/100  (structure 92.2, colour 97.0, layout 94.0)

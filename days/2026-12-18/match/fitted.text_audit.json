@@ -1,0 +1,58 @@
+[
+  {
+    "layer": "hook",
+    "source": "copy_id",
+    "copy_id": "hook",
+    "text": "LOOK\nCLOSER.",
+    "text_exact": true,
+    "drawn_lines": [
+      "LOOK",
+      "CLOSER."
+    ],
+    "font": "display",
+    "px": 116,
+    "box": [
+      76,
+      127,
+      756,
+      232
+    ]
+  },
+  {
+    "layer": "sub",
+    "source": "copy_id",
+    "copy_id": "sub",
+    "text": "Deep cleaning power\nfor every carpet.",
+    "text_exact": true,
+    "drawn_lines": [
+      "Deep cleaning power",
+      "for every carpet."
+    ],
+    "font": "caption",
+    "px": 46,
+    "box": [
+      76,
+      405,
+      540,
+      102
+    ]
+  },
+  {
+    "layer": "badge",
+    "source": "copy_id",
+    "copy_id": "badge",
+    "text": "NEW",
+    "text_exact": true,
+    "drawn_lines": [
+      "NEW"
+    ],
+    "font": "caption",
+    "px": 68,
+    "box": [
+      76,
+      597,
+      216,
+      75
+    ]
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "name": "draft",
+  "canvas": {
+    "preset": "insta-portrait",
+    "background": "#0b1030"
+  },
+  "copy": "glowmop.copy.json",
+  "brand": {
+    "primary": "#ff3d7f",
+    "secondary": "#2fd6ff",
+    "text": "#ffffff"
+  },
+  "seed": 11,
+  "layers": [
+    {
+      "id": "sky",
+      "type": "gradient",
+      "kind": "linear",
+      "angle": 160,
+      "stops": [
+        "#1a1060",
+        "#0b1030",
+        "#33104f"
+      ]
+    },
+    {
+      "id": "flow",
+      "type": "shader",
+      "palette": "vapor",
+      "t": 0.35,
+      "blend": "screen",
+      "opacity": 0.4,
+      "seed": 7930,
+      "source": "// Domain-warped fBm. GPU-only luxury: ~15 4D simplex lookups per pixel, every frame.\n// The loop comes from loopNoise(): the 2D field is sampled on a circle in the 3rd/4th noise\n// dimensions, so t=1 is exactly t=0.\nuniform float u_scale;  // @param 0.8 2.2 1.3\nuniform float u_warp;   // @param 0.4 1.4 0.9\nuniform float u_rad;    // @param 0.5 1.2 0.8\nuniform int   u_oct;    // @param 3 6 5\n\nfloat fbm(vec2 q, float rad) {\n  float a = 0.5, s = 0.0;\n  for (int i = 0; i < 6; i++) {\n    if (i >= u_oct) break;\n    s += a * loopNoise(q, rad);\n    q = rot(q * 2.03, 0.5) + vec2(17.1, 3.7);\n    a *= 0.5;\n  }\n  return s;\n}\n\nvec4 effect(vec2 p) {\n  vec2 q = p * u_scale + vec2(iSeed * 3.1, iSeed * 1.7);\n  vec2 w = vec2(fbm(q, u_rad), fbm(q + vec2(5.2, 1.3), u_rad));\n  float f = fbm(q + u_warp * w, u_rad);\n  float shade = 0.65 + 0.5 * length(w);\n  vec3 col = palette(f * 0.9 + 0.5 + 0.3 * w.x) * shade;\n  return vec4(col, 1.0);\n}\n",
+      "source_sha256": "9c042928d5c35b99e9339d7000d3225661d63b2094af8babb6faffb35b0e9a15",
+      "params": {
+        "u_scale": 1.321551,
+        "u_warp": 0.8573,
+        "u_rad": 0.671875,
+        "u_oct": 6
+      }
+    },
+    {
+      "id": "carpet",
+      "type": "image",
+      "path": "inputs/carpet.png",
+      "blend": "overlay",
+      "opacity": 0.35,
+      "filters": {
+        "duotone": [
+          "#14083a",
+          "#ff6aa8"
+        ]
+      }
+    },
+    {
+      "id": "spot",
+      "type": "gradient",
+      "kind": "radial",
+      "cx": 0.66,
+      "cy": 0.62,
+      "radius": 0.5,
+      "stops": [
+        "#2fd6ffcc",
+        "#2fd6ff00"
+      ],
+      "blend": "screen",
+      "opacity": 1.0
+    },
+    {
+      "id": "bottle",
+      "type": "product",
+      "image": "inputs/bottle.png",
+      "x": 0.52,
+      "y": 0.89,
+      "height": 0.5,
+      "shadow": 0.7,
+      "match_color": 0.25,
+      "effects": {
+        "glow": {
+          "color": "#2fd6ff",
+          "radius": 0.03,
+          "opacity": 0.55
+        }
+      }
+    },
+    {
+      "id": "hook",
+      "type": "text",
+      "copy_id": "hook",
+      "style": "display",
+      "x": 0.07,
+      "y": 0.15,
+      "max_width": 0.7,
+      "size": 0.08,
+      "line_height": 1.0,
+      "color": "#ffffff",
+      "effects": {
+        "shadow": 0.6,
+        "stroke": {
+          "width": 0.004,
+          "color": "#ff3d7f"
+        }
+      }
+    },
+    {
+      "id": "sub",
+      "type": "text",
+      "copy_id": "sub",
+      "style": "caption",
+      "x": 0.07,
+      "y": 0.3,
+      "max_width": 0.5,
+      "size": 0.034,
+      "color": "#e8f6ff",
+      "effects": {
+        "shadow": 0.6
+      }
+    },
+    {
+      "id": "badge",
+      "type": "text",
+      "copy_id": "badge",
+      "style": "caption",
+      "x": 0.07,
+      "y": 0.52,
+      "max_width": 0.2,
+      "size": 0.05,
+      "color": "#ffffff",
+      "effects": {
+        "glow": {
+          "color": "#ff3d7f",
+          "radius": 0.5,
+          "opacity": 0.8
+        }
+      }
+    },
+    {
+      "id": "frame",
+      "type": "border",
+      "px": 12,
+      "color": "#ffffff",
+      "opacity": 0.25
+    }
+  ],
+  "post": [
+    {
+      "name": "grain",
+      "amount": 0.04
+    }
+  ],
+  "export": {
+    "formats": [
+      "png"
+    ]
+  }
+}

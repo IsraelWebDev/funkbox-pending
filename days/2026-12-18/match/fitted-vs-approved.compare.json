@@ -1,0 +1,209 @@
+{
+  "scores": {
+    "overall": 94.2,
+    "structure": 92.2,
+    "colour": 97.0,
+    "layout": 94.0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 1,
+      "where": "top centre-left",
+      "score": 67.6,
+      "colour": 79.4,
+      "structure": 49.4,
+      "layout": 80.0,
+      "differs": "shape"
+    },
+    {
+      "row": 0,
+      "col": 0,
+      "where": "top left",
+      "score": 73.2,
+      "colour": 84.6,
+      "structure": 55.6,
+      "layout": 85.1,
+      "differs": "shape"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "where": "top centre-right",
+      "score": 93.8,
+      "colour": 98.8,
+      "structure": 97.6,
+      "layout": 83.9,
+      "differs": "shape"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "where": "upper middle centre-right",
+      "score": 95.9,
+      "colour": 97.9,
+      "structure": 94.4,
+      "layout": 95.8,
+      "differs": "shape"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "where": "lower middle centre-right",
+      "score": 96.9,
+      "colour": 98.0,
+      "structure": 93.7,
+      "layout": 100.0,
+      "differs": "shape"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "where": "upper middle left",
+      "score": 97.4,
+      "colour": 98.4,
+      "structure": 94.8,
+      "layout": 100.0,
+      "differs": "shape"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "where": "upper middle centre-left",
+      "score": 97.4,
+      "colour": 98.9,
+      "structure": 94.9,
+      "layout": 99.1,
+      "differs": "shape"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "where": "lower middle right",
+      "score": 98.7,
+      "colour": 98.9,
+      "structure": 97.6,
+      "layout": 99.9,
+      "differs": "shape"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "where": "bottom centre-right",
+      "score": 98.8,
+      "colour": 98.8,
+      "structure": 97.9,
+      "layout": 100.0,
+      "differs": "shape"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "where": "bottom right",
+      "score": 99.5,
+      "colour": 99.5,
+      "structure": 99.2,
+      "layout": 100.0,
+      "differs": "shape"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "where": "upper middle right",
+      "score": 99.7,
+      "colour": 99.7,
+      "structure": 99.7,
+      "layout": 99.7,
+      "differs": "shape"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "where": "lower middle left",
+      "score": 99.9,
+      "colour": 99.8,
+      "structure": 99.9,
+      "layout": 100.0,
+      "differs": "colour"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "where": "lower middle centre-left",
+      "score": 99.9,
+      "colour": 99.7,
+      "structure": 100.0,
+      "layout": 100.0,
+      "differs": "colour"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "where": "bottom centre-left",
+      "score": 99.9,
+      "colour": 99.8,
+      "structure": 100.0,
+      "layout": 100.0,
+      "differs": "colour"
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "where": "top right",
+      "score": 100.0,
+      "colour": 100.0,
+      "structure": 100.0,
+      "layout": 100.0,
+      "differs": "colour"
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "where": "bottom left",
+      "score": 100.0,
+      "colour": 100.0,
+      "structure": 100.0,
+      "layout": 100.0,
+      "differs": "shape"
+    }
+  ],
+  "palette": [
+    {
+      "color": "#605e9f",
+      "share": 0.295,
+      "nearest": "#5e5ea0",
+      "delta_e": 7.7
+    },
+    {
+      "color": "#3e81b5",
+      "share": 0.294,
+      "nearest": "#317fb6",
+      "delta_e": 7.5
+    },
+    {
+      "color": "#603180",
+      "share": 0.263,
+      "nearest": "#5e3282",
+      "delta_e": 9.5
+    },
+    {
+      "color": "#e0dee7",
+      "share": 0.087,
+      "nearest": "#dcdee7",
+      "delta_e": 2.8
+    },
+    {
+      "color": "#304069",
+      "share": 0.051,
+      "nearest": "#2d436e",
+      "delta_e": 10.5
+    },
+    {
+      "color": "#be1b3e",
+      "share": 0.01,
+      "nearest": "#bd1c3e",
+      "delta_e": 1.1
+    }
+  ],
+  "notes": []
+}

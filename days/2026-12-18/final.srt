@@ -1,0 +1,22 @@
+1
+00:00:00,167 --> 00:00:03,167
+Your poster drifted.
+By how much?
+
+2
+00:00:03,333 --> 00:00:06,933
+poster compare scores it:
+72.7 of 100
+
+3
+00:00:07,133 --> 00:00:10,733
+and maps where they differ
+
+4
+00:00:10,900 --> 00:00:14,533
+poster fit tunes it:
+72.7 to 94.2
+
+5
+00:00:14,733 --> 00:00:17,700
+Every letter still exact

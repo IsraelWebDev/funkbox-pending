@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-18",
+  "format": "feature-spotlight",
+  "selling_point": "S9",
+  "candidates": [
+    "feature-spotlight + S9 + 'Your poster drifted. By how much?': this week's video-model launches lean on reference inputs (Meta's Muse Video 2, 16 Dec, takes reference images, video and audio) and creators keep asking whether an output still matches the approved reference. funkbox answers with a number: poster compare scores a drifted draft against the approved poster (72.7/100, with a heat map), poster fit tunes the five numbers named and brings it to 94.2, and the text audit still finds every letter exact. No post has shown poster compare or poster fit on their own (chosen)",
+    "how-to + S5 + 'One edit, four formats: 3 steps': Muse Video 2 renders six aspect ratios, and Instagram's profile grid now crops to 3:4. Passed on: a near-repeat of the 11-19 how-to ('One ad, four sizes: 3 steps') and the 12-03 use-case; I had rendered a draft before checking the older briefs and dropped it",
+    "trend-reaction + S8 + 'A loop for the New Year countdown': personalized Christmas and New Year 2027 reveal clips are a December genre. Passed on: the sources are trend-list pages, and shader loops were the premise of 12-10 and 12-12",
+    "trend-reaction + S7 + 'Video models now come with sound': Muse Video 2 and other December models generate audio with the picture; funkbox builds the sound in layers (beat-snapped cuts, ducked local voice). Passed on: the tie-in is forced, and S7 has carried five promos already"
+  ],
+  "trend": null,
+  "angle": "Matching an approved reference is a chore people check by eye. A feature spotlight on poster compare and poster fit, with real files from this run: the approved GLOWMOP example poster, a draft where the headline, badge and bottle moved, compare's score for the draft (72.7/100) and its heat map of where they differ, poster fit tuning the five numbers named (72.7 to 94.2, the real fit output on a code card), and the fitted poster, whose text audit still finds every string exact.",
+  "hook": "Your poster drifted. By how much?",
+  "novelty": "No earlier post showed poster compare or poster fit as the subject: the 11-01 emblem story used compare scores inside a trace makeover, and no post has shown a before/after score or the heat map. The last 14 posts were about screen recordings, transcription, SVG, shader code, captions and loops.",
+  "claims": [
+    {
+      "text": "poster compare scores it against the approved poster: 72.7 of 100 (match/compare.log line 2)",
+      "fact": "F23"
+    },
+    {
+      "text": "and maps where they differ (the heat map sheet, match/draft-vs-approved.compare.png)",
+      "fact": "F23"
+    },
+    {
+      "text": "poster fit tunes the numbers named: 72.7 to 94.2 (match/fit.log line 2; match/compare.log line 4 for the full-size fitted render)",
+      "fact": "F24"
+    },
+    {
+      "text": "Every letter still exact (match/fitted.text_audit.json: 3 of 3 strings text_exact)",
+      "fact": "F7"
+    },
+    {
+      "text": "Free, open source, runs on your computer",
+      "fact": "F1, F2"
+    },
+    {
+      "text": "Made with funkbox",
+      "fact": "F18"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "observation": "Instagram's profile grid now shows posts as 3:4 tiles, and this year's size guides disagree on what to post: Buffer and Kapwing describe the grid change and tell creators to keep key content inside 3:4, Sked recommends 1080x1440 (3:4) for most posts, while Inro and Oktopost still treat 1080x1350 (4:5) as the default and note a 4:5 post gets cropped top and bottom on the grid. funkbox's poster canvases (square, insta-portrait 1080x1350, story, landscape, ...) and reel format presets (9x16, 16x9, 1x1, 4x5) have no 3:4, so a creator has to type the size by hand to match the grid.",
+  "suggestion": "Add a 3:4 size to both preset lists: a `3x4` reel format preset (1080x1440, safe area landscape) next to 9x16/16x9/1x1/4x5, and an `insta-grid` poster canvas preset (1080x1440), so `\"formats\": [\"9x16\", \"3x4\"]` and `poster sizes` give a grid-ready version from the same edit. Docs line in docs/reel.md (Formats) and docs/stills.md, and tests for both presets.",
+  "evidence": [
+    "https://buffer.com/resources/instagram-grid/",
+    "https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/",
+    "https://skedsocial.com/blog/best-instagram-image-and-video-size-recommendations",
+    "https://www.inro.social/blog/instagram-post-size"
+  ],
+  "effort": "small",
+  "would_enable": "A use-case Short: one poster and one reel, each rendered for the 3:4 grid tile beside the 9:16 Reel, from the same edit."
+}

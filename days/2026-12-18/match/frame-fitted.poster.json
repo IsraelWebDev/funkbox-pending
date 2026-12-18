@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "frame-fitted",
+  "canvas": {
+    "preset": "story",
+    "background": "#12141c"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "solid",
+      "color": "#12141c"
+    },
+    {
+      "id": "poster",
+      "type": "image",
+      "path": "fitted.png",
+      "fit": "contain",
+      "scale": 0.76,
+      "x": 0.5,
+      "y": 0.62
+    }
+  ],
+  "export": {
+    "formats": [
+      "png"
+    ]
+  }
+}

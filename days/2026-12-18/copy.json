@@ -1,0 +1,29 @@
+{
+  "brand_name": "funkbox",
+  "lines": {
+    "hook": {
+      "text": "Your poster drifted.\nBy how much?"
+    },
+    "p1": {
+      "text": "poster compare scores it:\n72.7 of 100"
+    },
+    "p2": {
+      "text": "and maps where they differ"
+    },
+    "p3": {
+      "text": "poster fit tunes it:\n72.7 to 94.2"
+    },
+    "p4": {
+      "text": "Every letter still exact"
+    },
+    "end_head": {
+      "text": "A number, not a guess."
+    },
+    "end_sub": {
+      "text": "Free, open source, runs on your computer"
+    },
+    "url": {
+      "text": "github.com/IsraelWebDev/funkbox"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 95.0,
+  "grid": "detected",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 14.5,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "score",
+      "frame": 95,
+      "time_s": 3.1667,
+      "beat_s": 3.1577,
+      "offset_ms": 9.0,
+      "ok": true
+    },
+    {
+      "cut": "heat",
+      "frame": 208,
+      "time_s": 6.9333,
+      "beat_s": 6.9476,
+      "offset_ms": -14.3,
+      "ok": true
+    },
+    {
+      "cut": "fit",
+      "frame": 322,
+      "time_s": 10.7333,
+      "beat_s": 10.7374,
+      "offset_ms": -4.1,
+      "ok": true
+    },
+    {
+      "cut": "fitted",
+      "frame": 436,
+      "time_s": 14.5333,
+      "beat_s": 14.5273,
+      "offset_ms": 6.0,
+      "ok": true
+    },
+    {
+      "cut": "end_card",
+      "frame": 531,
+      "time_s": 17.7,
+      "beat_s": 17.6855,
+      "offset_ms": 14.5,
+      "ok": true
+    }
+  ]
+}

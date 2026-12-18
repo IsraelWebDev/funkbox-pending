@@ -1,0 +1,8 @@
+$ python -m funkbox poster fit draft.poster.json approved.png --params '{"layers.hook.y": [0.0, 0.2], "layers.hook.size": [0.06, 0.12], "layers.bottle.x": [0.4, 0.8], "layers.bottle.height": [0.4, 0.7], "layers.badge.y": [0.35, 0.6]}'
+overall 72.7 -> 94.2 after 33 previews
+  layers.hook.y: 0.15 -> 0.09375
+  layers.hook.size: 0.08 -> 0.085625
+  layers.bottle.x: 0.52 -> 0.6575
+  layers.bottle.height: 0.5 -> 0.621875
+  layers.badge.y: 0.52 -> 0.441875
+poster: draft.fit.poster.json
