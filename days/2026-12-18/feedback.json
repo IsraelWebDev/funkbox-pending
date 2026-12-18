@@ -8,5 +8,6 @@
     "https://www.inro.social/blog/instagram-post-size"
   ],
   "effort": "small",
-  "would_enable": "A use-case Short: one poster and one reel, each rendered for the 3:4 grid tile beside the 9:16 Reel, from the same edit."
+  "would_enable": "A use-case Short: one poster and one reel, each rendered for the 3:4 grid tile beside the 9:16 Reel, from the same edit.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/113"
 }
