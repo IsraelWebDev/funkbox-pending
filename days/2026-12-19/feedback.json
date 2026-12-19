@@ -7,5 +7,6 @@
   "https://channelsurfer.tv/guides/best-fireplace-and-yule-log-videos/"
  ],
  "effort": "small",
- "would_enable": "A promo on hour-long loops: 'this loop repeats 900 times in an hour; its seam is 0.97x a normal frame step' -- a measured number instead of 'seamless'."
+ "would_enable": "A promo on hour-long loops: 'this loop repeats 900 times in an hour; its seam is 0.97x a normal frame step' -- a measured number instead of 'seamless'.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/114"
 }
