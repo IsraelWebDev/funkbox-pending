@@ -1,0 +1,13 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {"text": "AI on the GPU you\nalready have: this\nweek's news."},
+  "p1": {"text": "This ad: an Intel\nIris Xe laptop,\nabout 3.5 minutes."},
+  "p2": {"text": "This Short: 4 CPU\ncores, no GPU at all,\nunder 40 seconds."},
+  "p3": {"text": "OpenGL 3.3 is enough.\nNo NVIDIA card."},
+  "p4": {"text": "No cloud, no account,\nno API key."},
+  "end_head": {"text": "Runs on what you have"},
+  "end_sub": {"text": "Free, open source, runs locally."},
+  "url": {"text": "github.com/IsraelWebDev/funkbox"}
+ }
+}

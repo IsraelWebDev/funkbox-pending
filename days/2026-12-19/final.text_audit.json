@@ -1,0 +1,206 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 110,
+      "text": "AI on the GPU you\nalready have: this\nweek's news.",
+      "complete_frame": 65,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "AI on the GPU you",
+        "already have: this",
+        "week's news."
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        110
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "laptop",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 116,
+      "last_frame": 243,
+      "text": "This ad: an Intel\nIris Xe laptop,\nabout 3.5 minutes.",
+      "complete_frame": 188,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This ad: an Intel",
+        "Iris Xe laptop,",
+        "about 3.5 minutes."
+      ],
+      "text_exact": true,
+      "frames": [
+        116,
+        243
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "cpu",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 249,
+      "last_frame": 377,
+      "text": "This Short: 4 CPU\ncores, no GPU at all,\nunder 40 seconds.",
+      "complete_frame": 321,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short: 4 CPU",
+        "cores, no GPU at all,",
+        "under 40 seconds."
+      ],
+      "text_exact": true,
+      "frames": [
+        249,
+        377
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "gl",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 383,
+      "last_frame": 488,
+      "text": "OpenGL 3.3 is enough.\nNo NVIDIA card.",
+      "complete_frame": 443,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "OpenGL 3.3 is",
+        "enough.",
+        "No NVIDIA card."
+      ],
+      "text_exact": true,
+      "frames": [
+        383,
+        488
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 494,
+      "last_frame": 577,
+      "text": "No cloud, no account,\nno API key.",
+      "complete_frame": 541,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No cloud, no",
+        "account,",
+        "no API key."
+      ],
+      "text_exact": true,
+      "frames": [
+        494,
+        577
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 578,
+      "last_frame": 682,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 578,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        578,
+        682
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 578,
+      "last_frame": 682,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 578,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        578,
+        682
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 588,
+      "last_frame": 682,
+      "text": "Runs on what you have",
+      "complete_frame": 631,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Runs on",
+        "what",
+        "you",
+        "have"
+      ],
+      "text_exact": true,
+      "frames": [
+        588,
+        682
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 637,
+      "last_frame": 682,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 637,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        637,
+        682
+      ]
+    }
+  ]
+}

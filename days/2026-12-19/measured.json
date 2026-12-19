@@ -1,0 +1,72 @@
+{
+  "day": "2026-12-19",
+  "measured_at": "2026-12-19T13:51:24Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 58,
+      "say": "Claude drives it through 58 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 13,
+      "say": "13 shader effects to layer"
+    },
+    "M-tests": {
+      "value": 1730,
+      "say": "1730 automated tests in the repo"
+    },
+    "M-commits": {
+      "value": [],
+      "say": "changes since the last promo: none"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 22.77,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "23 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 9,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 9 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 5,
+        "bpm": 80.99,
+        "grid": "detected",
+        "max_offset_ms": 16.5,
+        "within_ms": 17,
+        "ok": true
+      },
+      "say": "every cut lands within 17 ms of the detected beat (5 cuts at 81 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 32.7,
+        "frames": 683,
+        "under": 40
+      },
+      "say": "this video rendered in 33 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 40 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}

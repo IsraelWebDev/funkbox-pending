@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-19",
+ "format": "trend-reaction",
+ "selling_point": "S2",
+ "candidates": [
+  "myth-vs-fact + S8 'Myth: AI motion needs a video model' with the shader source and seam-check cards -- rendered first, FAILED review as a repeat of 2026-12-12 (shader card, seam check, 'no video model') and 2026-12-10",
+  "trend-reaction (genre) + S8: hour-long fireplace / yule-log loops this month (Netflix Dec 1, The Muppets Dec 4) -- passed: the sources show the style made without AI, and loops ran 12-10 and 12-12",
+  "use-case + S7: a beat-cut visual for a song made with this week's AI music models (Lyria 4, Dec 15) -- passed: beat cuts ran 11-16 and 11-26 and the voice/ducking angle ran 11-21 and 12-07",
+  "trend-reaction (event) + S2 (chosen): Diffusers.js (Hugging Face, Dec 15) runs image, video and music generation in the browser on the user's own GPU via WebGPU, no server, no API key; funkbox's honest link is that it also runs on the hardware you already have, no NVIDIA card: two real machines, the Intel Iris Xe laptop that rendered the demo ad and the 4-core GPU-less CPU that rendered this Short"
+ ],
+ "trend": {
+  "summary": "Event: on 15 December 2026 Hugging Face released Diffusers.js (preview), a JavaScript library that runs diffusion models for images, video and music in the browser on the user's own GPU through WebGPU, with no server or API key. The story is generation on the hardware you already have.",
+  "kind": "event",
+  "origin": "web",
+  "sources": [
+   {
+    "title": "Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation (Let's Data Science): runs 'using custom WebGPU kernels on the user's own GPU', 'no server and no API key'",
+    "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Hugging Face launches Diffusers.js for browser-based generation of images, video and music (Complete AI Training): 'generation happens entirely on-device, with no server calls'",
+    "url": "https://completeaitraining.com/news/hugging-face-launches-diffusersjs-for-browser-based/",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ "angle": "This week's news is AI generation on the GPU you already have. funkbox already works that way for finished video, and the Short proves it with two real machines and no NVIDIA card: the demo ad on screen was rendered on an Intel Iris Xe laptop in about 3.5 minutes (F15), and this Short itself on a 4-core CPU with no GPU in under 40 seconds (measured). OpenGL 3.3 is enough; no cloud, no account, no API key.",
+ "hook": "AI on the GPU you already have: this week's news.",
+ "novelty": "A two-machine proof: no earlier promo put the laptop behind the demo ad (Intel Iris Xe, about 3.5 minutes) next to today's GPU-less render, and none rode the in-browser, on-your-own-GPU generation news.",
+ "claims": [
+  {
+   "text": "The demo ad was rendered on an Intel Iris Xe laptop in about 3.5 minutes",
+   "fact": "F15"
+  },
+  {
+   "text": "This Short: 4 CPU cores, no GPU at all",
+   "fact": "M-machine"
+  },
+  {
+   "text": "This Short rendered in under 40 seconds",
+   "fact": "M-render"
+  },
+  {
+   "text": "OpenGL 3.3 is enough; no NVIDIA card needed",
+   "fact": "F3"
+  },
+  {
+   "text": "No cloud, no account, no API key",
+   "fact": "F2"
+  },
+  {
+   "text": "Free, open source, runs locally",
+   "fact": "F1"
+  }
+ ]
+}

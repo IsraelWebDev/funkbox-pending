@@ -1,0 +1,11 @@
+{
+ "observation": "Long ambient loops are a December staple: Netflix added six new fireplace videos on Dec 1 (one a 90-minute burn), The Muppets posted a roughly four-hour yule log on Dec 4, and 1-hour fireplace loops fill YouTube. In a video like that the loop point repeats hundreds of times, so one visible jump is seen hundreds of times. funkbox already measures the seam, but `funkbox loop check` reports it as 'seam=13.23 typical=13.33', two raw numbers a creator has to interpret, and `loop extend` (which makes the hour-long file) says nothing about the seam it repeats.",
+ "suggestion": "Make the seam verdict readable: `loop check` (and the loop_check block / MCP result) adds `seam_ratio` = seam_step / typical_step and a plain line like 'the jump at the loop point is 0.97x an ordinary frame-to-frame step: invisible'; `loop extend` reports how many times the seam repeats in the long video (e.g. 900 times in 60 minutes of a 4 s loop) next to that ratio.",
+ "evidence": [
+  "https://ppc.land/netflixs-yule-logs-turn-13-with-six-fireplaces-and-a-90-minute-burn/",
+  "https://muppet.fandom.com/wiki/The_Muppets_Yule_Log",
+  "https://channelsurfer.tv/guides/best-fireplace-and-yule-log-videos/"
+ ],
+ "effort": "small",
+ "would_enable": "A promo on hour-long loops: 'this loop repeats 900 times in an hour; its seam is 0.97x a normal frame step' -- a measured number instead of 'seamless'."
+}

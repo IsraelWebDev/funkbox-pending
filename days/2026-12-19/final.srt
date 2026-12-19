@@ -1,0 +1,27 @@
+1
+00:00:00,167 --> 00:00:03,700
+AI on the GPU you
+already have: this
+week's news.
+
+2
+00:00:03,867 --> 00:00:08,133
+This ad: an Intel
+Iris Xe laptop,
+about 3.5 minutes.
+
+3
+00:00:08,300 --> 00:00:12,600
+This Short: 4 CPU
+cores, no GPU at all,
+under 40 seconds.
+
+4
+00:00:12,767 --> 00:00:16,300
+OpenGL 3.3 is enough.
+No NVIDIA card.
+
+5
+00:00:16,467 --> 00:00:19,267
+No cloud, no account,
+no API key.
