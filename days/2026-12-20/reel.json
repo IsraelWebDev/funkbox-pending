@@ -1,0 +1,176 @@
+{
+  "version": 3,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_area": "reels"
+  },
+  "brand": {
+    "from": "assets/key.png",
+    "primary": "#e0245e",
+    "secondary": "#12141c",
+    "text": "#ffffff"
+  },
+  "copy": "copy.json",
+  "audio": {
+    "music": "assets/music.mp3",
+    "snap_cuts_to_beats": true,
+    "voiceover": false,
+    "music_gain_db": -10
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "source": {
+        "video": "assets/multi/four-9x16.mp4"
+      },
+      "duration": "beats:4",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "hook",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "auto"
+      }
+    },
+    {
+      "id": "list",
+      "source": {
+        "image": "assets/card-four-reel.png"
+      },
+      "duration": "beats:5",
+      "transition_in": "auto",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "p1",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "bottom"
+      }
+    },
+    {
+      "id": "check",
+      "source": {
+        "image": "assets/multi/storyboard-all-9x16.png"
+      },
+      "duration": "beats:5",
+      "transition_in": "auto",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "p2",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "bottom"
+      }
+    },
+    {
+      "id": "render",
+      "duration": "beats:6",
+      "transition_in": "auto",
+      "motion": {
+        "type": "none"
+      },
+      "source": {
+        "pad": "#12141c",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "gap": 0.02,
+          "reveal": "none",
+          "cells": [
+            {
+              "video": "assets/multi/blank.mp4",
+              "fit": "contain"
+            },
+            {
+              "video": "assets/multi/blank.mp4",
+              "fit": "contain"
+            },
+            {
+              "video": "assets/multi/four-9x16.mp4",
+              "fit": "contain",
+              "label": "f916"
+            },
+            {
+              "video": "assets/multi/four-16x9.mp4",
+              "fit": "contain",
+              "label": "f169"
+            },
+            {
+              "video": "assets/multi/four-1x1.mp4",
+              "fit": "contain",
+              "label": "f11"
+            },
+            {
+              "video": "assets/multi/four-4x5.mp4",
+              "fit": "contain",
+              "label": "f45"
+            }
+          ]
+        }
+      },
+      "caption": {
+        "copy_id": "p3",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "scenes",
+      "source": {
+        "video": "assets/demo-ad.mp4",
+        "trim": [
+          3.0,
+          6.2
+        ]
+      },
+      "duration": "beats:4",
+      "transition_in": "auto",
+      "motion": {
+        "type": "frame",
+        "from": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "to": [
+          0.25,
+          0.42,
+          0.6,
+          0.45
+        ],
+        "at": [
+          0.0,
+          0.25
+        ],
+        "ease": "out"
+      },
+      "caption": {
+        "copy_id": "p4",
+        "style": "auto-box",
+        "reveal": "typewriter",
+        "anchor": "top"
+      }
+    }
+  ],
+  "end_card": {
+    "template": "brand-split",
+    "duration": 3.5,
+    "audio": "keep",
+    "copy": {
+      "headline": "end_head",
+      "sub": "end_sub",
+      "url": "url"
+    },
+    "headline_reveal": "typewriter"
+  }
+}

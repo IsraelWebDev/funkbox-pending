@@ -1,0 +1,11 @@
+{
+ "observation": "The 2026 social-video size guides all give the same advice for posting one video across feeds: make a separate version per ratio (9:16 for Reels/Shorts/TikTok, 4:5 for feeds, 1:1, 16:9 for YouTube) and keep captions and calls to action inside each crop's safe area (Kapwing's 2026 guide, PostEverywhere's 2026 ratios guide, Designer Daily's 2026 reference). funkbox already renders every declared format from one edit and draws them on one storyboard, but after `reel render` the creator gets four separate mp4s and has to open each one to sign them off in motion: making today's Short I had to tile the four renders by hand with a grid shot and two filler clips to see them together.",
+ "suggestion": "Add `--compare` to `funkbox reel render` (and a `compare` flag on the reel_render MCP tool): after rendering a reel that declares two or more formats, also write `<name>-formats.mp4`, every format's render playing side by side on one timeline, each scaled to a common height and labelled with its format id, with the 9:16 render's audio, so one watch signs off every shape.",
+ "evidence": [
+  "https://www.kapwing.com/resources/social-media-video-aspect-ratios-and-sizes-the-2025-guide/",
+  "https://posteverywhere.ai/blog/social-media-aspect-ratios",
+  "https://www.designer-daily.com/social-media-video-dimensions-a-complete-reference-guide-2026-230163"
+ ],
+ "effort": "small",
+ "would_enable": "A promo that shows the one sign-off video itself: four shapes of the same ad playing in sync, from one flag."
+}

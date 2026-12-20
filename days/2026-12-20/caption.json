@@ -1,0 +1,13 @@
+{
+ "youtube": {
+  "title": "One edit, four feed shapes in 3 steps: 9:16, 16:9, 1:1 and 4:5 with funkbox",
+  "description": "One edit, four feed shapes: 3 steps.\n1. List the shapes under \"formats\" in the shot list. 2. Check all four on one storyboard. 3. Render: one file per shape. The scenes are FastSD stills from our demo ad; the bottle is drawn by code. This Short rendered in under 40 seconds on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["funkbox", "aspect ratio", "9:16", "video ads", "open source", "how to", "local AI", "shorts"]
+ },
+ "x": {
+  "text": "One edit, four feed shapes: 3 steps.\n\n1. List the shapes under \"formats\" in the shot list\n2. Check all four on one storyboard\n3. Render: one file per shape\n\n9:16, 16:9, 1:1, 4:5. Free and open source: IsraelWebDev/funkbox\n\n#videomarketing #opensource"
+ },
+ "instagram": {
+  "text": "One edit, four feed shapes: 3 steps.\n1. List the shapes under \"formats\" in the shot list. 2. Check all four on one storyboard. 3. Render: one file per shape: 9:16, 16:9, 1:1 and 4:5.\nFree, open source, runs on your own computer, no cloud, no account. Find funkbox on GitHub: IsraelWebDev/funkbox\nMade with funkbox.\n#videomarketing #aspectratio #contentcreator #opensource"
+ }
+}

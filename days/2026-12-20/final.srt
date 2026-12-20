@@ -1,0 +1,24 @@
+1
+00:00:00,167 --> 00:00:02,967
+One edit, four
+feed shapes: 3 steps
+
+2
+00:00:03,133 --> 00:00:06,667
+1. List the shapes
+under "formats".
+
+3
+00:00:06,833 --> 00:00:10,367
+2. Check all four
+on one storyboard.
+
+4
+00:00:10,567 --> 00:00:14,833
+3. Render: one file
+per shape.
+
+5
+00:00:15,000 --> 00:00:17,767
+Scenes by FastSD, the
+bottle drawn by code.

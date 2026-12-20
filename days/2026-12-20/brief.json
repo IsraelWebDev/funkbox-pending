@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-20",
+ "format": "how-to",
+ "selling_point": "S5",
+ "candidates": [
+  "how-to + S5 + 'One edit, four feed shapes: 3 steps': a numbered how-to (the owner's notes say the numbered 3-step how-to hit) on a selling point no post in the last 14 days used; made today with a real three-shot reel whose shot list declares 9x16, 16x9, 1x1 and 4x5, its real storyboard --format all sheet, and its four real renders side by side [chosen: S5 is unused in 14 days, every step is a real file from this run]",
+  "use-case + S8 + 'An hour of lo-fi loop for your stream': ride the lo-fi/stream background-loop genre (Renderforest's lo-fi loop guide: loops fail when something jumps at the repeat) with a fresh seed-checked loop [passed: loop extend to an hour was the 12-09 post and the seam ratio was yesterday's PR; too close to recent posts]",
+  "behind-the-scenes + S1 + 'This Short: 34 seconds, 4 cores, no GPU' [passed: render time on a CPU was the core of yesterday's 12-19 post]",
+  "myth-vs-fact + S10 + 'Myth: AI pictures need a cloud GPU' around this month's local AI studio releases (Imagination Studio 5.0, 14 Dec) [passed: S2/no-GPU was yesterday's angle, and the event names another product]"
+ ],
+ "trend": null,
+ "angle": "A plain numbered how-to: one shot list, four feed shapes. Step 1 shows the real shot list made for this Short with its \"formats\" line (9x16, 16x9, 1x1, 4x5); step 2 the real storyboard --format all sheet of that shot list, one row per shape; step 3 its four real renders playing side by side, labelled. The scenes are FastSD stills from the GLOWMOP demo ad, whose bottle is drawn by code.",
+ "hook": "One edit, four feed shapes: 3 steps",
+ "novelty": "No post in the last 14 days was about formats (S5): every earlier Short showed one 9:16 output. This is the first to show the same edit rendered in four shapes, side by side, and the first to show the all-formats storyboard.",
+ "claims": [
+  {"text": "One edit, four feed shapes: 3 steps (over the 9:16 render of today's shot list)", "fact": "F9"},
+  {"text": "1. List the shapes under \"formats\" (over the real shot list, assets/multi/four.reel.json lines 4-11)", "fact": "F9"},
+  {"text": "2. Check all four on one storyboard (over the real reel storyboard --format all sheet of that shot list)", "fact": "F9 F18"},
+  {"text": "3. Render: one file per shape (over the four real renders, labelled 9:16, 16:9, 1:1, 4:5)", "fact": "F9"},
+  {"text": "Scenes by FastSD, the bottle drawn by code (over the GLOWMOP demo ad)", "fact": "F16"},
+  {"text": "One edit. Four shapes. / Free, open source, runs locally (end card, description, X, Instagram)", "fact": "F9 F1 F2"},
+  {"text": "No cloud, no account (description, Instagram)", "fact": "F2"},
+  {"text": "This Short rendered in under 40 seconds on a 4-core CPU with no GPU (description)", "fact": "M-render M-machine"},
+  {"text": "Made with funkbox", "fact": "F18"}
+ ]
+}

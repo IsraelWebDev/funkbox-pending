@@ -1,0 +1,281 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 5,
+      "last_frame": 88,
+      "text": "One edit, four\nfeed shapes: 3 steps",
+      "complete_frame": 52,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One edit, four",
+        "feed shapes: 3 steps"
+      ],
+      "text_exact": true,
+      "frames": [
+        5,
+        88
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "list",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 94,
+      "last_frame": 199,
+      "text": "1. List the shapes\nunder \"formats\".",
+      "complete_frame": 154,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. List the shapes",
+        "under \"formats\"."
+      ],
+      "text_exact": true,
+      "frames": [
+        94,
+        199
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "check",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 205,
+      "last_frame": 310,
+      "text": "2. Check all four\non one storyboard.",
+      "complete_frame": 265,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. Check all four",
+        "on one storyboard."
+      ],
+      "text_exact": true,
+      "frames": [
+        205,
+        310
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "render",
+      "slot": "grid_label",
+      "instance": "2",
+      "copy_id": "f916",
+      "first_frame": 311,
+      "last_frame": 444,
+      "text": "9:16",
+      "complete_frame": 311,
+      "opaque_frame": 311,
+      "drawn_lines": [
+        "9:16"
+      ],
+      "text_exact": true,
+      "frames": [
+        311,
+        444
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "render",
+      "slot": "grid_label",
+      "instance": "3",
+      "copy_id": "f169",
+      "first_frame": 311,
+      "last_frame": 444,
+      "text": "16:9",
+      "complete_frame": 311,
+      "opaque_frame": 311,
+      "drawn_lines": [
+        "16:9"
+      ],
+      "text_exact": true,
+      "frames": [
+        311,
+        444
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "render",
+      "slot": "grid_label",
+      "instance": "4",
+      "copy_id": "f11",
+      "first_frame": 311,
+      "last_frame": 444,
+      "text": "1:1",
+      "complete_frame": 311,
+      "opaque_frame": 311,
+      "drawn_lines": [
+        "1:1"
+      ],
+      "text_exact": true,
+      "frames": [
+        311,
+        444
+      ]
+    },
+    {
+      "kind": "grid_label",
+      "shot": "render",
+      "slot": "grid_label",
+      "instance": "5",
+      "copy_id": "f45",
+      "first_frame": 311,
+      "last_frame": 444,
+      "text": "4:5",
+      "complete_frame": 311,
+      "opaque_frame": 311,
+      "drawn_lines": [
+        "4:5"
+      ],
+      "text_exact": true,
+      "frames": [
+        311,
+        444
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "render",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 317,
+      "last_frame": 444,
+      "text": "3. Render: one file\nper shape.",
+      "complete_frame": 379,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. Render: one file",
+        "per shape."
+      ],
+      "text_exact": true,
+      "frames": [
+        317,
+        444
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "scenes",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 450,
+      "last_frame": 532,
+      "text": "Scenes by FastSD, the\nbottle drawn by code.",
+      "complete_frame": 497,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Scenes by FastSD, the",
+        "bottle drawn by code."
+      ],
+      "text_exact": true,
+      "frames": [
+        450,
+        532
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 533,
+      "last_frame": 637,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 533,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        533,
+        637
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 533,
+      "last_frame": 637,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 533,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        533,
+        637
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 543,
+      "last_frame": 637,
+      "text": "One edit. Four shapes.",
+      "complete_frame": 588,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One",
+        "edit.",
+        "Four",
+        "shapes."
+      ],
+      "text_exact": true,
+      "frames": [
+        543,
+        637
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 594,
+      "last_frame": 637,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 594,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        594,
+        637
+      ]
+    }
+  ]
+}
