@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "What in this Short was AI? Shot by shot: the picture, the words, the edit, and what wasn't",
+  "description": "What in this Short was AI? Shot by shot: the dog picture is AI (FastSD drew it from a description). The motion is shader code, no video model. An AI agent wrote the words and the shot list; the text audit found all 9 on-screen strings exact, and every cut lands within 15 ms of the beat.\nRendered in under 60 seconds on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "funkbox",
+   "making of",
+   "AI video",
+   "open source",
+   "shader",
+   "FastSD",
+   "behind the scenes",
+   "local AI"
+  ]
+ },
+ "x": {
+  "text": "What in this Short was AI? Shot by shot:\n\nThe dog: AI (FastSD).\nThe motion: shader code, no video model.\nThe words and shot list: an AI agent. 9 of 9 checked exact.\nCuts: within 15 ms of the beat.\n\nMade with IsraelWebDev/funkbox. #AIvideo #makingof"
+ },
+ "instagram": {
+  "text": "What in this Short was AI? Shot by shot:\nThe dog picture is AI: FastSD drew it from a description. The motion is shader code, no video model. An AI agent wrote the words and the shot list; the text audit found all 9 on-screen strings exact, and every cut lands within 15 ms of the beat.\nRendered in under 60 seconds on a 4-core CPU with no GPU. Free and open source: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#behindthescenes #aivideo #makingof #opensource"
+ }
+}

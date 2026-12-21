@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-21",
+ "format": "behind-the-scenes",
+ "selling_point": "S10",
+ "candidates": [
+  "behind-the-scenes + S10 + 'What in this Short was AI? Shot by shot:': a making-of that labels each of its own shots by what made it (FastSD still = AI, shader loop = code, its own copy deck = 9 of 9 exact, its own shot list = cuts within 15 ms of the beat) [chosen: rides this month's 'show what was handmade and what was digital' making-of genre; first promo to label its own AI part openly, and to show its own copy.json and reel.json]",
+  "myth-vs-fact + S8 + 'Myth: if it moves, a video model made it': answer with a shader loop and its seam check [passed: the shader source and seam check were on screen on 12-12 and 12-19; the chosen idea covers the point in one shot and adds the parts that are AI]",
+  "feature-spotlight + S3 + 'Know the render time before you render': funkbox doctor --bench (F27) asked from Claude [passed: hardware and render speed were 12-19's whole post; too close]",
+  "trend-reaction + S1 + this week's video-model releases (Seedance 2.6 on VideoGen, 20 Dec; Muse Video 2 per a 16 Dec roundup) [passed: format used 12-19, so lint blocks it; and funkbox has no video model, it could only comment]",
+  "use-case + S7 + 'A holiday shop clip, cut on the beat' [passed: nothing new to prove beyond M-beats; a still-to-ad holiday clip echoes 12-04 and the demo ad]"
+ ],
+ "trend": {
+  "summary": "A genre this month: making-of and process videos that show which parts of a piece were made by hand and which by software, as viewers check holiday ads' 'handmade' claims frame by frame. Ad Age (1 Dec): 'Viewers now treat “handmade” as a claim that needs verification', and creatives advise brands to 'be transparent about what was handmade and what was created digitally' and to show making-of footage. A 16 Dec write-up of the season's most-discussed case reports viewers spotting artefacts and the director acknowledging automated in-between frames.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The Short is itself a making-of with a disclosure label on every shot, rendered by funkbox: the FastSD still is labelled 'This picture: AI', the shader loop 'This motion: shader code. No video model.', a code card of this Short's own copy.json says the words were written by an AI agent and checked 9 of 9 exact, and a code card of this Short's own reel.json shots says the shot list is AI-written with cuts within 15 ms of the beat.",
+  "sources": [
+   {
+    "title": "Why handmade ads still can't escape AI doubt (Ad Age)",
+    "url": "https://adage.substack.com/p/why-handmade-ads-still-cant-escape",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Dior AI holiday film backlash (Everything PR)",
+    "url": "https://everything-pr.com/dior-ai-holiday-film-backlash",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ "angle": "Viewers now ask of every holiday ad: what in this was AI? This Short answers that about itself, shot by shot, and is plain that most of it is: the dog still is AI (FastSD drew it from a description, F8); the motion is a shader loop, code with no video model (F6, F19); the words were written by an AI agent and the text audit found all 9 on-screen strings exact (F18, F12, F13, M-audit); the shot list was written by the agent too, and every cut lands within 15 ms of the beat (F11, M-beats). End: Show your work.",
+ "hook": "What in this Short was AI? Shot by shot:",
+ "novelty": "No earlier post said which part of a promo IS AI: earlier posts stressed what is not (no video model) or showed one pipeline step. This is the first shot-by-shot disclosure, the first time a promo shows its own copy.json and its own reel.json on screen, and the first to quote the measured beat offset (M-beats). It rides a making-of genre none of the last 14 touched.",
+ "claims": [
+  {
+   "text": "What in this Short was AI? Shot by shot: (the Short labels its own shots; it was made with funkbox)",
+   "fact": "F18 F19"
+  },
+  {
+   "text": "This picture: AI. FastSD drew it from a description. (over a FastSD scene)",
+   "fact": "F8"
+  },
+  {
+   "text": "This motion: shader code. No video model. (over a seamless shader loop)",
+   "fact": "F6 F19"
+  },
+  {
+   "text": "Words: by an AI agent. Checked: 9 of 9 exact. (over this Short's copy.json; an agent wrote the copy, the text audit checked it)",
+   "fact": "F18 F12 F13 M-audit"
+  },
+  {
+   "text": "Shot list: AI-written. Cuts within 15 ms of the beat. (over this Short's reel.json shots)",
+   "fact": "F18 F11 M-beats"
+  },
+  {
+   "text": "Free, open source, runs locally (end card, description, X, Instagram)",
+   "fact": "F1 F2"
+  },
+  {
+   "text": "This Short rendered in under 60 seconds on a 4-core CPU with no GPU (description, Instagram)",
+   "fact": "M-render M-machine"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+1
+00:00:00,167 --> 00:00:03,700
+What in this Short
+was AI? Shot by shot:
+
+2
+00:00:03,867 --> 00:00:07,367
+This picture: AI.
+FastSD drew it
+from a description.
+
+3
+00:00:07,533 --> 00:00:11,067
+This motion: shader
+code. No video model.
+
+4
+00:00:11,233 --> 00:00:15,267
+Words: by an AI
+agent. Checked:
+9 of 9 exact.
+
+5
+00:00:15,433 --> 00:00:19,467
+Shot list: AI-written.
+Cuts within 15 ms
+of the beat.
