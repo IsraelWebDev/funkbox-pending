@@ -1,0 +1,206 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 6,
+      "last_frame": 129,
+      "text": "A winter loop\nfor a shop's screen",
+      "complete_frame": 74,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A winter loop",
+        "for a shop's screen"
+      ],
+      "text_exact": true,
+      "frames": [
+        6,
+        129
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "look",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p1",
+      "first_frame": 135,
+      "last_frame": 259,
+      "text": "12 ready-made looks.\nThis one:\nfrozen-kaleido",
+      "complete_frame": 205,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "12 ready-made looks.",
+        "This one:",
+        "frozen-kaleido"
+      ],
+      "text_exact": true,
+      "frames": [
+        135,
+        259
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "seam",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p2",
+      "first_frame": 265,
+      "last_frame": 370,
+      "text": "The last frame flows\ninto the first.\nChecked by machine.",
+      "complete_frame": 325,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The last frame flows",
+        "into the first.",
+        "Checked by machine."
+      ],
+      "text_exact": true,
+      "frames": [
+        265,
+        370
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "gold",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p3",
+      "first_frame": 376,
+      "last_frame": 481,
+      "text": "Same look, in gold.\nNo jump at the seam.",
+      "complete_frame": 436,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Same look, in gold.",
+        "No jump at the seam."
+      ],
+      "text_exact": true,
+      "frames": [
+        376,
+        481
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "local",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "p4",
+      "first_frame": 487,
+      "last_frame": 593,
+      "text": "This Short rendered\nin under 50 s:\n4 CPU cores, no GPU.",
+      "complete_frame": 547,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "This Short rendered",
+        "in under 50 s:",
+        "4 CPU cores, no GPU."
+      ],
+      "text_exact": true,
+      "frames": [
+        487,
+        593
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "bottom",
+      "copy_id": "url",
+      "first_frame": 594,
+      "last_frame": 743,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 594,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        594,
+        743
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "url",
+      "instance": "top",
+      "copy_id": "url",
+      "first_frame": 594,
+      "last_frame": 743,
+      "text": "github.com/IsraelWebDev/funkbox",
+      "complete_frame": 594,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "github.com/IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        594,
+        743
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "headline",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 604,
+      "last_frame": 743,
+      "text": "Loops that never\nshow the restart.",
+      "complete_frame": 675,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Loops",
+        "that",
+        "never",
+        "show",
+        "the",
+        "restart."
+      ],
+      "text_exact": true,
+      "frames": [
+        604,
+        743
+      ]
+    },
+    {
+      "kind": "end_card",
+      "shot": "end_card",
+      "slot": "sub",
+      "instance": "main",
+      "copy_id": "end_sub",
+      "first_frame": 681,
+      "last_frame": 743,
+      "text": "Free, open source, runs locally.",
+      "complete_frame": 681,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open source,",
+        "runs locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        681,
+        743
+      ]
+    }
+  ]
+}

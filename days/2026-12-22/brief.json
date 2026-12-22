@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-22",
+  "format": "use-case",
+  "selling_point": "S8",
+  "candidates": [
+    "use-case + S8 + 'A winter loop for a shop's screen': a frozen-kaleido shader loop rendered today, seam checked by machine, for the holiday screens shops are filling now (CHOSEN: use-case is a first in the log, S8 last used 12-10, and it is seasonal)",
+    "myth-vs-fact + S1 + 'Myth: every AI re-render costs credits': riding Seedance 2.6's per-second pricing (Dec 16); passed: the no-cloud angle is close to 12-19's GPU post and the tie-in leans on another product's pricing",
+    "whats-new + S11 + 'Every shot now says where it came from': the new sources ledger (M-commits); passed: too close to yesterday's 'what in this Short was AI' behind-the-scenes",
+    "feature-spotlight + S3 + 'Claude picked the look, you pick the colourway': loop sheet across palettes over MCP; passed: S3's how-to was the account's best performer, better saved for a numbered how-to once the format rule allows"
+  ],
+  "trend": null,
+  "angle": "Holiday screens in shops need a loop that never shows its restart; funkbox renders one from a ready-made look on an ordinary CPU and a machine check confirms the last frame flows into the first.",
+  "hook": "A winter loop for a shop's screen",
+  "novelty": "The first use-case post: a concrete seasonal job (a shop's holiday screen) done start to finish with one preset, two colourways and the machine seam check, instead of a feature tour.",
+  "claims": [
+    {
+      "text": "12 ready-made loop looks; this one is frozen-kaleido",
+      "fact": "M-presets"
+    },
+    {
+      "text": "The last frame flows into the first, checked by machine",
+      "fact": "F6"
+    },
+    {
+      "text": "Rendered on a 4-core CPU with no GPU",
+      "fact": "M-machine"
+    },
+    {
+      "text": "This Short rendered in under 50 s on 4 CPU cores, no GPU",
+      "fact": "M-render"
+    },
+    {
+      "text": "Free, open source, runs on your own computer, no cloud or account",
+      "fact": "F2"
+    },
+    {
+      "text": "Free and open source at github.com/IsraelWebDev/funkbox",
+      "fact": "F1"
+    },
+    {
+      "text": "Made with funkbox; no video-generation model",
+      "fact": "F19"
+    }
+  ]
+}

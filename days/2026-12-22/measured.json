@@ -1,0 +1,76 @@
+{
+  "day": "2026-12-22",
+  "measured_at": "2026-12-22T13:52:34Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 58,
+      "say": "Claude drives it through 58 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 13,
+      "say": "13 shader effects to layer"
+    },
+    "M-tests": {
+      "value": 1754,
+      "say": "1754 automated tests in the repo"
+    },
+    "M-commits": {
+      "value": [
+        "1480280 catalog: regenerate after merging the title fix (reel_render compare)",
+        "5e3ecc7 catalog: leave out generated schema titles, so mcp 2.3+ and earlier give the same catalog",
+        "07ef2cc reel: sources ledger, what each shot was made from (<name>.sources.json, reel sources)"
+      ],
+      "say": "changes since the last promo: catalog: regenerate after merging the title fix (reel_render compare); catalog: leave out generated schema titles, so mcp 2.3+ and earlier give the same catalog; reel: sources ledger, what each shot was made from (<name>.sources.json, reel sources)"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 24.8,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "25 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 9,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 9 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 5,
+        "bpm": 96.98,
+        "grid": "detected",
+        "max_offset_ms": 15.7,
+        "within_ms": 16,
+        "ok": true
+      },
+      "say": "every cut lands within 16 ms of the detected beat (5 cuts at 97 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 49.1,
+        "frames": 744,
+        "under": 50
+      },
+      "say": "this video rendered in 49 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 50 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "youtube": {
+  "title": "A winter loop for a shop's screen: a seamless shader loop, seam checked by machine",
+  "description": "A winter loop for a shop's screen.\nOne of funkbox's 12 ready-made loop looks (frozen-kaleido), in ice and in gold; a machine check confirms the last frame flows into the first. This Short rendered in under 50 s on a 4-core CPU with no GPU.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": ["seamless loop", "holiday display", "digital signage", "shader art", "motion graphics", "open source", "funkbox"]
+ },
+ "x": {
+  "text": "A winter loop for a shop's screen.\n\nOne of 12 ready-made looks in IsraelWebDev/funkbox, in ice and in gold. A machine check confirms the last frame flows into the first. This Short: under 50 s on 4 CPU cores, no GPU.\n\n#motiongraphics #opensource"
+ },
+ "instagram": {
+  "text": "A winter loop for a shop's screen.\nfrozen-kaleido is one of funkbox's 12 ready-made loop looks, shown here in ice and in gold. A machine check confirms the last frame flows into the first, so it repeats with no visible restart.\nThis Short rendered in under 50 seconds on a 4-core CPU with no GPU. Free and open source: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#seamlessloop #motiongraphics #holidaydisplay #opensource"
+ }
+}

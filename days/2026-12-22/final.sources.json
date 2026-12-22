@@ -1,0 +1,66 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 4.333,
+      "kind": "video",
+      "file": "assets/loop-frozen-kaleido.mp4",
+      "sha256": "ba7df222e80bb8ab8d1a9905e688aacc3c4d9f9872640eb77c40c86894e8e7c9",
+      "loop": true,
+      "origin": "shader loop: shaders/plasma.frag, seed 1222, seam: seamless"
+    },
+    {
+      "shot": "look",
+      "start_s": 4.333,
+      "end_s": 8.667,
+      "kind": "image",
+      "file": "assets/card-loops-doc.png",
+      "sha256": "936cd9c3fdea0770f7fa7869929f9c524a41c26c0bc71f44129ed272e9c63f34",
+      "origin": "supplied"
+    },
+    {
+      "shot": "seam",
+      "start_s": 8.667,
+      "end_s": 12.367,
+      "kind": "video",
+      "file": "assets/loop-frozen-kaleido.mp4",
+      "sha256": "ba7df222e80bb8ab8d1a9905e688aacc3c4d9f9872640eb77c40c86894e8e7c9",
+      "trim": [
+        2.0,
+        6.0
+      ],
+      "loop": true,
+      "origin": "shader loop: shaders/plasma.frag, seed 1222, seam: seamless"
+    },
+    {
+      "shot": "gold",
+      "start_s": 12.367,
+      "end_s": 16.067,
+      "kind": "video",
+      "file": "assets/loop-frozen-gold.mp4",
+      "sha256": "5c0716ee7385acdd2b4c109a841376c6540e0ac245a210d0b0d0d42fea2d535a",
+      "loop": true,
+      "origin": "shader loop: shaders/plasma.frag, seed 1222, seam: seamless"
+    },
+    {
+      "shot": "local",
+      "start_s": 16.067,
+      "end_s": 19.8,
+      "kind": "video",
+      "file": "assets/loop-frozen-kaleido.mp4",
+      "sha256": "ba7df222e80bb8ab8d1a9905e688aacc3c4d9f9872640eb77c40c86894e8e7c9",
+      "loop": true,
+      "origin": "shader loop: shaders/plasma.frag, seed 1222, seam: seamless"
+    },
+    {
+      "shot": "end_card",
+      "start_s": 19.8,
+      "end_s": 24.8,
+      "kind": "end_card",
+      "origin": "end card template brand-split"
+    }
+  ]
+}

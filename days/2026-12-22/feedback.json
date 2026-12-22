@@ -1,0 +1,11 @@
+{
+  "observation": "Shops are filling in-store and window screens with seasonal looping video right now. Signage guides give concrete specs: clips of roughly 15-30 seconds, and separate portrait and landscape versions because a landscape file on a portrait screen leaves black bars (CrownTV); AI background-loop guides warn that anything with a peak shows the cut every time it comes round (Morphic). funkbox's loop targets cover Spotify Canvas (3-8 s, 9:16) and square only, so a creator making a store-screen loop has to look the spec up and has no check that the file fits it.",
+  "suggestion": "Add `signage` (16:9 landscape, 1920x1080 by default, 15-30 s) and `signage-portrait` (9:16, 1080x1920, 15-30 s) delivery targets to `funkbox loop render --target` and `loop fits`, so one command renders a screen-ready seamless loop and `loop fits` checks any file against the screen spec and its seam.",
+  "evidence": [
+    "https://www.crowntv-us.com/blog/digital-signage-graphics-for-the-holiday-season/",
+    "https://morphic.com/resources/videos/christmas-background-video",
+    "https://www.pickcel.com/blog/retail-seasonal-campaign-digital-signage/"
+  ],
+  "effort": "small",
+  "would_enable": "A how-to: 'A store-screen loop in one command: --target signage', showing the render and `loop fits` passing it, landscape and portrait from one look."
+}

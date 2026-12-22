@@ -1,0 +1,29 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "A winter loop\nfor a shop's screen"
+  },
+  "p1": {
+   "text": "12 ready-made looks.\nThis one:\nfrozen-kaleido"
+  },
+  "p2": {
+   "text": "The last frame flows\ninto the first.\nChecked by machine."
+  },
+  "p3": {
+   "text": "Same look, in gold.\nNo jump at the seam."
+  },
+  "p4": {
+   "text": "This Short rendered\nin under 50 s:\n4 CPU cores, no GPU."
+  },
+  "end_head": {
+   "text": "Loops that never\nshow the restart."
+  },
+  "end_sub": {
+   "text": "Free, open source, runs locally."
+  },
+  "url": {
+   "text": "github.com/IsraelWebDev/funkbox"
+  }
+ }
+}

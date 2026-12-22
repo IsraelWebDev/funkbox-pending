@@ -1,0 +1,27 @@
+1
+00:00:00,200 --> 00:00:04,333
+A winter loop
+for a shop's screen
+
+2
+00:00:04,500 --> 00:00:08,667
+12 ready-made looks.
+This one:
+frozen-kaleido
+
+3
+00:00:08,833 --> 00:00:12,367
+The last frame flows
+into the first.
+Checked by machine.
+
+4
+00:00:12,533 --> 00:00:16,067
+Same look, in gold.
+No jump at the seam.
+
+5
+00:00:16,233 --> 00:00:19,800
+This Short rendered
+in under 50 s:
+4 CPU cores, no GPU.

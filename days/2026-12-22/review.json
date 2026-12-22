@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Re-render fixes both earlier FAILs: (a) 'look' push-in now anchored at top (to [0,0,0.8,0.8]); frames at 4.6/6.5/8.5 s show the docs/loops.md title bar whole, no text cut at any edge. (b) End card now 5.0 s: headline complete at frame 675, sub from 681, full card held ~2.1 s to the end (743), readable. Checks: 1080x1920, 24.8 s, 30 fps; 17 frames looked at incl. transitions, no black/blank frames or glitches, captions legible, no background text peeking beside caption boxes. text_audit ok true (9 strings exact), lint OK, voiceover false. Claims: 12 looks / frozen-kaleido = M-presets (12; preset exists in presets.py); seam = F6 (loop_check seamless for both kaleido ratio 1.09 and gold 1.23, so 'no jump at the seam' holds); 'under 50 s, 4 CPU cores, no GPU' = M-render 49.1 s under 50 + M-machine gpu false; free/open source/local = F1/F2; 'Made with funkbox' F19. No superlatives, competitors, testimonials. trend null. Spelling clean; X 245 chars no URL, YT title 82, IG 427 no URL/domain. Use-case angle (seasonal shop screen) is new vs last 14 posts (12-17..12-21). Nothing objectionable; no owner_approval needed.",
+  "video_sha256": "8c2bf4ffd6b15dbec1ed4325a98d8f349d251aa4fdeb4385d41573ff55410869",
+  "caption_sha256": "f3dc2ca3ac1ee0abe322cb61aa721788fb3c4c6915be3585c068f6174d76c07b",
+  "at": "2026-12-22T13:53:39+00:00"
+}
