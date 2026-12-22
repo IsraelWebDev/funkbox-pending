@@ -7,5 +7,6 @@
     "https://www.pickcel.com/blog/retail-seasonal-campaign-digital-signage/"
   ],
   "effort": "small",
-  "would_enable": "A how-to: 'A store-screen loop in one command: --target signage', showing the render and `loop fits` passing it, landscape and portrait from one look."
+  "would_enable": "A how-to: 'A store-screen loop in one command: --target signage', showing the render and `loop fits` passing it, landscape and portrait from one look.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/118"
 }
