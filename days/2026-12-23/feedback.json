@@ -6,5 +6,6 @@
   "https://awesomeclaude.ai/claude-motion-graphics"
  ],
  "effort": "small",
- "would_enable": "A promo where the picture is the song, note for note, from one command: any score in, a falling-notes video out."
+ "would_enable": "A promo where the picture is the song, note for note, from one command: any score in, a falling-notes video out.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/120"
 }
