@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "This song is text. So are the pictures. A Short written as code, cut to its own score",
+  "description": "This song is text: a plain-text score, where every x is a drum hit and ^8 ^9 ^10 is the clarinet.\nSampled instruments play it on your own computer, and the cuts take their beat from the same file. The pictures are shader code: no footage, no video model.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "music as code",
+   "motion graphics",
+   "shader art",
+   "klezmer",
+   "claude code",
+   "creative coding",
+   "open source",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "This song is text.\n\nEvery x is a drum hit. ^8 ^9 ^10 is the clarinet. Sampled instruments play the score, and the cuts take their beat from it.\n\nThe pictures are code too: no footage, no video model.\n\nIsraelWebDev/funkbox #creativecoding"
+ },
+ "instagram": {
+  "text": "This song is text.\nEvery x in the score is a drum hit, and ^8 ^9 ^10 is the clarinet. Sampled instruments play it on your own computer, and the cuts take their beat from the same file.\nThe pictures are code too: four shaders, no footage, no video model. Free and open source: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#creativecoding #motiongraphics #klezmer #shaderart #opensource"
+ }
+}

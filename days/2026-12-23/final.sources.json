@@ -1,0 +1,132 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 3.867,
+      "kind": "video",
+      "file": "assets/look-turntable.mp4",
+      "sha256": "34e3353b4caec1484defd86689e49d4b35a48a05fe25ebb31869c8abceecdb00",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/turntable.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "drums",
+      "start_s": 3.867,
+      "end_s": 5.8,
+      "kind": "video",
+      "file": "assets/look-drumtext.mp4",
+      "sha256": "ea1c3c7006973d9d61c0b5902224c59a19c8ca4489f9d2536976533a227bedef",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/drumtext.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "tune",
+      "start_s": 5.8,
+      "end_s": 7.733,
+      "kind": "video",
+      "file": "assets/look-fallingtune.mp4",
+      "sha256": "859e63b27170e3e3ccfdf9aef3d903a6d35ba9c3eebb7e5c5375382b6173eb2d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/fallingtune.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "squeeze",
+      "start_s": 7.733,
+      "end_s": 9.667,
+      "kind": "video",
+      "file": "assets/look-accordion.mp4",
+      "sha256": "cb41c6ad520f8d742228749e4037ac3b75211f4319115740d7d01b5eeb60055d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/accordion.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "file",
+      "start_s": 9.667,
+      "end_s": 11.6,
+      "kind": "image",
+      "file": "assets/card-song.png",
+      "sha256": "d4952e8c9aa36be4cdfe0814855666db6ee6751d091dd02717ddd48f204727c9",
+      "origin": "supplied"
+    },
+    {
+      "shot": "grid",
+      "start_s": 11.6,
+      "end_s": 13.533,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "word",
+      "start_s": 13.533,
+      "end_s": 15.5,
+      "kind": "funk2",
+      "file": "word.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "cut1",
+      "start_s": 15.5,
+      "end_s": 15.967,
+      "kind": "video",
+      "file": "assets/look-accordion.mp4",
+      "sha256": "cb41c6ad520f8d742228749e4037ac3b75211f4319115740d7d01b5eeb60055d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/accordion.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut2",
+      "start_s": 15.967,
+      "end_s": 16.467,
+      "kind": "video",
+      "file": "assets/look-drumtext.mp4",
+      "sha256": "ea1c3c7006973d9d61c0b5902224c59a19c8ca4489f9d2536976533a227bedef",
+      "trim": [
+        0.484,
+        1.935
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/drumtext.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut3",
+      "start_s": 16.467,
+      "end_s": 16.933,
+      "kind": "video",
+      "file": "assets/look-fallingtune.mp4",
+      "sha256": "859e63b27170e3e3ccfdf9aef3d903a6d35ba9c3eebb7e5c5375382b6173eb2d",
+      "trim": [
+        0.968,
+        1.935
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/fallingtune.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut4",
+      "start_s": 16.933,
+      "end_s": 17.433,
+      "kind": "video",
+      "file": "assets/look-turntable.mp4",
+      "sha256": "34e3353b4caec1484defd86689e49d4b35a48a05fe25ebb31869c8abceecdb00",
+      "trim": [
+        1.452,
+        1.935
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/turntable.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.433,
+      "end_s": 20.8,
+      "kind": "video",
+      "file": "assets/look-accordion.mp4",
+      "sha256": "cb41c6ad520f8d742228749e4037ac3b75211f4319115740d7d01b5eeb60055d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-23/looks/accordion.frag, seed 7, seam: seamless"
+    }
+  ]
+}

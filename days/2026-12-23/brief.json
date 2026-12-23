@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "format": "trend-reaction",
+ "selling_point": "S7",
+ "candidates": [
+  "trend-reaction + S7 + 'This song is text.': people make whole videos as code with Claude, with the music now joining in; show today's real score as pads, falling notes and the file itself (CHOSEN: the written-out score has never been shown, S7 last used 12-07, and every picture is new)",
+  "whats-new + S11 + 'A store-screen loop in one command': the new signage targets (M-commits); passed: yesterday's post was already a shop-screen loop",
+  "how-to + S3 + 'A midnight countdown loop from Claude: 3 steps': New Year countdown videos are in season; passed for today: better closer to the 31st, and the how-to format is worth saving for it",
+  "feature-spotlight + S9 + 'A New Year card where every letter is right': passed: exact poster text was covered 11-30 and 12-05"
+ ],
+ "trend": {
+  "summary": "People are making whole videos as code with Claude: animation written as code and rendered, with galleries of hundreds of them, and at least one published workflow now writes the music as a score in text too, so that cuts snap to its beats.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The Short is a video of this kind made with funkbox: four shaders written for today (a turntable, drum pads, falling notes, an accordion) and a song played from a plain-text score. The pads show the real drum pattern of the drop's first bar, the falling notes the real clarinet bar that is playing, and the card shows the score file's own lines.",
+  "sources": [
+   {
+    "title": "The 12 best Claude Code skills for motion graphics and AI video",
+    "url": "https://theforloops.com/posts/claude-code-skills-ai-motion-video",
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Claude Motion Graphics: 487 Videos, Prompts + Free Skill",
+    "url": "https://awesomeclaude.ai/claude-motion-graphics",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Claude animation (Dec 2026): every style, 2D to 3D (published 2026-11-30, updated 2026-12-22)",
+    "url": "https://getkeyframes.com/blogs/guides/claude-animation",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "angle": "The music in this Short is a plain-text file, and the pictures show it: every x is a drum hit, ^8 ^9 ^10 is the clarinet, and the cuts take their beat from the same file.",
+ "hook": "This song is text.",
+ "novelty": "The first look inside the music: a written score, drawn as drum pads and falling notes while it plays, with four pictures never shown before (turntable, pads, keyboard, accordion) and a klezmer-funk song.",
+ "claims": [
+  {
+   "text": "This song is text: a plain-text score of notes, chords and drum patterns",
+   "fact": "F30"
+  },
+  {
+   "text": "Every x in the score is a drum hit; ^8 ^9 ^10 are notes of the clarinet part",
+   "fact": "F30"
+  },
+  {
+   "text": "Sampled instruments play it on your own computer",
+   "fact": "F30"
+  },
+  {
+   "text": "The pictures are code too: plain-text GLSL files",
+   "fact": "F28"
+  },
+  {
+   "text": "No footage, no video model",
+   "fact": "F19, F28"
+  },
+  {
+   "text": "The cuts take their beat from the score; every cut lands within 17 ms of the beat",
+   "fact": "F30, M-beats"
+  },
+  {
+   "text": "Free and open source: IsraelWebDev/funkbox",
+   "fact": "F1"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

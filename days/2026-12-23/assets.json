@@ -1,0 +1,301 @@
+{
+  "day": "2026-12-23",
+  "seed": 20261223,
+  "assets": [
+    {
+      "id": "song.music",
+      "kind": "music",
+      "path": "song.music.json",
+      "note": "the day's song, klezmer funk: a clarinet tune in freygish over a tuba bass, off-beat accordion and hand drums; 124 BPM, 40 beats, the drop on beat 8 (leave audio.bpm out of reel.json: the beat grid comes from this score)",
+      "bpm": 124,
+      "style": "klezmer-funk"
+    },
+    {
+      "id": "look-neon_city",
+      "kind": "video",
+      "path": "assets/look-neon_city.mp4",
+      "note": "shader loop, a bundled look (promo/looks/), 4 beats at 124 BPM, seed 189, seam checked",
+      "seconds": 1.9355,
+      "look": "neon_city",
+      "new": false
+    },
+    {
+      "id": "demo-ad",
+      "kind": "video",
+      "path": "assets/demo-ad.mp4",
+      "note": "the GLOWMOP demo ad made with funkbox (23 s, 9:16, has its own captions)",
+      "seconds": 23.4
+    },
+    {
+      "id": "fastsd-scenes",
+      "kind": "image",
+      "path": "assets/fastsd-scenes.jpg",
+      "note": "six FastSD scenes generated on an Intel iGPU",
+      "size": [
+        684,
+        458
+      ]
+    },
+    {
+      "id": "poster-variations",
+      "kind": "image",
+      "path": "assets/poster-variations.jpg",
+      "note": "one poster in four palettes, exact text",
+      "size": [
+        1100,
+        301
+      ]
+    },
+    {
+      "id": "storyboard",
+      "kind": "image",
+      "path": "assets/storyboard.png",
+      "note": "storyboard of the demo ad: one tile per shot",
+      "size": [
+        900,
+        1757
+      ]
+    },
+    {
+      "id": "social-preview",
+      "kind": "image",
+      "path": "assets/social-preview.png",
+      "note": "repo social card",
+      "size": [
+        1280,
+        640
+      ]
+    },
+    {
+      "id": "scene-dog",
+      "kind": "image",
+      "path": "assets/scene-dog.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "scene-machine",
+      "kind": "image",
+      "path": "assets/scene-machine.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "card-reel-json",
+      "kind": "image",
+      "path": "assets/card-reel-json.png",
+      "note": "a real shot from the demo ad's shot list (examples/mimic/mimic.reel.json lines 25-36, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/mimic.reel.json:25-36",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9768,
+        0.4823
+      ]
+    },
+    {
+      "id": "card-copy-json",
+      "kind": "image",
+      "path": "assets/card-copy-json.png",
+      "note": "the demo ad's copy deck: every caption comes from here (examples/mimic/copy.json lines 3-18, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/copy.json:3-18",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.4917
+      ]
+    },
+    {
+      "id": "card-install",
+      "kind": "image",
+      "path": "assets/card-install.png",
+      "note": "the install commands (README.md lines 29-31, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "README.md:29-31",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.2005
+      ]
+    },
+    {
+      "id": "card-loop-recipe",
+      "kind": "image",
+      "path": "assets/card-loop-recipe.png",
+      "note": "the disco-cat loop recipe (examples/disco_cat.json lines 1-10, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/disco_cat.json:1-10",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.4693
+      ]
+    },
+    {
+      "id": "card-frame-json",
+      "kind": "image",
+      "path": "assets/card-frame-json.png",
+      "note": "a push-in on a screen recording, from the docs (docs/reel.md lines 225-227, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:225-227",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.2453
+      ]
+    },
+    {
+      "id": "card-text-exact",
+      "kind": "image",
+      "path": "assets/card-text-exact.png",
+      "note": "how the text audit works, from the docs (docs/reel.md lines 9-11, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:9-11",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.637,
+        0.4021
+      ]
+    },
+    {
+      "id": "key",
+      "kind": "image",
+      "path": "assets/key.png",
+      "note": "the day's key image: its colours are the day's palette (reel brand.from)"
+    },
+    {
+      "id": "look-turntable",
+      "kind": "video",
+      "path": "assets/look-turntable.mp4",
+      "note": "shader loop, written for today, 4 beats at 124 BPM, seed 7, seam checked",
+      "seconds": 1.9355,
+      "look": "turntable",
+      "new": true
+    },
+    {
+      "id": "look-fallingtune",
+      "kind": "video",
+      "path": "assets/look-fallingtune.mp4",
+      "note": "shader loop, written for today, 4 beats at 124 BPM, seed 7, seam checked",
+      "seconds": 1.9355,
+      "look": "fallingtune",
+      "new": true
+    },
+    {
+      "id": "card-song",
+      "kind": "image",
+      "path": "assets/card-song.png",
+      "note": "the clarinet track of today's score, verbatim",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "song.music.json:31-37",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.3797
+      ]
+    },
+    {
+      "id": "look-drumtext",
+      "kind": "video",
+      "path": "assets/look-drumtext.mp4",
+      "note": "shader loop, written for today, 4 beats at 124 BPM, seed 7, seam checked",
+      "seconds": 1.9355,
+      "look": "drumtext",
+      "new": true
+    },
+    {
+      "id": "look-accordion",
+      "kind": "video",
+      "path": "assets/look-accordion.mp4",
+      "note": "shader loop, written for today, 4 beats at 124 BPM, seed 7, seam checked",
+      "seconds": 1.9355,
+      "look": "accordion",
+      "new": true
+    }
+  ],
+  "bpm": 124,
+  "music": {
+    "style": "klezmer-funk",
+    "note": "klezmer funk: a clarinet tune in freygish over a tuba bass, off-beat accordion and hand drums",
+    "seed": 20261223,
+    "bpm": 124,
+    "key": "D",
+    "scale": "freygish",
+    "beats": 40,
+    "seconds": 19.35,
+    "sections": [
+      {
+        "name": "intro",
+        "at_beat": 0,
+        "beats": 8,
+        "at_s": 0.0
+      },
+      {
+        "name": "drop",
+        "at_beat": 8,
+        "beats": 12,
+        "at_s": 3.87
+      },
+      {
+        "name": "break",
+        "at_beat": 20,
+        "beats": 4,
+        "at_s": 9.68
+      },
+      {
+        "name": "drop2",
+        "at_beat": 24,
+        "beats": 12,
+        "at_s": 11.61
+      },
+      {
+        "name": "end",
+        "at_beat": 36,
+        "beats": 4,
+        "at_s": 17.42
+      }
+    ],
+    "tune": [
+      "^3/16! r ^5 ^7 ^5 r ^3 r ^5 r ^3 ^5 ^3 ~ r r",
+      "^3/16! ~ ^4 ^5 ^5 r ^7 ^9 ^8 ~ ~ ~ ~ ~ ~ ~",
+      "^4/16! r ^2 ^4 ^4 r ^2 r ^4 r ^2 ^4 ^4 ~ r r",
+      "^5/16! ^6 ^7 r ^5 ~ ^7 r ^8 ^9 ^10 r ^8 ~ ~ ~"
+    ]
+  },
+  "key_image": "assets/key.png"
+}

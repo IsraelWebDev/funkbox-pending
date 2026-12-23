@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames: viewed 1 fps over the whole video, the frames around every cut, and 6 larger frames. Captions legible, nothing cut off at rest, no glitches or black frames (full white frames are the 1-frame flash transitions), end card readable. 20.8 s, 1080x1920. Text audit ok, 9 strings exact. lint: OK when run with the FUNK_INPUTS/FUNK_OUT that promo/state.py env sets; without them it cannot load reel.json (path fence, not a promo fault). No voiceover; audio was not listened to, only measured (present, mean -17.3 dB, peak -2.6 dB). Claims map to F1/F18/F19/F28/F30/M-beats. Checked against song.music.json: kick/snare/hat/crash pads equal bar 3, falling notes equal the clarinet's bar 4 (program 71), each shown while that bar plays; card shows score lines 31-37. Max cut offset 16.1 ms. Trend (genre): read all 3 sources (two from stored copies dated 12-22); all within 30 days and support code-made Claude videos, 487-video gallery, and one workflow that writes a score first. The Short is itself a piece in that style; no creator named. Lengths: X 237, title 85, Instagram 390, no URL in X or Instagram. Angle not a repeat: nearest is 12-12 (motion graphics as code), which was not about the music. Look: no earlier day has a sheet.jpg, so compared only with the reel.json shot lists of 12-18 to 12-22; none use these pictures. Minor, not blocking: the score text on the file card is small on a phone; the end-card label covers the top of the accordion.",
+  "video_sha256": "72f9b58403addc22ef84c9eefc751436e39260d44c47f014af50e39a6727e266",
+  "caption_sha256": "0787c842666eb538b7a1e30536f59a4588212749c933012fffb48ce2bd7eb6bd",
+  "at": "2026-12-23T13:58:41+00:00"
+}

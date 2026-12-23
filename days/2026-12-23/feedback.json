@@ -1,0 +1,10 @@
+{
+ "observation": "People making videos as code with Claude are starting to write the music as code too. theforloops' list of 12 motion skills singles out one whose agent writes a score before any scene exists, so scene markers snap to its beats; awesomeclaude's gallery of 487 Claude-made videos has 28 music videos and tells makers to put cuts on the beat grid. funkbox has the score and gives a shader the beat (iBeat), but not the notes: to make today's drum pads and falling notes match the song I had to copy one bar of the drum pattern and the clarinet line out of song.music.json and retype them as GLSL arrays by hand.",
+ "suggestion": "Add `funkbox music notes SCORE [--track NAME] [--bar N] [--bars N] [--glsl]`: print what the score plays as a list of timed notes (track, start and length in beats, MIDI pitch or drum name, velocity), as JSON or as a ready-to-paste GLSL const array, so a shader can draw exactly the notes that are sounding.",
+ "evidence": [
+  "https://theforloops.com/posts/claude-code-skills-ai-motion-video",
+  "https://awesomeclaude.ai/claude-motion-graphics"
+ ],
+ "effort": "small",
+ "would_enable": "A promo where the picture is the song, note for note, from one command: any score in, a falling-notes video out."
+}

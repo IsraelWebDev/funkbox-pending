@@ -1,0 +1,32 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "This song\nis text."
+  },
+  "p1": {
+   "text": "Every x\nis a hit."
+  },
+  "p2": {
+   "text": "^8 ^9 ^10:\nclarinet."
+  },
+  "p3": {
+   "text": "Sampled\ninstruments."
+  },
+  "p4": {
+   "text": "The actual\nfile."
+  },
+  "p5": {
+   "text": "Pictures:\ncode too."
+  },
+  "word": {
+   "text": "NO\nFOOTAGE"
+  },
+  "end_head": {
+   "text": "Free, open\nsource."
+  },
+  "url": {
+   "text": "IsraelWebDev/\nfunkbox"
+  }
+ }
+}
