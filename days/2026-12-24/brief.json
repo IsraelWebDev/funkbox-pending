@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-24",
+ "format": "myth-vs-fact",
+ "selling_point": "S2",
+ "candidates": [
+  "myth-vs-fact + S2 + 'Myth: no GPU, no 3D.' (picked: four machines drawn today on a machine with no GPU, the first cutaway explainer here)",
+  "whats-new + S11 + 'Your song, printed as a list of notes' (funkbox music notes is new, but too close to yesterday's song-as-text Short)",
+  "feature-spotlight + S6 + 'It never redraws your screen recording' (true, but the idle-ramp and framing posts of 12-06 and 12-17 covered it)",
+  "behind-the-scenes + S1 + 'A new model every week, the same free tool' (rides Seedance 2.6 arriving in VideoGen on 12-20; only a comment on it, funkbox makes no generated footage)"
+ ],
+ "trend": {
+  "summary": "People are making explainer animations with Claude by having it write the picture as code, with no video generator, including 3D explainers that end on a cutaway of the inside.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The Short is a set of such pieces: a cut-open four-stroke engine with labelled parts, a planetary gearbox, a Geneva drive and a steam engine, each a GLSL shader written today and rendered as a loop by funkbox.",
+  "sources": [
+   {
+    "title": "code-3d-explainer skill (updated Dec 8, 2026): a 3D explainer built entirely in code that ends on a cutaway",
+    "url": "https://clawhub.ai/vargai/skills/code-3d-explainer",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Claude animation (Dec 2026): every style, 2D to 3D",
+    "url": "https://getkeyframes.com/blogs/guides/claude-animation",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "Claude Explainer Video: 10 Examples, Skills and Prompts",
+    "url": "https://autoae.online/blog/claude-explainer-video",
+    "date": "2026-11-25"
+   }
+  ]
+ },
+ "angle": "The myth is that without a GPU there is no 3D. The answer is on screen: 3D machines drawn by code on 4 CPU cores with no GPU.",
+ "hook": "Myth: no GPU, no 3D.",
+ "novelty": "The first myth-vs-fact post in the last 14, the first cutaway with labelled parts, and four pictures never shown before (engine, gearbox, Geneva drive, snow train). The 12-19 S2 post compared two render times over existing footage; this one shows 3D itself drawn without a GPU.",
+ "claims": [
+  {
+   "text": "3D does not need a GPU: this video's 3D machines were drawn with software OpenGL on a machine that has none, and funkbox needs no NVIDIA GPU",
+   "fact": "M-machine, F3"
+  },
+  {
+   "text": "4 CPU cores, no GPU",
+   "fact": "M-machine"
+  },
+  {
+   "text": "Every part is code: each machine is one plain-text GLSL file, no camera, no video model",
+   "fact": "F28, F19"
+  },
+  {
+   "text": "The engine's real shader file is on screen",
+   "fact": "F28"
+  },
+  {
+   "text": "The loops are machine-checked to repeat",
+   "fact": "F6"
+  },
+  {
+   "text": "Free and open source",
+   "fact": "F1"
+  },
+  {
+   "text": "Runs on your own computer",
+   "fact": "F2"
+  }
+ ]
+}

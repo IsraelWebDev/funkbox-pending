@@ -1,0 +1,10 @@
+{
+ "observation": "Code-made 3D explainers live or die on labels that stay on their part. The code-3d-explainer skill (updated Dec 8) gives every part an anchored label, requires the label's dot to sit on its part, and checks the finished render for covered anchors. In funkbox a callout's line_to is one fixed point, so in today's engine cutaway a line to the piston could only point at a spot the piston passes through, while the piston itself moves every beat.",
+ "suggestion": "Let a callout's leader line follow a moving part: line_to accepts a list of timed points ([seconds, x, y]) as well as one point, and an optional line_every (seconds or beats:N) repeats that path for a looping source, so the dot stays on the part for the whole shot.",
+ "evidence": [
+  "https://clawhub.ai/vargai/skills/code-3d-explainer",
+  "https://getkeyframes.com/blogs/guides/claude-animation"
+ ],
+ "effort": "small",
+ "would_enable": "A labelled cutaway where every tag rides its part: piston, rod and crank named while they move."
+}

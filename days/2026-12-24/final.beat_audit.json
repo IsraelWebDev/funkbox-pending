@@ -1,0 +1,109 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 152.01,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 15.8,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "labels",
+      "frame": 95,
+      "time_s": 3.1667,
+      "beat_s": 3.1579,
+      "offset_ms": 8.8,
+      "ok": true
+    },
+    {
+      "cut": "fact",
+      "frame": 142,
+      "time_s": 4.7333,
+      "beat_s": 4.7368,
+      "offset_ms": -3.5,
+      "ok": true
+    },
+    {
+      "cut": "code",
+      "frame": 213,
+      "time_s": 7.1,
+      "beat_s": 7.1053,
+      "offset_ms": -5.3,
+      "ok": true
+    },
+    {
+      "cut": "gearsclose",
+      "frame": 261,
+      "time_s": 8.7,
+      "beat_s": 8.6842,
+      "offset_ms": 15.8,
+      "ok": true
+    },
+    {
+      "cut": "word",
+      "frame": 284,
+      "time_s": 9.4667,
+      "beat_s": 9.4737,
+      "offset_ms": -7.0,
+      "ok": true
+    },
+    {
+      "cut": "file",
+      "frame": 332,
+      "time_s": 11.0667,
+      "beat_s": 11.0526,
+      "offset_ms": 14.1,
+      "ok": true
+    },
+    {
+      "cut": "fire",
+      "frame": 391,
+      "time_s": 13.0333,
+      "beat_s": 13.0263,
+      "offset_ms": 7.0,
+      "ok": true
+    },
+    {
+      "cut": "cut1",
+      "frame": 426,
+      "time_s": 14.2,
+      "beat_s": 14.2105,
+      "offset_ms": -10.5,
+      "ok": true
+    },
+    {
+      "cut": "cut2",
+      "frame": 450,
+      "time_s": 15.0,
+      "beat_s": 15.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "cut3",
+      "frame": 462,
+      "time_s": 15.4,
+      "beat_s": 15.3947,
+      "offset_ms": 5.3,
+      "ok": true
+    },
+    {
+      "cut": "grid",
+      "frame": 474,
+      "time_s": 15.8,
+      "beat_s": 15.7895,
+      "offset_ms": 10.5,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 521,
+      "time_s": 17.3667,
+      "beat_s": 17.3684,
+      "offset_ms": -1.7,
+      "ok": true
+    }
+  ]
+}

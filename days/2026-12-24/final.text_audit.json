@@ -1,0 +1,198 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 94,
+      "text": "Myth: no\nGPU, no 3D.",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Myth: no",
+        "GPU, no 3D."
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        94
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "labels",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "piston",
+      "first_frame": 97,
+      "last_frame": 141,
+      "text": "Piston",
+      "complete_frame": 97,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Piston"
+      ],
+      "text_exact": true,
+      "frames": [
+        97,
+        141
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "labels",
+      "slot": "callout",
+      "instance": "1",
+      "copy_id": "crank",
+      "first_frame": 107,
+      "last_frame": 141,
+      "text": "Crank",
+      "complete_frame": 107,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Crank"
+      ],
+      "text_exact": true,
+      "frames": [
+        107,
+        141
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "fact",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "fact",
+      "first_frame": 145,
+      "last_frame": 212,
+      "text": "4 cores.\nNo GPU.",
+      "complete_frame": 145,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "4 cores.",
+        "No GPU."
+      ],
+      "text_exact": true,
+      "frames": [
+        145,
+        212
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "code",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code",
+      "first_frame": 216,
+      "last_frame": 260,
+      "text": "Every part\nis code.",
+      "complete_frame": 216,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every part",
+        "is code."
+      ],
+      "text_exact": true,
+      "frames": [
+        216,
+        260
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "word",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "word",
+      "first_frame": 284,
+      "last_frame": 331,
+      "text": "NO\nGPU",
+      "complete_frame": 284,
+      "opaque_frame": 284,
+      "drawn_lines": [
+        "NO\nGPU"
+      ],
+      "text_exact": true,
+      "frames": [
+        284,
+        331
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "file",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "file",
+      "first_frame": 335,
+      "last_frame": 390,
+      "text": "The real\nshader file.",
+      "complete_frame": 335,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "The real",
+        "shader file."
+      ],
+      "text_exact": true,
+      "frames": [
+        335,
+        390
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 524,
+      "last_frame": 615,
+      "text": "Free, open\nsource.",
+      "complete_frame": 524,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open",
+        "source."
+      ],
+      "text_exact": true,
+      "frames": [
+        524,
+        615
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "end",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "url",
+      "first_frame": 532,
+      "last_frame": 615,
+      "text": "IsraelWebDev/\nfunkbox",
+      "complete_frame": 532,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "IsraelWebDev/",
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        532,
+        615
+      ]
+    }
+  ]
+}

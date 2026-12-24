@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Looked at frames every 0.5 s plus close-ups of labels, Geneva drive, end card and two flash transitions: 1080x1920, 20.5 s, captions legible, nothing cut off once settled, end card readable. Text audit ok (9 strings exact); lint OK with the state.py env folders. No voiceover. Claims match F1, F2, F3, F19, F28, M-machine (nproc 4, no GPU device here too); code card matches engine.frag lines 7-16. Trend sources fetched: all three within 30 days and support code-made explainers with Claude; the video shows a labelled 3D cutaway; no creator named. X 239 chars, no URL; title 73; Instagram 339, no URL. Looks clearly different from 12-23 (the only earlier sheet.jpg); 3D-without-GPU angle is new versus the 12-19 no-GPU post. Minor, not blocking: valve stems show behind the hook caption near the comma; Piston pointer sits just above the piston at the bottom of its stroke for a few frames; flash cuts include a momentary white frame (intended transition); Geneva drive and train are 2D-style, but no posted text calls them 3D; brief's novelty note overlooks the 12-08 myth-vs-fact post, the 14th posting day back (internal text, lint accepts).",
+  "video_sha256": "563e5580a316e61e5a3e7e6afe33935af401f12a0e6b970794fcc4f19e61e825",
+  "caption_sha256": "1d3c5eada55fb01290167ba76cd4b042b3a99a28fbe1df49380a2df3b442ad35",
+  "at": "2026-12-24T13:55:49+00:00"
+}

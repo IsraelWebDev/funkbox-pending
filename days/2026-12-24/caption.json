@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "Myth: no GPU, no 3D. These machines were drawn on 4 CPU cores with no GPU",
+  "description": "Myth: no GPU, no 3D.\nThis cut-open engine and gearbox are shader code, rendered on a 4-core CPU with no GPU. No camera, no video model: each machine is one plain-text GLSL file.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "3d animation",
+   "explainer animation",
+   "how it works",
+   "glsl shader",
+   "creative coding",
+   "claude code",
+   "open source",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "Myth: no GPU, no 3D.\n\nThis cut-open engine and gearbox were drawn on 4 CPU cores with no GPU.\n\nEach machine is one plain-text shader file. No camera, no video model.\n\nFree and open source: IsraelWebDev/funkbox\n\n#creativecoding #3Danimation"
+ },
+ "instagram": {
+  "text": "Myth: no GPU, no 3D.\nThis cut-open engine and gearbox were drawn on 4 CPU cores with no GPU. Each machine is one plain-text shader file: no camera, no video model.\nFree and open source, and it runs on your own computer. Find IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#creativecoding #3danimation #howitworks #shaderart #opensource"
+ }
+}

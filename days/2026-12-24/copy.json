@@ -1,0 +1,32 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "hook": {
+   "text": "Myth: no\nGPU, no 3D."
+  },
+  "piston": {
+   "text": "Piston"
+  },
+  "crank": {
+   "text": "Crank"
+  },
+  "fact": {
+   "text": "4 cores.\nNo GPU."
+  },
+  "code": {
+   "text": "Every part\nis code."
+  },
+  "word": {
+   "text": "NO\nGPU"
+  },
+  "file": {
+   "text": "The real\nshader file."
+  },
+  "end_head": {
+   "text": "Free, open\nsource."
+  },
+  "url": {
+   "text": "IsraelWebDev/\nfunkbox"
+  }
+ }
+}

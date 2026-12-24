@@ -1,0 +1,312 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#f5603f",
+  "secondary": "#0b0b12",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/look-engine.mp4",
+    "loop": true
+   },
+   "duration": "beats:8",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "labels",
+   "source": {
+    "video": "assets/look-engine.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "callouts": [
+    {
+     "copy_id": "piston",
+     "at": [
+      0.72,
+      0.3
+     ],
+     "line_to": [
+      0.5,
+      0.575
+     ],
+     "start": 0.05
+    },
+    {
+     "copy_id": "crank",
+     "at": [
+      0.72,
+      0.68
+     ],
+     "line_to": [
+      0.49,
+      0.775
+     ],
+     "start": 0.4
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "source": {
+    "video": "assets/look-planetary.mp4",
+    "loop": true
+   },
+   "duration": "beats:6",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "fact",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "code",
+   "source": {
+    "video": "assets/look-geneva.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "code",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "left",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "gearsclose",
+   "source": {
+    "video": "assets/look-planetary.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "cut",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0.15,
+     0.3,
+     0.7,
+     0.7
+    ],
+    "to": [
+     0.25,
+     0.36,
+     0.5,
+     0.5
+    ],
+    "at": [
+     0.0,
+     0.9
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "word",
+   "source": {
+    "funk2": "word.recipe.json",
+    "mask_copy_id": "word"
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "file",
+   "source": {
+    "image": "assets/card-engine.png"
+   },
+   "duration": "beats:5",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "file",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "fire",
+   "source": {
+    "video": "assets/look-engine.mp4",
+    "loop": true
+   },
+   "duration": "beats:3",
+   "transition_in": "flash",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0.2,
+     0.35,
+     0.6,
+     0.6
+    ],
+    "to": [
+     0.28,
+     0.36,
+     0.45,
+     0.45
+    ],
+    "at": [
+     0.0,
+     0.9
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "cut1",
+   "source": {
+    "video": "assets/look-geneva.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "cut2",
+   "source": {
+    "video": "assets/look-planetary.mp4",
+    "loop": true
+   },
+   "duration": "beats:1",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "cut3",
+   "source": {
+    "video": "assets/look-engine.mp4",
+    "loop": true
+   },
+   "duration": "beats:1",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "grid",
+   "source": {
+    "pad": "#0b0b12",
+    "grid": {
+     "cols": 2,
+     "rows": 2,
+     "gap": 0.012,
+     "reveal": "sequence",
+     "stagger": "beats:0.5",
+     "cells": [
+      {
+       "video": "assets/look-geneva.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-engine.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-snowtrain.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-planetary.mp4",
+       "fit": "cover"
+      }
+     ]
+    }
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "video": "assets/look-snowtrain.mp4",
+    "loop": true
+   },
+   "duration": "beats:8",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "end_head",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   },
+   "callouts": [
+    {
+     "copy_id": "url",
+     "at": [
+      0.45,
+      0.7
+     ],
+     "start": 0.35
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 3.167,
+      "kind": "video",
+      "file": "assets/look-engine.mp4",
+      "sha256": "8b7bfa1d8feedde5d3164089b4ec71d6856aefc0e84a61f8eb1fc18a70256130",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/engine.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "labels",
+      "start_s": 3.167,
+      "end_s": 4.733,
+      "kind": "video",
+      "file": "assets/look-engine.mp4",
+      "sha256": "8b7bfa1d8feedde5d3164089b4ec71d6856aefc0e84a61f8eb1fc18a70256130",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/engine.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "fact",
+      "start_s": 4.733,
+      "end_s": 7.1,
+      "kind": "video",
+      "file": "assets/look-planetary.mp4",
+      "sha256": "697e11c862f28c151814c8e2298761c7a2c6dfc92e01e47dc15f9dd97fd8a474",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/planetary.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "code",
+      "start_s": 7.1,
+      "end_s": 8.7,
+      "kind": "video",
+      "file": "assets/look-geneva.mp4",
+      "sha256": "6384c02bca05be1a303bf502a54879d8164ad1b3611e77995d6d8fd8f604531e",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/geneva.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "gearsclose",
+      "start_s": 8.7,
+      "end_s": 9.467,
+      "kind": "video",
+      "file": "assets/look-planetary.mp4",
+      "sha256": "697e11c862f28c151814c8e2298761c7a2c6dfc92e01e47dc15f9dd97fd8a474",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/planetary.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "word",
+      "start_s": 9.467,
+      "end_s": 11.067,
+      "kind": "funk2",
+      "file": "word.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "file",
+      "start_s": 11.067,
+      "end_s": 13.033,
+      "kind": "image",
+      "file": "assets/card-engine.png",
+      "sha256": "e7f527c3569ad9bec234a68ca5f852c8a7c8e44ba5c236123153acceb1d40b45",
+      "origin": "supplied"
+    },
+    {
+      "shot": "fire",
+      "start_s": 13.033,
+      "end_s": 14.2,
+      "kind": "video",
+      "file": "assets/look-engine.mp4",
+      "sha256": "8b7bfa1d8feedde5d3164089b4ec71d6856aefc0e84a61f8eb1fc18a70256130",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/engine.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut1",
+      "start_s": 14.2,
+      "end_s": 15.0,
+      "kind": "video",
+      "file": "assets/look-geneva.mp4",
+      "sha256": "6384c02bca05be1a303bf502a54879d8164ad1b3611e77995d6d8fd8f604531e",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/geneva.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut2",
+      "start_s": 15.0,
+      "end_s": 15.4,
+      "kind": "video",
+      "file": "assets/look-planetary.mp4",
+      "sha256": "697e11c862f28c151814c8e2298761c7a2c6dfc92e01e47dc15f9dd97fd8a474",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/planetary.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut3",
+      "start_s": 15.4,
+      "end_s": 15.8,
+      "kind": "video",
+      "file": "assets/look-engine.mp4",
+      "sha256": "8b7bfa1d8feedde5d3164089b4ec71d6856aefc0e84a61f8eb1fc18a70256130",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/engine.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "grid",
+      "start_s": 15.8,
+      "end_s": 17.367,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.367,
+      "end_s": 20.533,
+      "kind": "video",
+      "file": "assets/look-snowtrain.mp4",
+      "sha256": "e0eea592d2c90959471793783b4c1a61d7bf60f96247e5c326fe8cf351028e2c",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-24/looks/snowtrain.frag, seed 7, seam: seamless"
+    }
+  ]
+}
