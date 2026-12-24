@@ -6,5 +6,6 @@
   "https://getkeyframes.com/blogs/guides/claude-animation"
  ],
  "effort": "small",
- "would_enable": "A labelled cutaway where every tag rides its part: piston, rod and crank named while they move."
+ "would_enable": "A labelled cutaway where every tag rides its part: piston, rod and crank named while they move.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/121"
 }
