@@ -8,5 +8,6 @@
   "https://www.iart.ai/countdown-video-maker"
  ],
  "effort": "medium",
- "would_enable": "A 'your launch in 10 seconds' countdown Short from a single shot-list entry."
+ "would_enable": "A 'your launch in 10 seconds' countdown Short from a single shot-list entry.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/123"
 }
