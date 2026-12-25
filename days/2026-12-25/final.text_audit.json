@@ -1,0 +1,281 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 99,
+      "text": "A 2027\ncountdown:\n3 steps.",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A 2027",
+        "countdown:",
+        "3 steps."
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        99
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "s1",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s1",
+      "first_frame": 103,
+      "last_frame": 174,
+      "text": "1. Draw it\nas code.",
+      "complete_frame": 103,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. Draw it",
+        "as code."
+      ],
+      "text_exact": true,
+      "frames": [
+        103,
+        174
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "file",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "file",
+      "first_frame": 178,
+      "last_frame": 224,
+      "text": "One text\nfile.",
+      "complete_frame": 178,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One text",
+        "file."
+      ],
+      "text_exact": true,
+      "frames": [
+        178,
+        224
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "s2",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s2",
+      "first_frame": 228,
+      "last_frame": 299,
+      "text": "2. List the\nnumbers.",
+      "complete_frame": 228,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. List the",
+        "numbers."
+      ],
+      "text_exact": true,
+      "frames": [
+        228,
+        299
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "s3",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s3",
+      "first_frame": 303,
+      "last_frame": 399,
+      "text": "3. Render.\nEvery digit\nis checked.",
+      "complete_frame": 303,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. Render.",
+        "Every digit",
+        "is checked."
+      ],
+      "text_exact": true,
+      "frames": [
+        303,
+        399
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "n5",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "n5",
+      "first_frame": 400,
+      "last_frame": 424,
+      "text": "5",
+      "complete_frame": 400,
+      "opaque_frame": 400,
+      "drawn_lines": [
+        "5"
+      ],
+      "text_exact": true,
+      "frames": [
+        400,
+        424
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "n4",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "n4",
+      "first_frame": 425,
+      "last_frame": 449,
+      "text": "4",
+      "complete_frame": 425,
+      "opaque_frame": 425,
+      "drawn_lines": [
+        "4"
+      ],
+      "text_exact": true,
+      "frames": [
+        425,
+        449
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "n3",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "n3",
+      "first_frame": 450,
+      "last_frame": 474,
+      "text": "3",
+      "complete_frame": 450,
+      "opaque_frame": 450,
+      "drawn_lines": [
+        "3"
+      ],
+      "text_exact": true,
+      "frames": [
+        450,
+        474
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "n2",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "n2",
+      "first_frame": 475,
+      "last_frame": 499,
+      "text": "2",
+      "complete_frame": 475,
+      "opaque_frame": 475,
+      "drawn_lines": [
+        "2"
+      ],
+      "text_exact": true,
+      "frames": [
+        475,
+        499
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "n1",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "n1",
+      "first_frame": 500,
+      "last_frame": 524,
+      "text": "1",
+      "complete_frame": 500,
+      "opaque_frame": 500,
+      "drawn_lines": [
+        "1"
+      ],
+      "text_exact": true,
+      "frames": [
+        500,
+        524
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "end",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "year",
+      "first_frame": 525,
+      "last_frame": 599,
+      "text": "2027",
+      "complete_frame": 525,
+      "opaque_frame": 525,
+      "drawn_lines": [
+        "2027"
+      ],
+      "text_exact": true,
+      "frames": [
+        525,
+        599
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "end",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "end_head",
+      "first_frame": 528,
+      "last_frame": 599,
+      "text": "Free, open\nsource.",
+      "complete_frame": 528,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open",
+        "source."
+      ],
+      "text_exact": true,
+      "frames": [
+        528,
+        599
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "end",
+      "slot": "callout",
+      "instance": "1",
+      "copy_id": "url",
+      "first_frame": 533,
+      "last_frame": 599,
+      "text": "IsraelWebDev/\nfunkbox",
+      "complete_frame": 533,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "IsraelWebDev/",
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        533,
+        599
+      ]
+    }
+  ]
+}

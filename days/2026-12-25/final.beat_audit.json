@@ -1,0 +1,93 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 143.99,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 0.0,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "s1",
+      "frame": 100,
+      "time_s": 3.3333,
+      "beat_s": 3.3333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "file",
+      "frame": 175,
+      "time_s": 5.8333,
+      "beat_s": 5.8333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "s2",
+      "frame": 225,
+      "time_s": 7.5,
+      "beat_s": 7.5,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "s3",
+      "frame": 300,
+      "time_s": 10.0,
+      "beat_s": 10.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "n5",
+      "frame": 400,
+      "time_s": 13.3333,
+      "beat_s": 13.3333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "n4",
+      "frame": 425,
+      "time_s": 14.1667,
+      "beat_s": 14.1667,
+      "offset_ms": -0.0,
+      "ok": true
+    },
+    {
+      "cut": "n3",
+      "frame": 450,
+      "time_s": 15.0,
+      "beat_s": 15.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "n2",
+      "frame": 475,
+      "time_s": 15.8333,
+      "beat_s": 15.8333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "n1",
+      "frame": 500,
+      "time_s": 16.6667,
+      "beat_s": 16.6667,
+      "offset_ms": -0.0,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 525,
+      "time_s": 17.5,
+      "beat_s": 17.5,
+      "offset_ms": 0.0,
+      "ok": true
+    }
+  ]
+}

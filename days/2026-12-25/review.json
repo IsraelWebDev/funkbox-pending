@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames at 1/s plus transition frames: captions legible, nothing clipped, no black or blank frames (single white frames are the flash transitions), end card readable; 20 s, 1080x1920. Audit ok, lint OK (run with FUNK_INPUTS set to the state days folder); voiceover off. Claims match F1, F2, F13, F19, F28 and M-audit (13 strings). X 241 chars no URL, title 41, Instagram 342 no domain. Sheet looks different from 12-23 and 12-24. Trend sources fetched: VideoArray PR 25 and iArt page (modified 24 Dec) both show code-drawn New Year countdown numbers; genre evidence is thin (one app PR, one vendor page) but captions claim no trend. Minor, unpublished: brief.json says digits have 'moving pictures inside them'; they have moving stripes. The text audit covers copy strings, not the code text in the two code cards.",
+  "video_sha256": "9c9caacaef0a2cb2048be653a614371427606aef92a2dacd659b8d88bbc05340",
+  "caption_sha256": "f9dad9a8bd4a960ca5accf7c734be3041b95d70f3f43f1f1a8c1ee2965691474",
+  "at": "2026-12-25T14:04:03+00:00"
+}

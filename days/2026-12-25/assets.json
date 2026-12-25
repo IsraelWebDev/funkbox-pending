@@ -1,0 +1,299 @@
+{
+  "day": "2026-12-25",
+  "seed": 20261225,
+  "assets": [
+    {
+      "id": "song.music",
+      "kind": "music",
+      "path": "song.music.json",
+      "note": "the day's song, chiptune: square waves only, racing arpeggios and a sing-along tune in a major key; 144 BPM, 48 beats, the drop on beat 8 (leave audio.bpm out of reel.json: the beat grid comes from this score)",
+      "bpm": 144,
+      "style": "chiptune"
+    },
+    {
+      "id": "look-bauhaus",
+      "kind": "video",
+      "path": "assets/look-bauhaus.mp4",
+      "note": "shader loop, a bundled look (promo/looks/), 4 beats at 144 BPM, seed 191, seam checked",
+      "seconds": 1.6667,
+      "look": "bauhaus",
+      "new": false
+    },
+    {
+      "id": "demo-ad",
+      "kind": "video",
+      "path": "assets/demo-ad.mp4",
+      "note": "the GLOWMOP demo ad made with funkbox (23 s, 9:16, has its own captions)",
+      "seconds": 23.4
+    },
+    {
+      "id": "fastsd-scenes",
+      "kind": "image",
+      "path": "assets/fastsd-scenes.jpg",
+      "note": "six FastSD scenes generated on an Intel iGPU",
+      "size": [
+        684,
+        458
+      ]
+    },
+    {
+      "id": "poster-variations",
+      "kind": "image",
+      "path": "assets/poster-variations.jpg",
+      "note": "one poster in four palettes, exact text",
+      "size": [
+        1100,
+        301
+      ]
+    },
+    {
+      "id": "storyboard",
+      "kind": "image",
+      "path": "assets/storyboard.png",
+      "note": "storyboard of the demo ad: one tile per shot",
+      "size": [
+        900,
+        1757
+      ]
+    },
+    {
+      "id": "social-preview",
+      "kind": "image",
+      "path": "assets/social-preview.png",
+      "note": "repo social card",
+      "size": [
+        1280,
+        640
+      ]
+    },
+    {
+      "id": "scene-dog",
+      "kind": "image",
+      "path": "assets/scene-dog.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "scene-machine",
+      "kind": "image",
+      "path": "assets/scene-machine.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "card-reel-json",
+      "kind": "image",
+      "path": "assets/card-reel-json.png",
+      "note": "a real shot from the demo ad's shot list (examples/mimic/mimic.reel.json lines 25-36, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/mimic.reel.json:25-36",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9768,
+        0.4823
+      ]
+    },
+    {
+      "id": "card-copy-json",
+      "kind": "image",
+      "path": "assets/card-copy-json.png",
+      "note": "the demo ad's copy deck: every caption comes from here (examples/mimic/copy.json lines 3-18, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/copy.json:3-18",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.4917
+      ]
+    },
+    {
+      "id": "card-install",
+      "kind": "image",
+      "path": "assets/card-install.png",
+      "note": "the install commands (README.md lines 29-31, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "README.md:29-31",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.2005
+      ]
+    },
+    {
+      "id": "card-loop-recipe",
+      "kind": "image",
+      "path": "assets/card-loop-recipe.png",
+      "note": "the disco-cat loop recipe (examples/disco_cat.json lines 1-10, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/disco_cat.json:1-10",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.4693
+      ]
+    },
+    {
+      "id": "card-frame-json",
+      "kind": "image",
+      "path": "assets/card-frame-json.png",
+      "note": "a push-in on a screen recording, from the docs (docs/reel.md lines 225-227, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:225-227",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.2453
+      ]
+    },
+    {
+      "id": "card-text-exact",
+      "kind": "image",
+      "path": "assets/card-text-exact.png",
+      "note": "how the text audit works, from the docs (docs/reel.md lines 9-11, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:9-11",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.637,
+        0.4021
+      ]
+    },
+    {
+      "id": "key",
+      "kind": "image",
+      "path": "assets/key.png",
+      "note": "the day's key image: its colours are the day's palette (reel brand.from)"
+    },
+    {
+      "path": "assets/card-fireworks.png",
+      "kind": "card",
+      "note": "real lines 4-15 of looks/fireworks.frag",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.4693
+      ],
+      "id": "card-fireworks"
+    },
+    {
+      "path": "assets/card-numbers.png",
+      "kind": "card",
+      "note": "real lines 3-9 of copy.json",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.7806,
+        0.3182
+      ],
+      "id": "card-numbers"
+    },
+    {
+      "id": "look-fireworks",
+      "kind": "video",
+      "path": "assets/look-fireworks.mp4",
+      "note": "shader loop, written for today, 4 beats at 144 BPM, seed 7, seam checked",
+      "seconds": 1.6667,
+      "look": "fireworks",
+      "new": true
+    },
+    {
+      "id": "look-midnight",
+      "kind": "video",
+      "path": "assets/look-midnight.mp4",
+      "note": "shader loop, written for today, 8 beats at 144 BPM, seed 7, seam checked",
+      "seconds": 3.3333,
+      "look": "midnight",
+      "new": true
+    },
+    {
+      "id": "look-ball",
+      "kind": "video",
+      "path": "assets/look-ball.mp4",
+      "note": "shader loop, written for today, 8 beats at 144 BPM, seed 7, seam checked",
+      "seconds": 3.3333,
+      "look": "ball",
+      "new": true
+    }
+  ],
+  "bpm": 144,
+  "music": {
+    "style": "chiptune",
+    "note": "chiptune: square waves only, racing arpeggios and a sing-along tune in a major key",
+    "seed": 20261225,
+    "bpm": 144,
+    "key": "D",
+    "scale": "major",
+    "beats": 48,
+    "seconds": 20.0,
+    "sections": [
+      {
+        "name": "intro",
+        "at_beat": 0,
+        "beats": 8,
+        "at_s": 0.0
+      },
+      {
+        "name": "drop",
+        "at_beat": 8,
+        "beats": 16,
+        "at_s": 3.33
+      },
+      {
+        "name": "break",
+        "at_beat": 24,
+        "beats": 8,
+        "at_s": 10.0
+      },
+      {
+        "name": "drop2",
+        "at_beat": 32,
+        "beats": 12,
+        "at_s": 13.33
+      },
+      {
+        "name": "end",
+        "at_beat": 44,
+        "beats": 4,
+        "at_s": 18.33
+      }
+    ],
+    "tune": [
+      "^5/16! ~ ^3 ~ ^3 ~ ^2 r ^3 ~ ~ ~ ^3 ~ ^5 ~",
+      "^7/16! ~ ^8 ^6 ^5 ~ ^2 ~ ^2 ~ ~ ~ ~ ~ ~ ~",
+      "^6/16! ~ ^3 ~ ^3 ~ ^2 r ^3 ~ ~ ~ ^3 ~ ^5 ~",
+      "^6/16! ~ ~ ~ ^4 ~ ^4 ~ ^6 ~ ^8 ~ ^8 ~ ~ ~"
+    ]
+  },
+  "key_image": "assets/key.png"
+}

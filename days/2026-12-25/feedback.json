@@ -1,0 +1,12 @@
+{
+ "observation": "New Year 2027 countdowns are being made now, and creators are warned that video models bend or swap digits, so numbers go on as text afterwards (Bandicam's and newyearaivideo.com's guides); others draw the numbers in code (a 20 Dec pull request built with Claude Code, iArt's countdown maker). In funkbox today's 5-4-3-2-1 took six copy lines, five near-identical shots and a mask recipe per background.",
+ "suggestion": "Add a countdown to reel shots: one shot with \"countdown\": {\"from\": 10, \"to\": 1, \"every\": \"beats:1\"} draws each number large on its beat and writes every number into the text audit, so a countdown is one line of the shot list.",
+ "evidence": [
+  "https://www.bandicam.com/ai-video-prompts/new-year-video-prompts/",
+  "https://newyearaivideo.com/goodbye-2026-ai-video",
+  "https://github.com/skeletrontv/VideoArray/pull/25",
+  "https://www.iart.ai/countdown-video-maker"
+ ],
+ "effort": "medium",
+ "would_enable": "A 'your launch in 10 seconds' countdown Short from a single shot-list entry."
+}

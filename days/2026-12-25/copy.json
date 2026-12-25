@@ -1,0 +1,18 @@
+{
+ "brand_name": "funkbox",
+ "lines": {
+  "n5": {"text": "5"},
+  "n4": {"text": "4"},
+  "n3": {"text": "3"},
+  "n2": {"text": "2"},
+  "n1": {"text": "1"},
+  "year": {"text": "2027"},
+  "hook": {"text": "A 2027\ncountdown:\n3 steps."},
+  "s1": {"text": "1. Draw it\nas code."},
+  "file": {"text": "One text\nfile."},
+  "s2": {"text": "2. List the\nnumbers."},
+  "s3": {"text": "3. Render.\nEvery digit\nis checked."},
+  "end_head": {"text": "Free, open\nsource."},
+  "url": {"text": "IsraelWebDev/\nfunkbox"}
+ }
+}

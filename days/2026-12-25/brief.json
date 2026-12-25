@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-25",
+ "format": "how-to",
+ "selling_point": "S4",
+ "candidates": [
+  "how-to + S4: 'A 2027 countdown: 3 steps.' Countdown made as code, every digit checked by the text audit (picked)",
+  "use-case + S9: 'Your New Year invite, spelled right' as an animated poster with exact text (passed: a countdown moves and fits the week better)",
+  "tip + S1: 'Keep the year out of the AI picture' add 2027 as a text layer (passed: close to the 2026-12-15 tip about keeping words out of pictures)",
+  "feature-spotlight + S6: idle-stretch detection on a screen recording (passed: covered 2026-12-17, nothing new)"
+ ],
+ "trend": {
+  "summary": "For New Year 2027, people are making countdowns whose numbers are drawn by code rather than left to a video model.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The Short is itself a 2027 countdown made with funkbox: three new shader scenes, then the digits 5 to 1 and 2027 as checked text with moving pictures inside them.",
+  "sources": [
+   {
+    "title": "Live view: New Year countdown on screens 1-4 (GitHub pull request, built with Claude Code, opened 20 Dec)",
+    "url": "https://github.com/skeletrontv/VideoArray/pull/25",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "iArt countdown video maker: New Year example with numbers, fireworks and sound made in code (page states details as of 24 Dec)",
+    "url": "https://www.iart.ai/countdown-video-maker",
+    "date": "2026-12-24"
+   }
+  ]
+ },
+ "angle": "A numbered 3-step how-to for a New Year countdown: draw the scenes as shader code, list the numbers in the copy file, render and let the text audit check every digit.",
+ "hook": "A 2027 countdown: 3 steps.",
+ "novelty": "The first New Year countdown on the channel: huge digits with moving pictures inside them, a flat paper alarm clock, fireworks over water and a mirror ball.",
+ "claims": [
+  {
+   "text": "Each scene is one plain-text shader file, with no camera and no video model",
+   "fact": "F28, F19"
+  },
+  {
+   "text": "Every on-screen digit is checked against the copy file by the text audit",
+   "fact": "F13"
+  },
+  {
+   "text": "The text audit checked 13 on-screen strings, all exact",
+   "fact": "M-audit"
+  },
+  {
+   "text": "Cuts follow the beat of the song",
+   "fact": "F11, M-beats"
+  },
+  {
+   "text": "Free and open source (MIT), runs on your own computer",
+   "fact": "F1, F2"
+  }
+ ]
+}

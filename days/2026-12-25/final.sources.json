@@ -1,0 +1,102 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 3.333,
+      "kind": "video",
+      "file": "assets/look-fireworks.mp4",
+      "sha256": "605d0ca6f37d01290e6dc4a2f0d6644d935e1141507e89b5e87f1f9da4824762",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-25/looks/fireworks.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "s1",
+      "start_s": 3.333,
+      "end_s": 5.833,
+      "kind": "video",
+      "file": "assets/look-midnight.mp4",
+      "sha256": "b5a889345524c880cb5b29a319d27c5a53dec62c171c7712fa9f66c0f13fe637",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-25/looks/midnight.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "file",
+      "start_s": 5.833,
+      "end_s": 7.5,
+      "kind": "image",
+      "file": "assets/card-fireworks.png",
+      "sha256": "b95f1eccc3f7537cacc405f74b991211bb428af47a6c17382cb10951e4b58b0b",
+      "origin": "supplied"
+    },
+    {
+      "shot": "s2",
+      "start_s": 7.5,
+      "end_s": 10.0,
+      "kind": "image",
+      "file": "assets/card-numbers.png",
+      "sha256": "94361765ca544bad98df8dd16f5c1cb58009e6ffe6d3dc94f5adcb4aad1ee7bb",
+      "origin": "supplied"
+    },
+    {
+      "shot": "s3",
+      "start_s": 10.0,
+      "end_s": 13.333,
+      "kind": "video",
+      "file": "assets/look-ball.mp4",
+      "sha256": "c83cdd2939c8f11915fa939554c6c96291489237dc2c6a9791bcbe4ab54d1842",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-25/looks/ball.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "n5",
+      "start_s": 13.333,
+      "end_s": 14.167,
+      "kind": "funk2",
+      "file": "digit-sky.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "n4",
+      "start_s": 14.167,
+      "end_s": 15.0,
+      "kind": "funk2",
+      "file": "digit-ball.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "n3",
+      "start_s": 15.0,
+      "end_s": 15.833,
+      "kind": "funk2",
+      "file": "digit-clock.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "n2",
+      "start_s": 15.833,
+      "end_s": 16.667,
+      "kind": "funk2",
+      "file": "digit-sky.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "n1",
+      "start_s": 16.667,
+      "end_s": 17.5,
+      "kind": "funk2",
+      "file": "digit-ball.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.5,
+      "end_s": 20.0,
+      "kind": "funk2",
+      "file": "year.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    }
+  ]
+}

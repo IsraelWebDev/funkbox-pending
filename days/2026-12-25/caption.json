@@ -1,0 +1,21 @@
+{
+ "youtube": {
+  "title": "A 2027 countdown made as code, in 3 steps",
+  "description": "A 2027 countdown: 3 steps.\n1. Draw each scene as shader code. 2. List the numbers in a copy file. 3. Render: the text audit checked all 13 on-screen strings.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "new year countdown",
+   "2027 countdown",
+   "motion graphics",
+   "creative coding",
+   "glsl shader",
+   "open source",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "A 2027 countdown: 3 steps.\n\n1. Draw each scene as shader code\n2. List the numbers in a copy file\n3. Render: a text audit checks every digit\n\nNo camera, no video model.\n\nFree and open source: IsraelWebDev/funkbox\n\n#NewYear2027 #creativecoding"
+ },
+ "instagram": {
+  "text": "A 2027 countdown: 3 steps.\n1. Draw each scene as shader code. 2. List the numbers in a copy file. 3. Render, and the text audit checks every string on screen: 13 of 13 exact here.\nFree and open source, on your own computer: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#newyear2027 #countdown #creativecoding #motiongraphics #opensource"
+ }
+}

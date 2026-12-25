@@ -1,0 +1,226 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#e0245e",
+  "secondary": "#0b0b12",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/look-fireworks.mp4",
+    "loop": true
+   },
+   "duration": "beats:8",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "down",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "s1",
+   "source": {
+    "video": "assets/look-midnight.mp4",
+    "loop": true
+   },
+   "duration": "beats:6",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "s1",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "up",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "file",
+   "source": {
+    "image": "assets/card-fireworks.png"
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "file",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "s2",
+   "source": {
+    "image": "assets/card-numbers.png"
+   },
+   "duration": "beats:6",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0,
+     0,
+     0.94,
+     0.94
+    ],
+    "at": [
+     0.05,
+     0.9
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "s2",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom"
+   }
+  },
+  {
+   "id": "s3",
+   "source": {
+    "video": "assets/look-ball.mp4",
+    "loop": true
+   },
+   "duration": "beats:8",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "s3",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "n5",
+   "source": {
+    "funk2": "digit-sky.recipe.json",
+    "mask_copy_id": "n5"
+   },
+   "duration": "beats:2",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "n4",
+   "source": {
+    "funk2": "digit-ball.recipe.json",
+    "mask_copy_id": "n4"
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "n3",
+   "source": {
+    "funk2": "digit-clock.recipe.json",
+    "mask_copy_id": "n3"
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "n2",
+   "source": {
+    "funk2": "digit-sky.recipe.json",
+    "mask_copy_id": "n2"
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "n1",
+   "source": {
+    "funk2": "digit-ball.recipe.json",
+    "mask_copy_id": "n1"
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "funk2": "year.recipe.json",
+    "mask_copy_id": "year"
+   },
+   "duration": "beats:6",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "callouts": [
+    {
+     "copy_id": "end_head",
+     "at": [
+      0.45,
+      0.47
+     ],
+     "start": 0.1
+    },
+    {
+     "copy_id": "url",
+     "at": [
+      0.45,
+      0.68
+     ],
+     "start": 0.25
+    }
+   ]
+  }
+ ]
+}
