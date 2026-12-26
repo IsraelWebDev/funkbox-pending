@@ -1,0 +1,11 @@
+{
+ "observation": "Creators making 80s to early-2000s nostalgia reels spell out tape artifacts to get the look (chroma bleed, tracking lines) and regenerate scenes when the model slips (Korea JoongAng Daily on Park Latte; a retro-prompt guide). funkbox has chroma and scanlines post passes but no line jitter or tracking band, so each of today's three looks hand-wrote the same tape code in GLSL.",
+ "suggestion": "Add a `vhs` post pass to loop recipes and `funkbox loop render --post vhs`: horizontal line jitter, colour bleed and a tracking-noise band that rolls once per loop, so any photo, shader or clip gets a tape look and the loop seam stays clean.",
+ "evidence": [
+  "https://www.koreajoongangdaily.com/lifestyle/i-can-practically-smell-the-quince-ai-nostalgia-videos-revive-koreas-unrecorded-everyday-memories/12999346",
+  "https://vidwave.ai/pika-labs-vhs-effect-ai-retro-video-guide-2024"
+ ],
+ "effort": "small",
+ "would_enable": "A 'your photo, taped in 1996' Short: one still photo turned into a looping tape memory with one flag.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/124"
+}
