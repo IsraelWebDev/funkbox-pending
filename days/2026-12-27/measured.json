@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "measured_at": "2026-12-27T13:50:13Z",
+  "measured_at": "2026-12-27T15:49:51Z",
   "facts": {
     "M-machine": {
       "value": {
@@ -24,11 +24,12 @@
       "say": "13 shader effects to layer"
     },
     "M-tests": {
-      "value": 1837,
-      "say": "1837 automated tests in the repo"
+      "value": 1839,
+      "say": "1839 automated tests in the repo"
     },
     "M-commits": {
       "value": [
+        "72a5a73 loop still: --style all writes one labelled sheet of the plain frame and every style pack",
         "5bdcedb Release 4.6.0: version bump and release notes (#134)",
         "fbb9b83 reel: music with no tempo no longer fails a reel that does not snap to beats; the lift-text test uses a bundled font (#133)",
         "1bdd838 loop: one core under the CLI and the MCP tools",
@@ -42,10 +43,9 @@
         "48bc7de media: one reader for what `ffmpeg -i` prints, one wav_duration, one file hash, one hex parser",
         "dcde95f cli: give music and video their own cli.py, so a command no longer imports mcp and OpenGL",
         "6d89e45 reel: one layout helper in the renderer and one in validate; split the caption-fit check by what it checks",
-        "c7a89ae loop: style packs (papercraft, print, tape, gloss) (#125)",
-        "000ddf5 loop: a vhs post pass (line wobble, colour bleed, rolling tracking band) (#124)"
+        "c7a89ae loop: style packs (papercraft, print, tape, gloss) (#125)"
       ],
-      "say": "changes since the last promo: Release 4.6.0: version bump and release notes (#134); reel: music with no tempo no longer fails a reel that does not snap to beats; the lift-text test uses a bundled font (#133); loop: one core under the CLI and the MCP tools; reel: the timeline export takes srt_time from textaudit; reel: move the text audit, the drawn shapes and the shot sources out of Renderer; reel: expect a callout only when a rendered frame falls in its window; reel: split auto_reel into steps that fill in one plan; reel: audit undrawn callouts, list a missing countdown font, accept bars:N in every; tests: shared fixtures live in conftest; drop three functions nothing calls; loop: look post passes up in one place, and run the shader loop check from one helper; media: one reader for what `ffmpeg -i` prints, one wav_duration, one file hash, one hex parser; cli: give music and video their own cli.py, so a command no longer imports mcp and OpenGL; reel: one layout helper in the renderer and one in validate; split the caption-fit check by what it checks; loop: style packs (papercraft, print, tape, gloss) (#125); loop: a vhs post pass (line wobble, colour bleed, rolling tracking band) (#124)"
+      "say": "changes since the last promo: loop still: --style all writes one labelled sheet of the plain frame and every style pack; Release 4.6.0: version bump and release notes (#134); reel: music with no tempo no longer fails a reel that does not snap to beats; the lift-text test uses a bundled font (#133); loop: one core under the CLI and the MCP tools; reel: the timeline export takes srt_time from textaudit; reel: move the text audit, the drawn shapes and the shot sources out of Renderer; reel: expect a callout only when a rendered frame falls in its window; reel: split auto_reel into steps that fill in one plan; reel: audit undrawn callouts, list a missing countdown font, accept bars:N in every; tests: shared fixtures live in conftest; drop three functions nothing calls; loop: look post passes up in one place, and run the shader loop check from one helper; media: one reader for what `ffmpeg -i` prints, one wav_duration, one file hash, one hex parser; cli: give music and video their own cli.py, so a command no longer imports mcp and OpenGL; reel: one layout helper in the renderer and one in validate; split the caption-fit check by what it checks; loop: style packs (papercraft, print, tape, gloss) (#125)"
     },
     "M-video": {
       "value": {
@@ -77,11 +77,11 @@
     },
     "M-render": {
       "value": {
-        "seconds": 48.1,
+        "seconds": 48.7,
         "frames": 586,
         "under": 50
       },
-      "say": "this video rendered in 48 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say": "this video rendered in 49 seconds on a 4-core CPU with no GPU (software OpenGL)",
       "say_rough": "this video rendered in under 50 seconds on a 4-core CPU with no GPU (software OpenGL)"
     }
   }

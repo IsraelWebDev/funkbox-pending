@@ -16,12 +16,10 @@
       "copy_id": "hook",
       "first_frame": 3,
       "last_frame": 83,
-      "text": "One shader each.\nFour new finishes.",
+      "text": "Four new\nfinishes.",
       "complete_frame": 3,
       "opaque_frame": null,
       "drawn_lines": [
-        "One shader",
-        "each.",
         "Four new",
         "finishes."
       ],

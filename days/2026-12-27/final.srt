@@ -1,7 +1,7 @@
 1
 00:00:00,100 --> 00:00:02,800
-One shader each.
-Four new finishes.
+Four new
+finishes.
 
 2
 00:00:02,900 --> 00:00:04,200

@@ -29,8 +29,6 @@
           "cols": 2,
           "rows": 2,
           "gap": 0.012,
-          "reveal": "sequence",
-          "stagger": "beats:0.5",
           "cells": [
             {
               "video": "assets/look-koi-papercraft.mp4",
@@ -61,8 +59,7 @@
         "style": "bold-pop",
         "reveal": "none",
         "anchor": "center",
-        "fly": "up",
-        "fly_seconds": 0.2
+        "fly": "none"
       }
     },
     {
