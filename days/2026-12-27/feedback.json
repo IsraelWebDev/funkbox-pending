@@ -1,0 +1,11 @@
+{
+  "observation": "Guides for paper-cut AI video say a vague style prompt gets smoothed out and creators need concrete rules to hold a look across shots; a papercraft agent skill drew wide interest. funkbox's new style packs hold a look exactly, but comparing them takes one still or render per style: today's run previewed each style with a separate command and stitched the pictures by hand to compare them.",
+  "suggestion": "Add `--style all` to `funkbox loop still`: render the same recipe plain and in every style pack and write one labelled contact sheet, so a creator picks a finish from one picture.",
+  "evidence": [
+    "https://framesail.com/blog/ai-paper-cutout-animation",
+    "https://explainx.ai/blog/papercraft-agent-skill-pop-up-paper-style-games-three-js-github-trending-2026"
+  ],
+  "effort": "small",
+  "would_enable": "A tip Short: 'Pick a finish from one sheet', showing the command and the sheet it writes.",
+  "pr": "https://github.com/IsraelWebDev/funkbox/pull/135"
+}

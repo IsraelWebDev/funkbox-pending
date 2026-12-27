@@ -1,0 +1,260 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 83,
+      "text": "One shader each.\nFour new finishes.",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One shader",
+        "each.",
+        "Four new",
+        "finishes."
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        83
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "plain",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code",
+      "first_frame": 87,
+      "last_frame": 125,
+      "text": "First, plain.",
+      "complete_frame": 87,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "First, plain."
+      ],
+      "text_exact": true,
+      "frames": [
+        87,
+        125
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "paper",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "paper",
+      "first_frame": 129,
+      "last_frame": 166,
+      "text": "Papercraft.",
+      "complete_frame": 129,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Papercraft."
+      ],
+      "text_exact": true,
+      "frames": [
+        129,
+        166
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "print",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "print",
+      "first_frame": 170,
+      "last_frame": 208,
+      "text": "Print.",
+      "complete_frame": 170,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Print."
+      ],
+      "text_exact": true,
+      "frames": [
+        170,
+        208
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "tape",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "tape",
+      "first_frame": 212,
+      "last_frame": 250,
+      "text": "Tape.",
+      "complete_frame": 212,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Tape."
+      ],
+      "text_exact": true,
+      "frames": [
+        212,
+        250
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "gloss",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "gloss",
+      "first_frame": 254,
+      "last_frame": 292,
+      "text": "Gloss.",
+      "complete_frame": 254,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Gloss."
+      ],
+      "text_exact": true,
+      "frames": [
+        254,
+        292
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "lplain",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "other",
+      "first_frame": 296,
+      "last_frame": 334,
+      "text": "Drawn by code.",
+      "complete_frame": 296,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Drawn by",
+        "code."
+      ],
+      "text_exact": true,
+      "frames": [
+        296,
+        334
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "lprint",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "other2",
+      "first_frame": 338,
+      "last_frame": 376,
+      "text": "Then printed.",
+      "complete_frame": 338,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Then",
+        "printed."
+      ],
+      "text_exact": true,
+      "frames": [
+        338,
+        376
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "word",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "word",
+      "first_frame": 377,
+      "last_frame": 418,
+      "text": "NEW",
+      "complete_frame": 377,
+      "opaque_frame": 377,
+      "drawn_lines": [
+        "NEW"
+      ],
+      "text_exact": true,
+      "frames": [
+        377,
+        418
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "balloons",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "grid",
+      "first_frame": 422,
+      "last_frame": 459,
+      "text": "New in funkbox.",
+      "complete_frame": 422,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "New in",
+        "funkbox."
+      ],
+      "text_exact": true,
+      "frames": [
+        422,
+        459
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end_head",
+      "first_frame": 505,
+      "last_frame": 585,
+      "text": "Free, open\nsource.",
+      "complete_frame": 505,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free, open",
+        "source."
+      ],
+      "text_exact": true,
+      "frames": [
+        505,
+        585
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "end",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "url",
+      "first_frame": 508,
+      "last_frame": 585,
+      "text": "IsraelWebDev/\nfunkbox",
+      "complete_frame": 508,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "IsraelWebDev/",
+        "funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        508,
+        585
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.8,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "plain",
+      "start_s": 2.8,
+      "end_s": 4.2,
+      "kind": "video",
+      "file": "assets/look-koi.mp4",
+      "sha256": "f7be6e9696a319556ccd4c698facd0731ba44aa77db2bfabdf989f46e34bd897",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-27/looks/koi.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "paper",
+      "start_s": 4.2,
+      "end_s": 5.567,
+      "kind": "video",
+      "file": "assets/look-koi-papercraft.mp4",
+      "sha256": "47a015ee161de0c6c34760dbf0dd22de044ca6865a1a099b238e9f45f42ceb4b",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "print",
+      "start_s": 5.567,
+      "end_s": 6.967,
+      "kind": "video",
+      "file": "assets/look-balloons-print.mp4",
+      "sha256": "cbcdc6c8ced756ca5268bf5a78740fc797a2f03fc69ace30e7b2cee514d449cf",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "tape",
+      "start_s": 6.967,
+      "end_s": 8.367,
+      "kind": "video",
+      "file": "assets/look-lighthouse-tape.mp4",
+      "sha256": "ecab14476057ec1986eb7366ef063eaa73acbf760dee5cab08209e982788a96d",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "gloss",
+      "start_s": 8.367,
+      "end_s": 9.767,
+      "kind": "video",
+      "file": "assets/look-balloons-gloss.mp4",
+      "sha256": "bf4391320d8ac34fee4b8fc45a916f585344efab039c9ed949f3ae523a9faa6e",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "lplain",
+      "start_s": 9.767,
+      "end_s": 11.167,
+      "kind": "video",
+      "file": "assets/look-lighthouse.mp4",
+      "sha256": "52f781790afb8c994f8d19096b84eea9aca42aee213f339953ff69c7be1fa25e",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-27/looks/lighthouse.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "lprint",
+      "start_s": 11.167,
+      "end_s": 12.567,
+      "kind": "video",
+      "file": "assets/look-lighthouse-print.mp4",
+      "sha256": "d768c6f35882a2e87b694d92d2d07d99dccab23bc994523a3bbcace21779292f",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "word",
+      "start_s": 12.567,
+      "end_s": 13.967,
+      "kind": "funk2",
+      "file": "word.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "balloons",
+      "start_s": 13.967,
+      "end_s": 15.333,
+      "kind": "video",
+      "file": "assets/look-balloons.mp4",
+      "sha256": "5221e695e3f5ec2a8a1a9dc7be916d127783b6e0b9cb6cf5e29b5f5de9ae0eac",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-27/looks/balloons.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "ktape",
+      "start_s": 15.333,
+      "end_s": 16.733,
+      "kind": "video",
+      "file": "assets/look-koi-tape.mp4",
+      "sha256": "f07b62bcd17b6b11b59298bc62c153835f7904a8d57637b966860baedc146118",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "end",
+      "start_s": 16.733,
+      "end_s": 19.533,
+      "kind": "video",
+      "file": "assets/look-koi-papercraft.mp4",
+      "sha256": "47a015ee161de0c6c34760dbf0dd22de044ca6865a1a099b238e9f45f42ceb4b",
+      "loop": true,
+      "origin": "supplied"
+    }
+  ]
+}

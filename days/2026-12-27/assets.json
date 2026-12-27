@@ -1,0 +1,365 @@
+{
+  "day": "2026-12-27",
+  "seed": 20261227,
+  "assets": [
+    {
+      "id": "song.music",
+      "kind": "music",
+      "path": "song.music.json",
+      "note": "the day's song, drum and bass: a fast broken beat under wide pads, with a long, low bass; 172 BPM, 56 beats, the drop on beat 12 (leave audio.bpm out of reel.json: the beat grid comes from this score)",
+      "bpm": 172,
+      "style": "drum-and-bass"
+    },
+    {
+      "id": "look-cube_wave",
+      "kind": "video",
+      "path": "assets/look-cube_wave.mp4",
+      "note": "shader loop, a bundled look (promo/looks/), 4 beats at 172 BPM, seed 193, seam checked",
+      "seconds": 1.3953,
+      "look": "cube_wave",
+      "new": false
+    },
+    {
+      "id": "demo-ad",
+      "kind": "video",
+      "path": "assets/demo-ad.mp4",
+      "note": "the GLOWMOP demo ad made with funkbox (23 s, 9:16, has its own captions)",
+      "seconds": 23.4
+    },
+    {
+      "id": "fastsd-scenes",
+      "kind": "image",
+      "path": "assets/fastsd-scenes.jpg",
+      "note": "six FastSD scenes generated on an Intel iGPU",
+      "size": [
+        684,
+        458
+      ]
+    },
+    {
+      "id": "poster-variations",
+      "kind": "image",
+      "path": "assets/poster-variations.jpg",
+      "note": "one poster in four palettes, exact text",
+      "size": [
+        1100,
+        301
+      ]
+    },
+    {
+      "id": "storyboard",
+      "kind": "image",
+      "path": "assets/storyboard.png",
+      "note": "storyboard of the demo ad: one tile per shot",
+      "size": [
+        900,
+        1757
+      ]
+    },
+    {
+      "id": "social-preview",
+      "kind": "image",
+      "path": "assets/social-preview.png",
+      "note": "repo social card",
+      "size": [
+        1280,
+        640
+      ]
+    },
+    {
+      "id": "scene-dog",
+      "kind": "image",
+      "path": "assets/scene-dog.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "scene-machine",
+      "kind": "image",
+      "path": "assets/scene-machine.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "card-reel-json",
+      "kind": "image",
+      "path": "assets/card-reel-json.png",
+      "note": "a real shot from the demo ad's shot list (examples/mimic/mimic.reel.json lines 25-36, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/mimic.reel.json:25-36",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9768,
+        0.4823
+      ]
+    },
+    {
+      "id": "card-copy-json",
+      "kind": "image",
+      "path": "assets/card-copy-json.png",
+      "note": "the demo ad's copy deck: every caption comes from here (examples/mimic/copy.json lines 3-18, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/copy.json:3-18",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.4917
+      ]
+    },
+    {
+      "id": "card-install",
+      "kind": "image",
+      "path": "assets/card-install.png",
+      "note": "the install commands (README.md lines 29-31, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "README.md:29-31",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.2005
+      ]
+    },
+    {
+      "id": "card-loop-recipe",
+      "kind": "image",
+      "path": "assets/card-loop-recipe.png",
+      "note": "the disco-cat loop recipe (examples/disco_cat.json lines 1-10, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/disco_cat.json:1-10",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.4693
+      ]
+    },
+    {
+      "id": "card-frame-json",
+      "kind": "image",
+      "path": "assets/card-frame-json.png",
+      "note": "a push-in on a screen recording, from the docs (docs/reel.md lines 244-246, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:244-246",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.2453
+      ]
+    },
+    {
+      "id": "card-text-exact",
+      "kind": "image",
+      "path": "assets/card-text-exact.png",
+      "note": "how the text audit works, from the docs (docs/reel.md lines 9-11, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:9-11",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.637,
+        0.4021
+      ]
+    },
+    {
+      "id": "key",
+      "kind": "image",
+      "path": "assets/key.png",
+      "note": "the day's key image: its colours are the day's palette (reel brand.from)"
+    },
+    {
+      "id": "look-lighthouse",
+      "kind": "video",
+      "path": "assets/look-lighthouse.mp4",
+      "note": "shader loop, written for today, 8 beats at 172 BPM, seed 7, seam checked",
+      "seconds": 2.7907,
+      "look": "lighthouse",
+      "new": true
+    },
+    {
+      "id": "look-balloons-print",
+      "kind": "video",
+      "path": "assets/look-balloons-print.mp4",
+      "note": "today's balloons look with the print style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "balloons",
+      "new": true
+    },
+    {
+      "id": "look-lighthouse-papercraft",
+      "kind": "video",
+      "path": "assets/look-lighthouse-papercraft.mp4",
+      "note": "today's lighthouse look with the papercraft style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "lighthouse",
+      "new": true
+    },
+    {
+      "id": "look-lighthouse-print",
+      "kind": "video",
+      "path": "assets/look-lighthouse-print.mp4",
+      "note": "today's lighthouse look with the print style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "lighthouse",
+      "new": true
+    },
+    {
+      "id": "look-lighthouse-tape",
+      "kind": "video",
+      "path": "assets/look-lighthouse-tape.mp4",
+      "note": "today's lighthouse look with the tape style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "lighthouse",
+      "new": true
+    },
+    {
+      "id": "look-lighthouse-gloss",
+      "kind": "video",
+      "path": "assets/look-lighthouse-gloss.mp4",
+      "note": "today's lighthouse look with the gloss style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "lighthouse",
+      "new": true
+    },
+    {
+      "id": "look-koi",
+      "kind": "video",
+      "path": "assets/look-koi.mp4",
+      "note": "shader loop, written for today, 8 beats at 172 BPM, seed 7, seam checked",
+      "seconds": 2.7907,
+      "look": "koi",
+      "new": true
+    },
+    {
+      "id": "look-koi-papercraft",
+      "kind": "video",
+      "path": "assets/look-koi-papercraft.mp4",
+      "note": "today's koi look with the papercraft style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "koi",
+      "new": true
+    },
+    {
+      "id": "look-koi-tape",
+      "kind": "video",
+      "path": "assets/look-koi-tape.mp4",
+      "note": "today's koi look with the tape style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "koi",
+      "new": true
+    },
+    {
+      "id": "look-koi-gloss",
+      "kind": "video",
+      "path": "assets/look-koi-gloss.mp4",
+      "note": "today's koi look with the gloss style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "koi",
+      "new": true
+    },
+    {
+      "id": "look-balloons-gloss",
+      "kind": "video",
+      "path": "assets/look-balloons-gloss.mp4",
+      "note": "today's balloons look with the gloss style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "balloons",
+      "new": true
+    },
+    {
+      "id": "look-balloons-tape",
+      "kind": "video",
+      "path": "assets/look-balloons-tape.mp4",
+      "note": "today's balloons look with the tape style pack, 8 beats",
+      "seconds": 2.7907,
+      "look": "balloons",
+      "new": true
+    },
+    {
+      "id": "look-balloons",
+      "kind": "video",
+      "path": "assets/look-balloons.mp4",
+      "note": "shader loop, written for today, 8 beats at 172 BPM, seed 7, seam checked",
+      "seconds": 2.7907,
+      "look": "balloons",
+      "new": true
+    }
+  ],
+  "bpm": 172,
+  "music": {
+    "style": "drum-and-bass",
+    "note": "drum and bass: a fast broken beat under wide pads, with a long, low bass",
+    "seed": 20261227,
+    "bpm": 172,
+    "key": "E",
+    "scale": "minor",
+    "beats": 56,
+    "seconds": 19.53,
+    "sections": [
+      {
+        "name": "intro",
+        "at_beat": 0,
+        "beats": 12,
+        "at_s": 0.0
+      },
+      {
+        "name": "drop",
+        "at_beat": 12,
+        "beats": 16,
+        "at_s": 4.19
+      },
+      {
+        "name": "break",
+        "at_beat": 28,
+        "beats": 8,
+        "at_s": 9.77
+      },
+      {
+        "name": "drop2",
+        "at_beat": 36,
+        "beats": 16,
+        "at_s": 12.56
+      },
+      {
+        "name": "end",
+        "at_beat": 52,
+        "beats": 4,
+        "at_s": 18.14
+      }
+    ],
+    "tune": [
+      "^3/16! ~ ~ ~ ^3 ~ ~ ~ r r ^5 ~ ^8 ~ ~ ~",
+      "^3/16! ~ ^5 ~ ~ ~ ^8 ~ ~ ~ ~ ~ ^8 ~ ~ ~",
+      "^3/16! ~ ~ ~ ^3 ~ ~ ~ r r ^5 ~ ^6 ~ ~ ~",
+      "^4/16! ~ ~ ~ ~ ~ ^7 ~ ~ ~ ^7 ~ ~ ~ ~ ~"
+    ]
+  },
+  "key_image": "assets/key.png"
+}

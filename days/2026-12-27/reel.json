@@ -1,0 +1,300 @@
+{
+  "version": 3,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_area": "reels"
+  },
+  "brand": {
+    "primary": "#d92d2a",
+    "secondary": "#0b0b12",
+    "text": "#ffffff",
+    "font_caption": "Rubik:900",
+    "font_display": "Rubik:900"
+  },
+  "copy": "copy.json",
+  "audio": {
+    "music": "song.music.json",
+    "snap_cuts_to_beats": true,
+    "voiceover": false,
+    "music_gain_db": -4
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "source": {
+        "pad": "#0b0b12",
+        "grid": {
+          "cols": 2,
+          "rows": 2,
+          "gap": 0.012,
+          "reveal": "sequence",
+          "stagger": "beats:0.5",
+          "cells": [
+            {
+              "video": "assets/look-koi-papercraft.mp4",
+              "fit": "cover"
+            },
+            {
+              "video": "assets/look-lighthouse-print.mp4",
+              "fit": "cover"
+            },
+            {
+              "video": "assets/look-balloons-tape.mp4",
+              "fit": "cover"
+            },
+            {
+              "video": "assets/look-koi-gloss.mp4",
+              "fit": "cover"
+            }
+          ]
+        }
+      },
+      "duration": "beats:8",
+      "transition_in": "cut",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "hook",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "center",
+        "fly": "up",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "plain",
+      "source": {
+        "video": "assets/look-koi.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "flash",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "code",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "down",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "paper",
+      "source": {
+        "video": "assets/look-koi-papercraft.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "cut",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "paper",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "up",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "print",
+      "source": {
+        "video": "assets/look-balloons-print.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "zoom-punch",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "print",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "right",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "tape",
+      "source": {
+        "video": "assets/look-lighthouse-tape.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "flash",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "tape",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "left",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "gloss",
+      "source": {
+        "video": "assets/look-balloons-gloss.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "zoom-punch",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "gloss",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "down",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "lplain",
+      "source": {
+        "video": "assets/look-lighthouse.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "push",
+      "motion": {
+        "type": "frame",
+        "from": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "to": [
+          0.1,
+          0.08,
+          0.9,
+          0.88
+        ],
+        "at": [
+          0.05,
+          0.9
+        ],
+        "ease": "out"
+      },
+      "caption": {
+        "copy_id": "other",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "up",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "lprint",
+      "source": {
+        "video": "assets/look-lighthouse-print.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "cut",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "other2",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "right",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "word",
+      "source": {
+        "funk2": "word.recipe.json",
+        "mask_copy_id": "word"
+      },
+      "duration": "beats:4",
+      "transition_in": "zoom-punch",
+      "motion": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "balloons",
+      "source": {
+        "video": "assets/look-balloons.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "flash",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "grid",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "bottom",
+        "fly": "left",
+        "fly_seconds": 0.2
+      }
+    },
+    {
+      "id": "ktape",
+      "source": {
+        "video": "assets/look-koi-tape.mp4",
+        "loop": true
+      },
+      "duration": "beats:4",
+      "transition_in": "zoom-punch",
+      "motion": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "end",
+      "source": {
+        "video": "assets/look-koi-papercraft.mp4",
+        "loop": true
+      },
+      "duration": "beats:8",
+      "transition_in": "flash",
+      "motion": {
+        "type": "none"
+      },
+      "caption": {
+        "copy_id": "end_head",
+        "style": "bold-pop",
+        "reveal": "none",
+        "anchor": "top",
+        "fly": "up",
+        "fly_seconds": 0.2
+      },
+      "callouts": [
+        {
+          "copy_id": "url",
+          "at": [
+            0.47,
+            0.68
+          ],
+          "start": 0.2
+        }
+      ]
+    }
+  ]
+}

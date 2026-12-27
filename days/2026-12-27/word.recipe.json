@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 1.3953,
+    "seed": 7,
+    "beats": 4
+  },
+  "palette": {
+    "name": "vapor",
+    "cycles": 1
+  },
+  "layers": [
+    {
+      "type": "shader",
+      "shader": "looks/koi.frag"
+    },
+    {
+      "type": "shader",
+      "source": "vec4 effect(vec2 p){ return vec4(vec3(0.03,0.03,0.06),1.0); }",
+      "blend": "multiply",
+      "opacity": 0.8
+    },
+    {
+      "type": "shader",
+      "shader": "looks/balloons.frag",
+      "mask": {
+        "size": 0.34,
+        "font": "Rubik:900",
+        "align": "center"
+      },
+      "bevel": {
+        "width": 12,
+        "strength": 0.6,
+        "angle": 135
+      }
+    }
+  ]
+}

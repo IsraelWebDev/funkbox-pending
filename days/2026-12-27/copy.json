@@ -1,0 +1,41 @@
+{
+  "brand_name": "funkbox",
+  "lines": {
+    "hook": {
+      "text": "One shader each.\nFour new finishes."
+    },
+    "code": {
+      "text": "First, plain."
+    },
+    "paper": {
+      "text": "Papercraft."
+    },
+    "print": {
+      "text": "Print."
+    },
+    "tape": {
+      "text": "Tape."
+    },
+    "gloss": {
+      "text": "Gloss."
+    },
+    "other": {
+      "text": "Drawn by code."
+    },
+    "other2": {
+      "text": "Then printed."
+    },
+    "grid": {
+      "text": "New in funkbox."
+    },
+    "word": {
+      "text": "NEW"
+    },
+    "end_head": {
+      "text": "Free, open\nsource."
+    },
+    "url": {
+      "text": "IsraelWebDev/\nfunkbox"
+    }
+  }
+}
