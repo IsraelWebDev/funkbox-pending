@@ -1,0 +1,93 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.4,
+      "kind": "video",
+      "file": "assets/look-calendar.mp4",
+      "sha256": "1b1552a0fb2a1249f827881afe37d87a5288f799e7ac5d0fa604d3c4055e4576",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-28/looks/calendar.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "count",
+      "start_s": 2.4,
+      "end_s": 4.8,
+      "kind": "video",
+      "file": "assets/look-splitflap.mp4",
+      "sha256": "cf635219d650f3b2d3238feae4e6b3e22db69f4be2e24323c4455922e8457d60",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-28/looks/splitflap.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "tools",
+      "start_s": 4.8,
+      "end_s": 7.2,
+      "kind": "video",
+      "file": "assets/poster-tools.mp4",
+      "sha256": "5f7c10c6e8daa2529e3f11aab3c6c8a4e0f00d40ac982fc2f6c3aff256d45e06",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "looks",
+      "start_s": 7.2,
+      "end_s": 9.6,
+      "kind": "video",
+      "file": "assets/poster-looks.mp4",
+      "sha256": "f06bd56f602bd2961417ab3ece92351ec7c7d1eb6c514e4f6b9e99a98320b5db",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "break",
+      "start_s": 9.6,
+      "end_s": 12.0,
+      "kind": "video",
+      "file": "assets/look-splitflap.mp4",
+      "sha256": "cf635219d650f3b2d3238feae4e6b3e22db69f4be2e24323c4455922e8457d60",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-28/looks/splitflap.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "fx",
+      "start_s": 12.0,
+      "end_s": 13.2,
+      "kind": "video",
+      "file": "assets/poster-fx.mp4",
+      "sha256": "68c41f92c2a40407bf19915e7b5dcd0955a88a45d7f45c24368c1923c1a9feda",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "tests",
+      "start_s": 13.2,
+      "end_s": 14.4,
+      "kind": "video",
+      "file": "assets/poster-tests.mp4",
+      "sha256": "4d3035812e698d7a837a98315d754cb713988d4a4d7da19c7b473e0640c21488",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "grid",
+      "start_s": 14.4,
+      "end_s": 16.8,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "end",
+      "start_s": 16.8,
+      "end_s": 19.2,
+      "kind": "video",
+      "file": "assets/look-skyline.mp4",
+      "sha256": "2f40850497bf399d577c060e74e7c98f21376b1e0f8f8c045be5259ad41b69e0",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-28/looks/skyline.frag, seed 7, seam: seamless"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "youtube": {
+  "title": "funkbox, end of 2026: the numbers, as recap cards made with code",
+  "description": "A year-end recap in numbers: 58 MCP tools, 12 loop looks, 13 shader effects, 1839 tests.\nEach card is a poster file with checked text; no camera, no video model.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "year in review",
+   "2026 recap",
+   "motion graphics",
+   "creative coding",
+   "shader art",
+   "open source",
+   "MCP",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "funkbox, end of 2026: the numbers.\n\n58 MCP tools for Claude\n12 ready-made loop looks\n13 shader effects\n1839 automated tests\n\nRecap cards made as posters with checked text.\n\nIsraelWebDev/funkbox #2026Recap #creativecoding"
+ },
+ "instagram": {
+  "text": "funkbox, end of 2026: the numbers.\n58 MCP tools for Claude, 12 ready-made loop looks, 13 shader effects and 1839 automated tests, counted from the code.\nEach recap card is a poster file with checked text. Free and open source: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#2026recap #yearinreview #motiongraphics #creativecoding #opensource"
+ }
+}

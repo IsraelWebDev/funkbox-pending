@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "name": "tools",
+ "canvas": {
+  "preset": "story",
+  "background": "#1c2fb0"
+ },
+ "copy": "copy.json",
+ "brand": {
+  "primary": "#ffc933",
+  "secondary": "#7d8cff",
+  "text": "#ffffff",
+  "font_display": "Rubik:900",
+  "font_caption": "Rubik:900"
+ },
+ "layers": [
+  {
+   "id": "num",
+   "type": "text",
+   "copy_id": "n_tools",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.14,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.27,
+   "wrap": false,
+   "color": "#ffc933"
+  },
+  {
+   "id": "lab",
+   "type": "text",
+   "copy_id": "l_tools",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.4,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.055,
+   "line_height": 1.1,
+   "color": "#ffffff"
+  },
+  {
+   "id": "marks",
+   "type": "shape",
+   "kind": "path",
+   "d": "M151.0 1080.0h58v58h-58z M231.0 1080.0h58v58h-58z M311.0 1080.0h58v58h-58z M391.0 1080.0h58v58h-58z M471.0 1080.0h58v58h-58z M551.0 1080.0h58v58h-58z M631.0 1080.0h58v58h-58z M711.0 1080.0h58v58h-58z M791.0 1080.0h58v58h-58z M871.0 1080.0h58v58h-58z M151.0 1160.0h58v58h-58z M231.0 1160.0h58v58h-58z M311.0 1160.0h58v58h-58z M391.0 1160.0h58v58h-58z M471.0 1160.0h58v58h-58z M551.0 1160.0h58v58h-58z M631.0 1160.0h58v58h-58z M711.0 1160.0h58v58h-58z M791.0 1160.0h58v58h-58z M871.0 1160.0h58v58h-58z M151.0 1240.0h58v58h-58z M231.0 1240.0h58v58h-58z M311.0 1240.0h58v58h-58z M391.0 1240.0h58v58h-58z M471.0 1240.0h58v58h-58z M551.0 1240.0h58v58h-58z M631.0 1240.0h58v58h-58z M711.0 1240.0h58v58h-58z M791.0 1240.0h58v58h-58z M871.0 1240.0h58v58h-58z M151.0 1320.0h58v58h-58z M231.0 1320.0h58v58h-58z M311.0 1320.0h58v58h-58z M391.0 1320.0h58v58h-58z M471.0 1320.0h58v58h-58z M551.0 1320.0h58v58h-58z M631.0 1320.0h58v58h-58z M711.0 1320.0h58v58h-58z M791.0 1320.0h58v58h-58z M871.0 1320.0h58v58h-58z M151.0 1400.0h58v58h-58z M231.0 1400.0h58v58h-58z M311.0 1400.0h58v58h-58z M391.0 1400.0h58v58h-58z M471.0 1400.0h58v58h-58z M551.0 1400.0h58v58h-58z M631.0 1400.0h58v58h-58z M711.0 1400.0h58v58h-58z M791.0 1400.0h58v58h-58z M871.0 1400.0h58v58h-58z M151.0 1480.0h58v58h-58z M231.0 1480.0h58v58h-58z M311.0 1480.0h58v58h-58z M391.0 1480.0h58v58h-58z M471.0 1480.0h58v58h-58z M551.0 1480.0h58v58h-58z M631.0 1480.0h58v58h-58z M711.0 1480.0h58v58h-58z ",
+   "units": "px",
+   "fill": "#7d8cff"
+  }
+ ],
+ "post": [
+  {
+   "name": "grain",
+   "amount": 0.03
+  }
+ ],
+ "motion": {
+  "seconds": 2.4,
+  "fps": 30,
+  "enter": [
+   {
+    "layer": "num",
+    "effect": "pop",
+    "at": 0.0,
+    "dur": 0.35
+   },
+   {
+    "layer": "lab",
+    "effect": "rise",
+    "at": 0.15,
+    "dur": 0.35
+   },
+   {
+    "layer": "marks",
+    "effect": "rise",
+    "at": 0.25,
+    "dur": 0.5
+   }
+  ]
+ }
+}

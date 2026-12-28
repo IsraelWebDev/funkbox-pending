@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "name": "fx",
+ "canvas": {
+  "preset": "story",
+  "background": "#0f7a63"
+ },
+ "copy": "copy.json",
+ "brand": {
+  "primary": "#d9ff6b",
+  "secondary": "#5fd1b4",
+  "text": "#ffffff",
+  "font_display": "Rubik:900",
+  "font_caption": "Rubik:900"
+ },
+ "layers": [
+  {
+   "id": "num",
+   "type": "text",
+   "copy_id": "n_fx",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.14,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.27,
+   "wrap": false,
+   "color": "#d9ff6b"
+  },
+  {
+   "id": "lab",
+   "type": "text",
+   "copy_id": "l_fx",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.4,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.055,
+   "line_height": 1.1,
+   "color": "#ffffff"
+  },
+  {
+   "id": "marks",
+   "type": "shape",
+   "kind": "path",
+   "d": "M220.0 1080.0h104v104h-104z M354.0 1080.0h104v104h-104z M488.0 1080.0h104v104h-104z M622.0 1080.0h104v104h-104z M756.0 1080.0h104v104h-104z M220.0 1214.0h104v104h-104z M354.0 1214.0h104v104h-104z M488.0 1214.0h104v104h-104z M622.0 1214.0h104v104h-104z M756.0 1214.0h104v104h-104z M220.0 1348.0h104v104h-104z M354.0 1348.0h104v104h-104z M488.0 1348.0h104v104h-104z ",
+   "units": "px",
+   "fill": "#5fd1b4"
+  }
+ ],
+ "post": [
+  {
+   "name": "grain",
+   "amount": 0.03
+  }
+ ],
+ "motion": {
+  "seconds": 2.4,
+  "fps": 30,
+  "enter": [
+   {
+    "layer": "num",
+    "effect": "pop",
+    "at": 0.0,
+    "dur": 0.35
+   },
+   {
+    "layer": "lab",
+    "effect": "rise",
+    "at": 0.15,
+    "dur": 0.35
+   },
+   {
+    "layer": "marks",
+    "effect": "rise",
+    "at": 0.25,
+    "dur": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 71,
+      "text": "funkbox\n2026 recap",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "funkbox",
+        "2026 recap"
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        71
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "count",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "count",
+      "first_frame": 75,
+      "last_frame": 143,
+      "text": "Real counts",
+      "complete_frame": 75,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Real counts"
+      ],
+      "text_exact": true,
+      "frames": [
+        75,
+        143
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "break",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "cards",
+      "first_frame": 291,
+      "last_frame": 359,
+      "text": "Checked text",
+      "complete_frame": 291,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Checked",
+        "text"
+      ],
+      "text_exact": true,
+      "frames": [
+        291,
+        359
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "end",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "end_head",
+      "first_frame": 504,
+      "last_frame": 575,
+      "text": "Free and\nopen source",
+      "complete_frame": 504,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free and",
+        "open source"
+      ],
+      "text_exact": true,
+      "frames": [
+        504,
+        575
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "url",
+      "first_frame": 507,
+      "last_frame": 575,
+      "text": "IsraelWebDev/funkbox",
+      "complete_frame": 507,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        507,
+        575
+      ]
+    }
+  ]
+}

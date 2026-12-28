@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-28",
+ "format": "trend-reaction",
+ "selling_point": "S9",
+ "candidates": [
+  "CHOSEN trend-reaction S9: year-end recap videos (genre) made as animated posters with exact numbers - 'funkbox 2026 recap'",
+  "use-case S8: a midnight loop for a New Year's Eve party screen - 'One loop for the whole night' (close to the 12-22 shop-screen loop and the 12-25 countdown)",
+  "tip S3: ask Claude for a code-drawn 'what if' town, the wave behind Claude-made Roblox-style shorts - 'Your town, drawn by code' (too close to another format's look to do honestly)",
+  "behind-the-scenes S5: one recap shot list rendered in four feed shapes - 'One recap, four shapes' (four shapes already shown 12-20)"
+ ],
+ "trend": {
+  "summary": "At the end of December people and businesses make short vertical year-in-review recap videos, often as bold stat cards with big numbers.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video is itself a recap: four animated stat-card posters that funkbox rendered from a poster file and a copy deck, each with a big number counted from funkbox's own code, between code-drawn calendar, split-flap and bar-chart loops.",
+  "sources": [
+   {
+    "title": "2026 Recap Trend: How to Make a Year-End Recap Video (Ucansee)",
+    "url": "https://ucanseeproject.com/en/blog/tren-recap-2026-video-akhir-tahun/",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Your 2026 in 30 Seconds: How Small Startups Are Making Year-End Recap Videos With AI (Techloy)",
+    "url": "https://www.techloy.com/your-2026-in-30-seconds-how-small-startups-are-making-year-end-recap-videos-with-ai/",
+    "date": "2026-12-02"
+   }
+  ]
+ },
+ "angle": "funkbox's own end-of-2026 recap as stat cards: the big numbers are real counts read from the code, and each card is a poster whose words are checked against a copy file.",
+ "hook": "funkbox 2026 recap",
+ "novelty": "No recap or stat cards yet on this channel: flat colour poster cards with huge numbers and one square per counted thing, plus a tear-off calendar, a split-flap board and a bar-chart city.",
+ "claims": [
+  {
+   "text": "58 MCP tools for Claude",
+   "fact": "M-tools"
+  },
+  {
+   "text": "12 ready-made loop looks",
+   "fact": "M-presets"
+  },
+  {
+   "text": "13 shader effects to layer",
+   "fact": "M-shaders"
+  },
+  {
+   "text": "1839 automated tests",
+   "fact": "M-tests"
+  },
+  {
+   "text": "Real counts, read from the code",
+   "fact": "M-tools M-presets M-shaders M-tests"
+  },
+  {
+   "text": "Checked text on every card (poster audits: assets/poster-*.motion_audit.json)",
+   "fact": "F7 F13"
+  },
+  {
+   "text": "Free and open source",
+   "fact": "F1"
+  },
+  {
+   "text": "No camera, no video model",
+   "fact": "F19"
+  }
+ ]
+}

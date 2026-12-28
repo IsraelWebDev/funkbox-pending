@@ -1,0 +1,43 @@
+{
+ "lines": {
+  "hook": {
+   "text": "funkbox\n2026 recap"
+  },
+  "count": {
+   "text": "Real counts"
+  },
+  "cards": {
+   "text": "Checked text"
+  },
+  "n_tools": {
+   "text": "58"
+  },
+  "l_tools": {
+   "text": "MCP tools\nfor Claude"
+  },
+  "n_looks": {
+   "text": "12"
+  },
+  "l_looks": {
+   "text": "ready-made\nloop looks"
+  },
+  "n_fx": {
+   "text": "13"
+  },
+  "l_fx": {
+   "text": "shader effects\nto layer"
+  },
+  "n_tests": {
+   "text": "1839"
+  },
+  "l_tests": {
+   "text": "automated\ntests"
+  },
+  "end_head": {
+   "text": "Free and\nopen source"
+  },
+  "url": {
+   "text": "IsraelWebDev/funkbox"
+  }
+ }
+}

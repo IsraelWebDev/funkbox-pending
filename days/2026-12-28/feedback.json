@@ -1,0 +1,11 @@
+{
+ "observation": "Year-end recap videos are peaking now and their stat cards lean on big numbers that count up: iArt's creator-recap prompt asks for '148 videos posted' with a fast count-up. In funkbox today's four cards could only pop their numbers in: a reel countdown shows at most 100 numbers at 0.1 s or more each, so it cannot run up to 1839.",
+ "suggestion": "Let a reel countdown count up quickly to a large number: add `over` (seconds or beats) to `countdown`, e.g. {\"from\": 0, \"to\": 1839, \"over\": \"beats:2\"}, which shows eased steps over that time, holds the exact final number, and lists every number drawn in the text audit.",
+ "evidence": [
+  "https://www.iart.ai/motion-graphics-prompts/creator-year-wrapped-stories-prompt",
+  "https://loopstook.com/blog/year-end-recap-video-ideas",
+  "https://ucanseeproject.com/en/blog/tren-recap-2026-video-akhir-tahun/"
+ ],
+ "effort": "small",
+ "would_enable": "A recap or milestone Short where each stat races up to its exact value on the beat."
+}

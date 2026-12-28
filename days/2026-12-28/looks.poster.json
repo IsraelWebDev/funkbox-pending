@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "name": "looks",
+ "canvas": {
+  "preset": "story",
+  "background": "#e8432f"
+ },
+ "copy": "copy.json",
+ "brand": {
+  "primary": "#fff3d6",
+  "secondary": "#ffc933",
+  "text": "#ffffff",
+  "font_display": "Rubik:900",
+  "font_caption": "Rubik:900"
+ },
+ "layers": [
+  {
+   "id": "num",
+   "type": "text",
+   "copy_id": "n_looks",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.14,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.27,
+   "wrap": false,
+   "color": "#fff3d6"
+  },
+  {
+   "id": "lab",
+   "type": "text",
+   "copy_id": "l_looks",
+   "style": "display",
+   "x": 0.06,
+   "y": 0.4,
+   "max_width": 0.88,
+   "align": "center",
+   "size": 0.055,
+   "line_height": 1.1,
+   "color": "#ffffff"
+  },
+  {
+   "id": "marks",
+   "type": "shape",
+   "kind": "path",
+   "d": "M249.0 1080.0h120v120h-120z M403.0 1080.0h120v120h-120z M557.0 1080.0h120v120h-120z M711.0 1080.0h120v120h-120z M249.0 1234.0h120v120h-120z M403.0 1234.0h120v120h-120z M557.0 1234.0h120v120h-120z M711.0 1234.0h120v120h-120z M249.0 1388.0h120v120h-120z M403.0 1388.0h120v120h-120z M557.0 1388.0h120v120h-120z M711.0 1388.0h120v120h-120z ",
+   "units": "px",
+   "fill": "#ffc933"
+  }
+ ],
+ "post": [
+  {
+   "name": "grain",
+   "amount": 0.03
+  }
+ ],
+ "motion": {
+  "seconds": 2.4,
+  "fps": 30,
+  "enter": [
+   {
+    "layer": "num",
+    "effect": "pop",
+    "at": 0.0,
+    "dur": 0.35
+   },
+   {
+    "layer": "lab",
+    "effect": "rise",
+    "at": 0.15,
+    "dur": 0.35
+   },
+   {
+    "layer": "marks",
+    "effect": "rise",
+    "at": 0.25,
+    "dur": 0.5
+   }
+  ]
+ }
+}

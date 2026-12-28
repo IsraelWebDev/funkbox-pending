@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Frames: viewed 16 stills, a 3 fps contact sheet and frame runs at the start, grid reveal and end card; 19.2 s, 1080x1920; no cut-off resting text or glitched frames; end card readable. lint: OK; text audit ok; no voiceover; poster motion audits show every text exact on every frame. Squares counted on the cards: 58, 12, 13, 1839, matching measured.json. Claims map to M-keys and F1/F7/F13/F19; X 220 chars no URL, title 64, Instagram 346 no URL. Trend (genre): fetched both sources (Dec 15 and Dec 2), both support vertical year-end recaps with stat cards or big numbers; the video is itself a recap; no creator named. Look differs from 12-24, 12-25 and 12-27. No owner approval file, none needed. Minor, not blocking: about 0.1 s near-black as the 2x2 grid starts its sequential reveal (designed); the repo URL flies across the 'Free and open source' box for a few frames around 16.9 s before settling.",
+  "video_sha256": "6c7427cec4c5bc0ccf8e77272f5dd67f6c1a6f6bba736d041e3053324b6a08a6",
+  "caption_sha256": "fcbe880dd6b3f7a86a545ae145d310f99132d0812aa8124c6fa97d208d0293f3",
+  "at": "2026-12-28T13:51:48+00:00"
+}
