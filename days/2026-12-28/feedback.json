@@ -7,5 +7,6 @@
   "https://ucanseeproject.com/en/blog/tren-recap-2026-video-akhir-tahun/"
  ],
  "effort": "small",
- "would_enable": "A recap or milestone Short where each stat races up to its exact value on the beat."
+ "would_enable": "A recap or milestone Short where each stat races up to its exact value on the beat.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/136"
 }
