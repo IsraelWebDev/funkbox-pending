@@ -1,0 +1,11 @@
+{
+ "observation": "Creators are making hand-drawn videos in code with coding agents, and the draw-itself-on moment is a main attraction: joshpocock/whiteboard-video advertises that every stroke draws itself on, and sketchnote and doodle-explainer build their videos from drawings that appear as the story goes. funkbox's new handdrawn style redraws a finished picture, but the picture is complete from its first frame; only reel arrows and marks draw on.",
+ "suggestion": "Add a `draw` reel transition (transition_in: \"draw\"): the incoming shot first appears as ink lines on paper, sketched in across the frame, then its colours wash in, so any picture, clip or loop can draw itself on.",
+ "evidence": [
+  "https://github.com/joshpocock/whiteboard-video",
+  "https://github.com/haiderfarooq3/sketchnote",
+  "https://github.com/gouthamgo/doodle-explainer"
+ ],
+ "effort": "medium",
+ "would_enable": "A 'watch it draw itself' Short: each scene sketches itself on the beat, then fills with colour."
+}

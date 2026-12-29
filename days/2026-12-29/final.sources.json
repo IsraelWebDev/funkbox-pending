@@ -1,0 +1,96 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.667,
+      "kind": "video",
+      "file": "assets/look-sunrise.mp4",
+      "sha256": "a086ebceeebc23966cb9707b1ff8019c8f44f28b970f8e82a9f3fd2de778299b",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/sunrise.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "tea",
+      "start_s": 2.667,
+      "end_s": 5.333,
+      "kind": "video",
+      "file": "assets/look-kettle.mp4",
+      "sha256": "8cfb7de1eb043ef03a9acce666fee80f341a5bad44f74a1b5024386570365029",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/kettle.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "bike",
+      "start_s": 5.333,
+      "end_s": 8.0,
+      "kind": "video",
+      "file": "assets/look-bicycle.mp4",
+      "sha256": "6b2b0bf375e8d58ee7363462e44725d51044825626127d69391e54b000d3fa95",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/bicycle.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "kite",
+      "start_s": 8.0,
+      "end_s": 10.667,
+      "kind": "video",
+      "file": "assets/look-kite.mp4",
+      "sha256": "6e53604b1bf1676e4a0840d01553c31288e65fd0154dabd1fa013b9824e420af",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/kite.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "boat",
+      "start_s": 10.667,
+      "end_s": 13.333,
+      "kind": "video",
+      "file": "assets/look-paperboat.mp4",
+      "sha256": "b3c566ea95d5fb6c2de92630297fa34815d7431f260eb91c17bff9034dc0bf73",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/paperboat.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "fire",
+      "start_s": 13.333,
+      "end_s": 16.0,
+      "kind": "video",
+      "file": "assets/look-campfire.mp4",
+      "sha256": "98743abd936588ab113b6e57e3682f180fefa49852a18026d1da09fb43f85919",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/campfire.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut1",
+      "start_s": 16.0,
+      "end_s": 17.333,
+      "kind": "video",
+      "file": "assets/look-bicycle.mp4",
+      "sha256": "6b2b0bf375e8d58ee7363462e44725d51044825626127d69391e54b000d3fa95",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/bicycle.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "cut2",
+      "start_s": 17.333,
+      "end_s": 18.667,
+      "kind": "video",
+      "file": "assets/look-kite.mp4",
+      "sha256": "6e53604b1bf1676e4a0840d01553c31288e65fd0154dabd1fa013b9824e420af",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/kite.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "end",
+      "start_s": 18.667,
+      "end_s": 21.333,
+      "kind": "video",
+      "file": "assets/look-campfire.mp4",
+      "sha256": "98743abd936588ab113b6e57e3682f180fefa49852a18026d1da09fb43f85919",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-29/looks/campfire.frag, seed 7, seam: seamless"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 90.0,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 0.0,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "tea",
+      "frame": 80,
+      "time_s": 2.6667,
+      "beat_s": 2.6667,
+      "offset_ms": -0.0,
+      "ok": true
+    },
+    {
+      "cut": "bike",
+      "frame": 160,
+      "time_s": 5.3333,
+      "beat_s": 5.3333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "kite",
+      "frame": 240,
+      "time_s": 8.0,
+      "beat_s": 8.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "boat",
+      "frame": 320,
+      "time_s": 10.6667,
+      "beat_s": 10.6667,
+      "offset_ms": -0.0,
+      "ok": true
+    },
+    {
+      "cut": "fire",
+      "frame": 400,
+      "time_s": 13.3333,
+      "beat_s": 13.3333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "cut1",
+      "frame": 480,
+      "time_s": 16.0,
+      "beat_s": 16.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "cut2",
+      "frame": 520,
+      "time_s": 17.3333,
+      "beat_s": 17.3333,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 560,
+      "time_s": 18.6667,
+      "beat_s": 18.6667,
+      "offset_ms": -0.0,
+      "ok": true
+    }
+  ]
+}

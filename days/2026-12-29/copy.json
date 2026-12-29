@@ -1,0 +1,31 @@
+{
+ "lines": {
+  "hook": {
+   "text": "One day,\ndrawn by code."
+  },
+  "tea": {
+   "text": "Morning:\nthe kettle."
+  },
+  "bike": {
+   "text": "Noon:\nout on the bike."
+  },
+  "kite": {
+   "text": "Afternoon:\na kite."
+  },
+  "boat": {
+   "text": "Evening:\nrain."
+  },
+  "fire": {
+   "text": "Night:\nby the fire."
+  },
+  "pencil": {
+   "text": "No pencil."
+  },
+  "camera": {
+   "text": "No camera."
+  },
+  "end": {
+   "text": "IsraelWebDev/funkbox"
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 79,
+      "text": "One day,\ndrawn by code.",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One day,",
+        "drawn by",
+        "code."
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        79
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "tea",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "tea",
+      "first_frame": 83,
+      "last_frame": 159,
+      "text": "Morning:\nthe kettle.",
+      "complete_frame": 83,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Morning:",
+        "the kettle."
+      ],
+      "text_exact": true,
+      "frames": [
+        83,
+        159
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "bike",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "bike",
+      "first_frame": 163,
+      "last_frame": 239,
+      "text": "Noon:\nout on the bike.",
+      "complete_frame": 163,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Noon:",
+        "out on the",
+        "bike."
+      ],
+      "text_exact": true,
+      "frames": [
+        163,
+        239
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "kite",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "kite",
+      "first_frame": 243,
+      "last_frame": 319,
+      "text": "Afternoon:\na kite.",
+      "complete_frame": 243,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Afternoon:",
+        "a kite."
+      ],
+      "text_exact": true,
+      "frames": [
+        243,
+        319
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "boat",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "boat",
+      "first_frame": 323,
+      "last_frame": 399,
+      "text": "Evening:\nrain.",
+      "complete_frame": 323,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Evening:",
+        "rain."
+      ],
+      "text_exact": true,
+      "frames": [
+        323,
+        399
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "fire",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "fire",
+      "first_frame": 405,
+      "last_frame": 479,
+      "text": "Night:\nby the fire.",
+      "complete_frame": 424,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Night:",
+        "by the fire."
+      ],
+      "text_exact": true,
+      "frames": [
+        405,
+        479
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "cut1",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "pencil",
+      "first_frame": 483,
+      "last_frame": 519,
+      "text": "No pencil.",
+      "complete_frame": 483,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No pencil."
+      ],
+      "text_exact": true,
+      "frames": [
+        483,
+        519
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "cut2",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "camera",
+      "first_frame": 523,
+      "last_frame": 559,
+      "text": "No camera.",
+      "complete_frame": 523,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No camera."
+      ],
+      "text_exact": true,
+      "frames": [
+        523,
+        559
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end",
+      "first_frame": 563,
+      "last_frame": 639,
+      "text": "IsraelWebDev/funkbox",
+      "complete_frame": 563,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        563,
+        639
+      ]
+    }
+  ]
+}

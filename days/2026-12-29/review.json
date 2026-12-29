@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Checked frames every 0.5 s over the 21.3 s 1080x1920 video (no black or blank frames, captions legible, nothing cut off, end card readable, no stray text). lint OK and text audit ok; no voiceover. Claims match F1/F2/F6/F19/F28 and M-commits; all six loop recipes have loop_check ok and use the handdrawn pack's settings (sketch pass, paper, draw_fps 10). Genre sources: page content fetched, commit history starts 2026-12-01, 12-06, 12-26; they show hand-drawn videos made in code, and the video is itself in that style. Sheet looks clearly unlike 25, 27, 28 Dec. Spelling and lengths ok. Non-blocking: the last three shots reuse noon/afternoon/night scenes after Night, breaking the day order; 'No camera.' covers the kite flyer's head; 'Morning:' covers part of the burner flames; the YouTube tag 'a day in my life' is a loose fit.",
+  "video_sha256": "687af7d893abd6bbb9fcfc1ab9c98106c60025a57d576cf627531043bfc2bbe9",
+  "caption_sha256": "a6cf56a8586cd82c361e8e30309aa9249ea9aceeae72974deb83a09c47f1ffb7",
+  "at": "2026-12-29T13:57:25+00:00"
+}

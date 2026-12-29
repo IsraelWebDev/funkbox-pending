@@ -1,0 +1,20 @@
+{
+ "youtube": {
+  "title": "One day in six hand-drawn loops, all drawn by code",
+  "description": "One day, drawn by code: sunrise to campfire in funkbox's handdrawn style.\nEach scene is one shader file that loops with no visible seam. No camera, no video model.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "hand drawn animation",
+   "creative coding",
+   "shader art",
+   "a day in my life",
+   "open source",
+   "funkbox"
+  ]
+ },
+ "x": {
+  "text": "A whole day in six scenes: sunrise, tea, a bike ride, a kite, rain, a campfire.\n\nThe wobbly ink is code. funkbox's handdrawn style redraws each shader loop, and every one repeats with no visible seam.\n\nIsraelWebDev/funkbox #creativecoding"
+ },
+ "instagram": {
+  "text": "One day, drawn by code.\nSunrise, tea, a bike ride, a kite, rain on a paper boat, then the campfire: six little loops with ink lines that boil.\nOpen source and local: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#handdrawn #animation #creativecoding #cozyart #opensource"
+ }
+}

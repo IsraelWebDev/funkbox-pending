@@ -1,0 +1,260 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#e8383d",
+  "secondary": "#0b0b12",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/look-sunrise.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "tea",
+   "source": {
+    "video": "assets/look-kettle.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.075,
+     0.075,
+     0.925,
+     0.925
+    ],
+    "at": [
+     0.05,
+     0.95
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "tea",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "left",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "bike",
+   "source": {
+    "video": "assets/look-bicycle.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "bike",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "kite",
+   "source": {
+    "video": "assets/look-kite.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "kite",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "right",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "boat",
+   "source": {
+    "video": "assets/look-paperboat.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.075,
+     0.075,
+     0.925,
+     0.925
+    ],
+    "at": [
+     0.05,
+     0.95
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "boat",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "fire",
+   "source": {
+    "video": "assets/look-campfire.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "fire",
+    "style": "bold-pop",
+    "reveal": "typewriter",
+    "anchor": "top",
+    "fly": "none",
+    "fly_seconds": 0.22,
+    "highlight": {
+     "color": "primary",
+     "radius": 0.3
+    }
+   }
+  },
+  {
+   "id": "cut1",
+   "source": {
+    "video": "assets/look-bicycle.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "pencil",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "cut2",
+   "source": {
+    "video": "assets/look-kite.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "camera",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "video": "assets/look-campfire.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.06,
+     0.06,
+     0.94,
+     0.94
+    ],
+    "at": [
+     0.05,
+     0.95
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "end",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  }
+ ]
+}

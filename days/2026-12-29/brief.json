@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-29",
+ "format": "feature-spotlight",
+ "selling_point": "S8",
+ "candidates": [
+  "feature-spotlight / S8 / 'One day, drawn by code.': one day, morning to night, told in six hand-drawn shader loops (picked)",
+  "feature-spotlight / S8 / 'No pencil. This ink is code.': plain shader vs the new hand-drawn style (dropped: the reviewer judged it too close to 27 Dec's style-pack Short)",
+  "feature-spotlight / S8 / 'No pencil. This ink is code.': plain shader vs the new hand-drawn style (dropped: the reviewer judged it too close to 27 Dec's style-pack Short)",
+  "feature-spotlight / S8 / 'No pencil. This ink is code.': plain shader vs the new hand-drawn style (dropped: the reviewer judged it too close to 27 Dec's style-pack Short)",
+  "feature-spotlight / S8 / 'No pencil. This ink is code.': plain shader vs the new hand-drawn style (dropped: the reviewer judged it too close to 27 Dec's style-pack Short)",
+  "how-to / S3 / 'Ask Claude for a flipbook: 3 steps': Claude writes a shader and draws it by hand (passed: numbered how-to ran on 25 Dec)",
+  "tip / S7 / 'Slow motion without the stutter': the new in-between frames (passed: no strong recent source, needs real footage)",
+  "myth-vs-fact / S6 / 'Myth: a speed ramp fakes what was recorded' (passed: no news to tie it to, myth-vs-fact ran on 24 Dec)"
+ ],
+ "trend": {
+  "summary": "People are making hand-drawn-looking videos entirely in code with coding agents: several December repositories offer agent skills for ink, scribble, notebook-doodle and doodle-character videos.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "Six original scenes written as shader code, shown in funkbox's handdrawn style: flat washes, ink lines that boil, held drawings. Together they tell one day, morning to night.",
+  "sources": [
+   {
+    "title": "bramwell: ink & scribble animation skill for Claude Code",
+    "url": "https://github.com/iMumd/bramwell",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "sketchnote: hand-drawn notebook explainer videos made in code",
+    "url": "https://github.com/haiderfarooq3/sketchnote",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "doodle-diorama: hand-drawn doodle people in vertical shorts",
+    "url": "https://github.com/mustafamzory8/doodle-diorama",
+    "date": "2026-12-26"
+   }
+  ]
+ },
+ "angle": "A tiny picture story, one day from sunrise to campfire, where every scene is a loop drawn by code in a hand-drawn style.",
+ "hook": "One day, drawn by code.",
+ "novelty": "The first story on the channel: six new hand-drawn scenes in order through a day, with no before/after and no feature list on screen.",
+ "claims": [
+  {
+   "text": "One day, drawn by code: each scene is a plain-text shader file",
+   "fact": "F28"
+  },
+  {
+   "text": "Drawn in funkbox's new handdrawn style: ink lines that boil, drawings held",
+   "fact": "M-commits"
+  },
+  {
+   "text": "Each scene's loop passed the seam check",
+   "fact": "F6"
+  },
+  {
+   "text": "No pencil, no camera, no video model",
+   "fact": "F19, F28"
+  },
+  {
+   "text": "Free and open source, runs on your own computer",
+   "fact": "F1, F2"
+  }
+ ]
+}
