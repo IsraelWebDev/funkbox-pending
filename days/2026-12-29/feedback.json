@@ -7,5 +7,6 @@
   "https://github.com/gouthamgo/doodle-explainer"
  ],
  "effort": "medium",
- "would_enable": "A 'watch it draw itself' Short: each scene sketches itself on the beat, then fills with colour."
+ "would_enable": "A 'watch it draw itself' Short: each scene sketches itself on the beat, then fills with colour.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/140"
 }
