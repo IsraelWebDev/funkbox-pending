@@ -6,5 +6,6 @@
   "https://highlifenorth.com/2026/12/30/how-to-use-ai-to-create-a-vision-board"
  ],
  "effort": "medium",
- "would_enable": "A 'your photos, pinned as a moving vision board' Short from one grid shot."
+ "would_enable": "A 'your photos, pinned as a moving vision board' Short from one grid shot.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/142"
 }
