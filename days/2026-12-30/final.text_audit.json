@@ -1,0 +1,247 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 59,
+      "text": "3 steps:\na moving\nvision board",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3 steps:",
+        "a moving",
+        "vision",
+        "board"
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        59
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "install",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s1",
+      "first_frame": 63,
+      "last_frame": 119,
+      "text": "1. Install funkbox\nfor Claude",
+      "complete_frame": 63,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1. Install",
+        "funkbox",
+        "for Claude"
+      ],
+      "text_exact": true,
+      "frames": [
+        63,
+        119
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "goals",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s2",
+      "first_frame": 123,
+      "last_frame": 179,
+      "text": "2. Tell Claude\nyour goals",
+      "complete_frame": 123,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2. Tell",
+        "Claude",
+        "your goals"
+      ],
+      "text_exact": true,
+      "frames": [
+        123,
+        179
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "shader",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s2b",
+      "first_frame": 183,
+      "last_frame": 239,
+      "text": "It writes each one\nas a shader",
+      "complete_frame": 183,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "It writes",
+        "each one",
+        "as a shader"
+      ],
+      "text_exact": true,
+      "frames": [
+        183,
+        239
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "grow",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "grow",
+      "first_frame": 243,
+      "last_frame": 299,
+      "text": "GROW SOMETHING",
+      "complete_frame": 243,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "GROW",
+        "SOMETHING"
+      ],
+      "text_exact": true,
+      "frames": [
+        243,
+        299
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "read",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "read",
+      "first_frame": 303,
+      "last_frame": 359,
+      "text": "READ MORE",
+      "complete_frame": 303,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "READ MORE"
+      ],
+      "text_exact": true,
+      "frames": [
+        303,
+        359
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "climb",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "climb",
+      "first_frame": 363,
+      "last_frame": 389,
+      "text": "CLIMB HIGHER",
+      "complete_frame": 363,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "CLIMB",
+        "HIGHER"
+      ],
+      "text_exact": true,
+      "frames": [
+        363,
+        389
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "sea",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "sea",
+      "first_frame": 393,
+      "last_frame": 419,
+      "text": "SEE THE SEA",
+      "complete_frame": 393,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "SEE THE",
+        "SEA"
+      ],
+      "text_exact": true,
+      "frames": [
+        393,
+        419
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "year",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "word",
+      "first_frame": 420,
+      "last_frame": 449,
+      "text": "2027",
+      "complete_frame": 420,
+      "opaque_frame": 420,
+      "drawn_lines": [
+        "2027"
+      ],
+      "text_exact": true,
+      "frames": [
+        420,
+        449
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "board",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "s3",
+      "first_frame": 453,
+      "last_frame": 509,
+      "text": "3. Approve the words,\nthen render",
+      "complete_frame": 453,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "3. Approve",
+        "the words,",
+        "then render"
+      ],
+      "text_exact": true,
+      "frames": [
+        453,
+        509
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end",
+      "first_frame": 513,
+      "last_frame": 599,
+      "text": "Free and open source:\nIsraelWebDev/funkbox",
+      "complete_frame": 513,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free and open source:",
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        513,
+        599
+      ]
+    }
+  ]
+}

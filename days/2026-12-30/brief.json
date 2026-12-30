@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-30",
+ "format": "how-to",
+ "selling_point": "S3",
+ "candidates": [
+  "CHOSEN how-to + S3: '3 steps: a moving vision board', Claude writes each 2027 goal as a shader",
+  "use-case + S5: one New Year greeting edit rendered 9:16, 1:1 and 4:5",
+  "whats-new + S1: scenes that draw themselves in (new draw transition), free and open source",
+  "tip + S7: land every cut on the beat of a plain-text song",
+  "trend-reaction + S2: the one-photo '2026 vs 2027' handshake (passed: funkbox does not generate people in motion, L1)"
+ ],
+ "trend": {
+  "summary": "Late December 2026, people are making 2027 vision boards with AI, including video versions built from goal tiles.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video is a moving vision board: four goal cards, each a funkbox shader loop written for today, pinned on cork and shown together as a 2x2 board.",
+  "sources": [
+   {
+    "title": "2027 Vision Board AI Video Generator From 1 Photo",
+    "url": "https://hypeviz.com/effects/2027-vision-board-ai-video/",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "How to use AI to create your 2027 vision board",
+    "url": "https://highlifenorth.com/2026/12/30/how-to-use-ai-to-create-a-vision-board",
+    "date": "2026-12-30"
+   }
+  ]
+ },
+ "angle": "A vision board that moves: ask Claude for each goal as code and funkbox renders the loops into one vertical video, on your own computer.",
+ "hook": "3 steps: a moving vision board",
+ "novelty": "No post has made a vision board: four goals as animated photo cards pinned on cork, assembling into a board, with cards that sketch themselves in.",
+ "claims": [
+  {
+   "text": "funkbox installs from the repo and registers with Claude",
+   "fact": "F4"
+  },
+  {
+   "text": "Claude writes each goal as a shader",
+   "fact": "F28"
+  },
+  {
+   "text": "You approve the words, then render",
+   "fact": "F12"
+  },
+  {
+   "text": "Free and open source at IsraelWebDev/funkbox, runs on your own computer",
+   "fact": "F1, F2"
+  },
+  {
+   "text": "Some cards sketch themselves in with a new draw transition",
+   "fact": "M-commits"
+  },
+  {
+   "text": "All 11 on-screen strings checked exact",
+   "fact": "M-audit"
+  },
+  {
+   "text": "Every cut lands on the beat",
+   "fact": "M-beats"
+  },
+  {
+   "text": "No video model",
+   "fact": "F19"
+  }
+ ]
+}

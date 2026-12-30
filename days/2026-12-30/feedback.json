@@ -1,0 +1,10 @@
+{
+ "observation": "People making 2027 vision boards build them from pictures of their goals, arranged as framed tiles (Polaroid-style in the video versions) and kept as a lock screen or desktop picture. funkbox's split-screen grid takes only video cells with no border, so today's pinned photo cards had to be hand-written in GLSL four times, and a board of still photos cannot be built from a shot list.",
+ "suggestion": "Let reel grid cells take still images as well as videos, and add an optional `frame: \"card\"` on a grid (white photo border with a wider bottom edge, soft shadow, slight tilt), so a folder of goal pictures becomes a pinned vision board in one shot.",
+ "evidence": [
+  "https://hypeviz.com/effects/2027-vision-board-ai-video/",
+  "https://highlifenorth.com/2026/12/30/how-to-use-ai-to-create-a-vision-board"
+ ],
+ "effort": "medium",
+ "would_enable": "A 'your photos, pinned as a moving vision board' Short from one grid shot."
+}

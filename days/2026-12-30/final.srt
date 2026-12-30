@@ -1,0 +1,46 @@
+1
+00:00:00,100 --> 00:00:02,000
+3 steps:
+a moving
+vision board
+
+2
+00:00:02,100 --> 00:00:04,000
+1. Install funkbox
+for Claude
+
+3
+00:00:04,100 --> 00:00:06,000
+2. Tell Claude
+your goals
+
+4
+00:00:06,100 --> 00:00:08,000
+It writes each one
+as a shader
+
+5
+00:00:08,100 --> 00:00:10,000
+GROW SOMETHING
+
+6
+00:00:10,100 --> 00:00:12,000
+READ MORE
+
+7
+00:00:12,100 --> 00:00:13,000
+CLIMB HIGHER
+
+8
+00:00:13,100 --> 00:00:14,000
+SEE THE SEA
+
+9
+00:00:15,100 --> 00:00:17,000
+3. Approve the words,
+then render
+
+10
+00:00:17,100 --> 00:00:20,000
+Free and open source:
+IsraelWebDev/funkbox

@@ -1,0 +1,107 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.0,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "install",
+      "start_s": 2.0,
+      "end_s": 4.0,
+      "kind": "image",
+      "file": "assets/card-install.png",
+      "sha256": "feedaf0f93aacf74e350e2226de0021a749d835e97e52b14ce72e6c1cea1f986",
+      "origin": "supplied"
+    },
+    {
+      "shot": "goals",
+      "start_s": 4.0,
+      "end_s": 6.0,
+      "kind": "video",
+      "file": "assets/look-sea.mp4",
+      "sha256": "92a8c35a5a4d7690db1cd76c03338f6231a2fd2f2065e63b3c7797d27efcaf97",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/sea.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "shader",
+      "start_s": 6.0,
+      "end_s": 8.0,
+      "kind": "video",
+      "file": "assets/look-summit.mp4",
+      "sha256": "7d82c889fd0045a8b65c0b2a628e8d788ba430fe438d7589559c26af4c901561",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/summit.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "grow",
+      "start_s": 8.0,
+      "end_s": 10.0,
+      "kind": "video",
+      "file": "assets/look-grow.mp4",
+      "sha256": "8aaf80ad6f5ee7cfec59a3acfadaf0c64b2b1cdbbc62fb31b9d36fd230926775",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/grow.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "read",
+      "start_s": 10.0,
+      "end_s": 12.0,
+      "kind": "video",
+      "file": "assets/look-read.mp4",
+      "sha256": "3626cb98dc9cd2d0c24ca47ac03eb6c774f849246518caea5379801092f31c7d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/read.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "climb",
+      "start_s": 12.0,
+      "end_s": 13.0,
+      "kind": "video",
+      "file": "assets/look-summit.mp4",
+      "sha256": "7d82c889fd0045a8b65c0b2a628e8d788ba430fe438d7589559c26af4c901561",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/summit.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "sea",
+      "start_s": 13.0,
+      "end_s": 14.0,
+      "kind": "video",
+      "file": "assets/look-sea.mp4",
+      "sha256": "92a8c35a5a4d7690db1cd76c03338f6231a2fd2f2065e63b3c7797d27efcaf97",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/sea.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "year",
+      "start_s": 14.0,
+      "end_s": 15.0,
+      "kind": "funk2",
+      "file": "word.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "board",
+      "start_s": 15.0,
+      "end_s": 17.0,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.0,
+      "end_s": 20.0,
+      "kind": "video",
+      "file": "assets/look-grow.mp4",
+      "sha256": "8aaf80ad6f5ee7cfec59a3acfadaf0c64b2b1cdbbc62fb31b9d36fd230926775",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-30/looks/grow.frag, seed 7, seam: seamless"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Checked: 20.0 s 1080x1920; all 600 frames scanned for blanks, many viewed. lint OK, text audit ok (11 strings exact), no voiceover, no owner_approval. Captions and end card legible and uncut; README code card readable. Claims match FACTS F1/F2/F4/F12/F19/F28; X 223 chars, no URL; YouTube title 50; IG 338, no URL. Trend: both sources fetched (hypeviz updated 12-29, vendor page claiming video tile boards; highlifenorth 12-30, AI still-image boards, no video); video shows the demo; no creator named. Sheets of 12-27/28/29 compared: looks new. Minor, not blocking: near-blank frames at 120-123, 180-183 (start of draw transition), 450-452 (start of board reveal), white flash at 510, all intentional effects; board's lower half stays empty for about 0.8 s; hook and step 3 captions cover parts of the cards, step 2 captions cover the pins; single pinned-card layout recurs across most shots.",
+  "video_sha256": "7a99d5971e0204cd262a84435386522a4fb75f79d6f6489b3f05f8ed3e80d6ad",
+  "caption_sha256": "810c1d7561d1b6a6ecf49789c352102f58186f67c5565b9443df417a3b06b355",
+  "at": "2026-12-30T13:53:06+00:00"
+}

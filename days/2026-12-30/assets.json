@@ -1,0 +1,284 @@
+{
+  "day": "2026-12-30",
+  "seed": 20261230,
+  "assets": [
+    {
+      "id": "song.music",
+      "kind": "music",
+      "path": "song.music.json",
+      "note": "the day's song, boom-bap: dusty drums, a low, steady upright bass, electric piano sevenths, a short vibraphone or guitar hook; 90 BPM, 32 beats, the drop on beat 8 (leave audio.bpm out of reel.json: the beat grid comes from this score)",
+      "bpm": 90,
+      "style": "boom-bap"
+    },
+    {
+      "id": "look-bauhaus",
+      "kind": "video",
+      "path": "assets/look-bauhaus.mp4",
+      "note": "shader loop, a bundled look (promo/looks/), 4 beats at 90 BPM, seed 196, seam checked",
+      "seconds": 2.6667,
+      "look": "bauhaus",
+      "new": false
+    },
+    {
+      "id": "demo-ad",
+      "kind": "video",
+      "path": "assets/demo-ad.mp4",
+      "note": "the GLOWMOP demo ad made with funkbox (23 s, 9:16, has its own captions)",
+      "seconds": 23.4
+    },
+    {
+      "id": "fastsd-scenes",
+      "kind": "image",
+      "path": "assets/fastsd-scenes.jpg",
+      "note": "six FastSD scenes generated on an Intel iGPU",
+      "size": [
+        684,
+        458
+      ]
+    },
+    {
+      "id": "poster-variations",
+      "kind": "image",
+      "path": "assets/poster-variations.jpg",
+      "note": "one poster in four palettes, exact text",
+      "size": [
+        1100,
+        301
+      ]
+    },
+    {
+      "id": "storyboard",
+      "kind": "image",
+      "path": "assets/storyboard.png",
+      "note": "storyboard of the demo ad: one tile per shot",
+      "size": [
+        900,
+        1757
+      ]
+    },
+    {
+      "id": "social-preview",
+      "kind": "image",
+      "path": "assets/social-preview.png",
+      "note": "repo social card",
+      "size": [
+        1280,
+        640
+      ]
+    },
+    {
+      "id": "scene-dog",
+      "kind": "image",
+      "path": "assets/scene-dog.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "scene-machine",
+      "kind": "image",
+      "path": "assets/scene-machine.jpg",
+      "note": "FastSD scene, upscaled",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "card-reel-json",
+      "kind": "image",
+      "path": "assets/card-reel-json.png",
+      "note": "a real shot from the demo ad's shot list (examples/mimic/mimic.reel.json lines 25-36, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/mimic.reel.json:25-36",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9768,
+        0.4823
+      ]
+    },
+    {
+      "id": "card-copy-json",
+      "kind": "image",
+      "path": "assets/card-copy-json.png",
+      "note": "the demo ad's copy deck: every caption comes from here (examples/mimic/copy.json lines 3-18, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/mimic/copy.json:3-18",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.4917
+      ]
+    },
+    {
+      "id": "card-install",
+      "kind": "image",
+      "path": "assets/card-install.png",
+      "note": "the install commands (README.md lines 29-31, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "README.md:29-31",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9547,
+        0.2005
+      ]
+    },
+    {
+      "id": "card-loop-recipe",
+      "kind": "image",
+      "path": "assets/card-loop-recipe.png",
+      "note": "the disco-cat loop recipe (examples/disco_cat.json lines 1-10, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "examples/disco_cat.json:1-10",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.4693
+      ]
+    },
+    {
+      "id": "card-frame-json",
+      "kind": "image",
+      "path": "assets/card-frame-json.png",
+      "note": "a push-in on a screen recording, from the docs (docs/reel.md lines 251-253, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:251-253",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.9715,
+        0.2453
+      ]
+    },
+    {
+      "id": "card-text-exact",
+      "kind": "image",
+      "path": "assets/card-text-exact.png",
+      "note": "how the text audit works, from the docs (docs/reel.md lines 9-11, verbatim). Its text fills text_rect (top part); a caption must not cover or sit beside it: anchor captions at the bottom, and push in only where lint allows",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": "docs/reel.md:9-11",
+      "text_rect": [
+        0.0185,
+        0.0885,
+        0.637,
+        0.4021
+      ]
+    },
+    {
+      "id": "key",
+      "kind": "image",
+      "path": "assets/key.png",
+      "note": "the day's key image: its colours are the day's palette (reel brand.from)"
+    },
+    {
+      "id": "look-sea",
+      "kind": "video",
+      "path": "assets/look-sea.mp4",
+      "note": "shader loop, written for today, 4 beats at 120 BPM, seed 7, seam checked",
+      "seconds": 2.0,
+      "look": "sea",
+      "new": true
+    },
+    {
+      "id": "look-summit",
+      "kind": "video",
+      "path": "assets/look-summit.mp4",
+      "note": "shader loop, written for today, 4 beats at 120 BPM, seed 7, seam checked",
+      "seconds": 2.0,
+      "look": "summit",
+      "new": true
+    },
+    {
+      "id": "look-grow",
+      "kind": "video",
+      "path": "assets/look-grow.mp4",
+      "note": "shader loop, written for today, 4 beats at 120 BPM, seed 7, seam checked",
+      "seconds": 2.0,
+      "look": "grow",
+      "new": true
+    },
+    {
+      "id": "look-read",
+      "kind": "video",
+      "path": "assets/look-read.mp4",
+      "note": "shader loop, written for today, 4 beats at 120 BPM, seed 7, seam checked",
+      "seconds": 2.0,
+      "look": "read",
+      "new": true
+    }
+  ],
+  "bpm": 120,
+  "music": {
+    "style": "french-house",
+    "note": "French house: four-on-the-floor, off-beat hats, a bouncing synth bass and brass stabs",
+    "seed": 20261230,
+    "bpm": 120,
+    "key": "C",
+    "scale": "minor",
+    "beats": 40,
+    "seconds": 20.0,
+    "sections": [
+      {
+        "name": "intro",
+        "at_beat": 0,
+        "beats": 8,
+        "at_s": 0.0
+      },
+      {
+        "name": "drop",
+        "at_beat": 8,
+        "beats": 12,
+        "at_s": 4.0
+      },
+      {
+        "name": "break",
+        "at_beat": 20,
+        "beats": 4,
+        "at_s": 10.0
+      },
+      {
+        "name": "drop2",
+        "at_beat": 24,
+        "beats": 12,
+        "at_s": 12.0
+      },
+      {
+        "name": "end",
+        "at_beat": 36,
+        "beats": 4,
+        "at_s": 18.0
+      }
+    ],
+    "tune": [
+      "^5/16! ~ ^8 ~ r r ^8 ~ ^10 ~ ~ r ^8 r r r",
+      "^3/16! ~ ~ ^4 ^3 r ^3 ~ r ^5 ^4 r ^5 ~ ^6 r",
+      "^6/16! ~ ^8 ~ r r ^6 ~ ^6 ~ ~ r ^3 r r r",
+      "^6/16! ~ ~ ^7 ^6 ~ r r ^6 ~ ^4 ~ ^8 ~ ~ ~"
+    ]
+  },
+  "key_image": "assets/key.png"
+}

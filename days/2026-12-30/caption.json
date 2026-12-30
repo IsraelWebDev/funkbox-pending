@@ -1,0 +1,20 @@
+{
+ "youtube": {
+  "title": "3 steps: a vision board that moves, made with code",
+  "description": "3 steps: a moving vision board for 2027.\nInstall funkbox for Claude, tell Claude your goals (it writes each one as a shader), approve the words and render. No video model.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "vision board",
+   "2027",
+   "creative coding",
+   "shaders",
+   "claude",
+   "open source"
+  ]
+ },
+ "x": {
+  "text": "3 steps: a vision board that moves.\n\n1. Install funkbox for Claude\n2. Tell Claude your goals; it writes each as a shader\n3. Approve the words, render\n\nFree and open source: IsraelWebDev/funkbox\n\n#visionboard2027 #ClaudeCode"
+ },
+ "instagram": {
+  "text": "3 steps: a vision board that moves.\n1. Install funkbox for Claude. 2. Tell Claude your goals: it writes each one as a shader. 3. Approve the words and render. No video model.\nFree and open source, on your own computer: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#visionboard2027 #visionboard #creativecoding #shaderart #opensource"
+ }
+}

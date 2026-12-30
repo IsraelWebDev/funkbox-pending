@@ -1,0 +1,93 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 120.0,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 0.0,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "install",
+      "frame": 60,
+      "time_s": 2.0,
+      "beat_s": 2.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "goals",
+      "frame": 120,
+      "time_s": 4.0,
+      "beat_s": 4.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "shader",
+      "frame": 180,
+      "time_s": 6.0,
+      "beat_s": 6.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "grow",
+      "frame": 240,
+      "time_s": 8.0,
+      "beat_s": 8.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "read",
+      "frame": 300,
+      "time_s": 10.0,
+      "beat_s": 10.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "climb",
+      "frame": 360,
+      "time_s": 12.0,
+      "beat_s": 12.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "sea",
+      "frame": 390,
+      "time_s": 13.0,
+      "beat_s": 13.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "year",
+      "frame": 420,
+      "time_s": 14.0,
+      "beat_s": 14.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "board",
+      "frame": 450,
+      "time_s": 15.0,
+      "beat_s": 15.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 510,
+      "time_s": 17.0,
+      "beat_s": 17.0,
+      "offset_ms": 0.0,
+      "ok": true
+    }
+  ]
+}
