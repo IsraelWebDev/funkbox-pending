@@ -7,5 +7,6 @@
   "https://renoise.ai/features/2026-to-2027-video"
  ],
  "effort": "medium",
- "would_enable": "A Short that writes any name or word in sand, neon and soup from one line of the recipe, every letter checked by the text audit."
+ "would_enable": "A Short that writes any name or word in sand, neon and soup from one line of the recipe, every letter checked by the text audit.",
+ "pr": "https://github.com/IsraelWebDev/funkbox/pull/144"
 }
