@@ -1,0 +1,11 @@
+{
+ "observation": "In 2026-to-2027 videos the digits are the hard part: Synclip tells makers to zoom in and check every digit before generating, and Nenis suggests turning the years off and adding two text layers in an editor when they come out wrong. The good-looking versions have numbers that belong to the scene (fire, snow, neon). In funkbox a shader could not receive typed text, so today's sand, neon and noodle digits had to be written by hand as GLSL curves, and the text audit cannot see them.",
+ "suggestion": "Let a shader layer's `channels` list take typed text as well as image paths: {\"text\": \"2027\", \"font\": \"Rubik:800\"} arrives in iChannel1..3 as the exact, audited letters plus a distance field, so any shader can carve, light or float real words.",
+ "evidence": [
+  "https://synclip.ai/blog/goodbye-2026-welcome-2027-ai-trend-synclip",
+  "https://nenis.ai/blog/new-year-transition-video",
+  "https://renoise.ai/features/2026-to-2027-video"
+ ],
+ "effort": "medium",
+ "would_enable": "A Short that writes any name or word in sand, neon and soup from one line of the recipe, every letter checked by the text audit."
+}

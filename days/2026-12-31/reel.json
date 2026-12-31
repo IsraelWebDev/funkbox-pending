@@ -1,0 +1,328 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#ffb020",
+  "secondary": "#14101c",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/look-neon.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   },
+   "annotations": [
+    {
+     "type": "arrow",
+     "points": [
+      [
+       0.62,
+       0.8
+      ],
+      [
+       0.84,
+       0.655
+      ]
+     ],
+     "start": 0.25,
+     "end": 1.0
+    }
+   ]
+  },
+  {
+   "id": "dash",
+   "source": {
+    "video": "assets/look-odometer.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "dash",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "left",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "beach",
+   "source": {
+    "video": "assets/look-beach.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "beach",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "soup",
+   "source": {
+    "video": "assets/look-soup.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "soup",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "right",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "four",
+   "source": {
+    "pad": "#0b0b12",
+    "grid": {
+     "cols": 2,
+     "rows": 2,
+     "gap": 0.012,
+     "cells": [
+      {
+       "video": "assets/look-neon.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-beach.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-soup.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-odometer.mp4",
+       "fit": "cover"
+      }
+     ]
+    }
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "four",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "code",
+   "source": {
+    "image": "assets/card-seven.png"
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "code",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "none",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "count",
+   "source": {
+    "color": "#e8321f"
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "countdown": {
+    "from": 2020,
+    "to": 2027,
+    "every": "beats:0.5"
+   }
+  },
+  {
+   "id": "drum",
+   "source": {
+    "video": "assets/look-odometer.mp4",
+    "loop": true,
+    "trim": [
+     0.7,
+     2.7
+    ]
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.12,
+     0.25,
+     0.76,
+     0.75
+    ],
+    "at": [
+     0,
+     0.8
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "noodle",
+   "source": {
+    "video": "assets/look-soup.mp4",
+    "loop": true,
+    "trim": [
+     1.45,
+     3.4
+    ]
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "free1",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "sand",
+   "source": {
+    "video": "assets/look-beach.mp4",
+    "loop": true,
+    "trim": [
+     1.45,
+     3.4
+    ]
+   },
+   "duration": "beats:2",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "free2",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "sign",
+   "source": {
+    "video": "assets/look-odometer.mp4",
+    "loop": true,
+    "trim": [
+     1.45,
+     3.4
+    ]
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "free3",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "video": "assets/look-neon.mp4",
+    "loop": true,
+    "trim": [
+     1.45,
+     3.4
+    ]
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "end",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  }
+ ]
+}

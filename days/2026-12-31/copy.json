@@ -1,0 +1,34 @@
+{
+ "lines": {
+  "hook": {
+   "text": "Make the 6 a 7."
+  },
+  "dash": {
+   "text": "On the dash."
+  },
+  "beach": {
+   "text": "On the beach."
+  },
+  "soup": {
+   "text": "In the soup."
+  },
+  "four": {
+   "text": "No video model."
+  },
+  "code": {
+   "text": "That 7 is code."
+  },
+  "free1": {
+   "text": "No sign-up."
+  },
+  "free2": {
+   "text": "No credits."
+  },
+  "free3": {
+   "text": "Runs locally."
+  },
+  "end": {
+   "text": "Free and open source:\nIsraelWebDev/funkbox"
+  }
+ }
+}

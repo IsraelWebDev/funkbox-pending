@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-31",
+ "format": "trend-reaction",
+ "selling_point": "S1",
+ "candidates": [
+  "CHOSEN trend-reaction S1: the 2026-to-2027 number change (genre), made as four code-drawn scenes - 'Make the 6 a 7.'",
+  "behind-the-scenes S2: how long a 2027 scene takes to draw on 4 CPU cores - 'Four cores drew this midnight' (close to the 12-24 no-GPU myth)",
+  "use-case S5: one New Year greeting in four feed shapes - 'One greeting, four feeds' (four shapes already shown 12-20)",
+  "whats-new S11: photo cards in split screens, the commit since the last promo - 'Your photos, pinned' (S11 rested only since 12-27, and it is yesterday's vision board again)"
+ ],
+ "trend": {
+  "summary": "For New Year's Eve people are making short vertical videos where the number 2026 changes into 2027, with AI generators or with editing overlays.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The video itself makes the change four times, each in a scene funkbox rendered from a shader written today: a neon 6 goes dark and a 7 lights, an odometer drum rolls, a wave rewrites the sand, a noodle 6 sinks and a 7 floats up.",
+  "sources": [
+   {
+    "title": "2026 to 2027 Video: AI Transition From a Photo (Renoise, last reviewed 28 Dec)",
+    "url": "https://renoise.ai/features/2026-to-2027-video",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "How to Make a 2026 to 2027 Transition Video (XYAA Edits)",
+    "url": "https://www.xyaaedits.com/2026/12/how-to-make-2026-to-2027-transition.html",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "Goodbye 2026, Welcome 2027 AI Trend (Synclip)",
+    "url": "https://synclip.ai/blog/goodbye-2026-welcome-2027-ai-trend-synclip",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "How to Make the 2026 to 2027 Fire Transition (Nenis Journal)",
+    "url": "https://nenis.ai/blog/new-year-transition-video",
+    "date": "2026-12-20"
+   }
+  ]
+ },
+ "angle": "The year change as four small physical gags, neon, odometer, tide and noodle soup, each drawn by one plain-text shader file, with no account and no credits.",
+ "hook": "Make the 6 a 7.",
+ "novelty": "The number change itself has not been shown: the 12-25 countdown used captions over fireworks. New are digits that belong to the scene (glass tube, drum, wet sand, noodles) and a change inside each picture.",
+ "claims": [
+  {
+   "text": "No video model",
+   "fact": "F19"
+  },
+  {
+   "text": "No camera",
+   "fact": "F19"
+  },
+  {
+   "text": "That 7 is code / each scene is one plain-text shader file",
+   "fact": "F28"
+  },
+  {
+   "text": "No sign-up",
+   "fact": "F2"
+  },
+  {
+   "text": "No credits",
+   "fact": "F2"
+  },
+  {
+   "text": "Runs locally, on your own computer",
+   "fact": "F2"
+  },
+  {
+   "text": "Free and open source",
+   "fact": "F1"
+  },
+  {
+   "text": "Made with funkbox",
+   "fact": "F18"
+  }
+ ]
+}

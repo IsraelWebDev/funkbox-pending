@@ -1,0 +1,379 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 57,
+      "text": "Make the 6 a 7.",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Make the 6",
+        "a 7."
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        57
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "dash",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "dash",
+      "first_frame": 61,
+      "last_frame": 115,
+      "text": "On the dash.",
+      "complete_frame": 61,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "On the",
+        "dash."
+      ],
+      "text_exact": true,
+      "frames": [
+        61,
+        115
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "beach",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "beach",
+      "first_frame": 119,
+      "last_frame": 173,
+      "text": "On the beach.",
+      "complete_frame": 119,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "On the",
+        "beach."
+      ],
+      "text_exact": true,
+      "frames": [
+        119,
+        173
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "soup",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "soup",
+      "first_frame": 177,
+      "last_frame": 231,
+      "text": "In the soup.",
+      "complete_frame": 177,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "In the soup."
+      ],
+      "text_exact": true,
+      "frames": [
+        177,
+        231
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "four",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "four",
+      "first_frame": 235,
+      "last_frame": 289,
+      "text": "No video model.",
+      "complete_frame": 235,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No video",
+        "model."
+      ],
+      "text_exact": true,
+      "frames": [
+        235,
+        289
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "code",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code",
+      "first_frame": 293,
+      "last_frame": 347,
+      "text": "That 7 is code.",
+      "complete_frame": 293,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "That 7 is",
+        "code."
+      ],
+      "text_exact": true,
+      "frames": [
+        293,
+        347
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "0",
+      "copy_id": null,
+      "first_frame": 348,
+      "last_frame": 354,
+      "text": "2020",
+      "complete_frame": 348,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2020"
+      ],
+      "text_exact": true,
+      "frames": [
+        348,
+        354
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "1",
+      "copy_id": null,
+      "first_frame": 355,
+      "last_frame": 362,
+      "text": "2021",
+      "complete_frame": 355,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2021"
+      ],
+      "text_exact": true,
+      "frames": [
+        355,
+        362
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "2",
+      "copy_id": null,
+      "first_frame": 363,
+      "last_frame": 369,
+      "text": "2022",
+      "complete_frame": 363,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2022"
+      ],
+      "text_exact": true,
+      "frames": [
+        363,
+        369
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "3",
+      "copy_id": null,
+      "first_frame": 370,
+      "last_frame": 376,
+      "text": "2023",
+      "complete_frame": 370,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2023"
+      ],
+      "text_exact": true,
+      "frames": [
+        370,
+        376
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "4",
+      "copy_id": null,
+      "first_frame": 377,
+      "last_frame": 383,
+      "text": "2024",
+      "complete_frame": 377,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2024"
+      ],
+      "text_exact": true,
+      "frames": [
+        377,
+        383
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "5",
+      "copy_id": null,
+      "first_frame": 384,
+      "last_frame": 391,
+      "text": "2025",
+      "complete_frame": 384,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2025"
+      ],
+      "text_exact": true,
+      "frames": [
+        384,
+        391
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "6",
+      "copy_id": null,
+      "first_frame": 392,
+      "last_frame": 398,
+      "text": "2026",
+      "complete_frame": 392,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2026"
+      ],
+      "text_exact": true,
+      "frames": [
+        392,
+        398
+      ]
+    },
+    {
+      "kind": "countdown",
+      "shot": "count",
+      "slot": "countdown",
+      "instance": "7",
+      "copy_id": null,
+      "first_frame": 399,
+      "last_frame": 405,
+      "text": "2027",
+      "complete_frame": 399,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "2027"
+      ],
+      "text_exact": true,
+      "frames": [
+        399,
+        405
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "noodle",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "free1",
+      "first_frame": 438,
+      "last_frame": 464,
+      "text": "No sign-up.",
+      "complete_frame": 438,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No sign-up."
+      ],
+      "text_exact": true,
+      "frames": [
+        438,
+        464
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "sand",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "free2",
+      "first_frame": 468,
+      "last_frame": 493,
+      "text": "No credits.",
+      "complete_frame": 468,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "No credits."
+      ],
+      "text_exact": true,
+      "frames": [
+        468,
+        493
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "sign",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "free3",
+      "first_frame": 497,
+      "last_frame": 522,
+      "text": "Runs locally.",
+      "complete_frame": 497,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Runs",
+        "locally."
+      ],
+      "text_exact": true,
+      "frames": [
+        497,
+        522
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end",
+      "first_frame": 526,
+      "last_frame": 580,
+      "text": "Free and open source:\nIsraelWebDev/funkbox",
+      "complete_frame": 526,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free and open source:",
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        526,
+        580
+      ]
+    }
+  ]
+}

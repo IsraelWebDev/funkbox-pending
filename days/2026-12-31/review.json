@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Viewed about 60 frames incl. cuts: 19.4 s, 1080x1920, captions legible and settled inside frame, end card readable, no glitches (single white frame at the flash cut is the transition). Text audit ok (18 strings), lint OK, no voiceover. Claims match F1/F2/F18/F19/F28; each of the 4 scenes is one .frag file per its recipe, and the code card matches looks/soup.frag. Trend (genre): all 4 sources fetched, dated 20-28 Dec, describe 2026-to-2027 change videos; they are tool guides/product pages, and the brief claims no more; the video itself makes the change in 4 scenes. X text 245 chars no URL, title 53, Instagram 337 no URL; spelling clean. Look differs from the 28, 29 and 30 Dec sheets and from the 25 Dec countdown. Minor, not blocking: the same four loops return in the second half; 'dash.' caption touches the gauge rim.",
+  "video_sha256": "d248b1fe8bc2627f74430c26f0092c87ec52c2c81b003548d16567ac9b61f468",
+  "caption_sha256": "a456c121ac2924b1f8ab74903e75ee9e1a95365e52843c302dc2ec5ac01bfdc7",
+  "at": "2026-12-31T13:49:47+00:00"
+}

@@ -1,0 +1,139 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 1.933,
+      "kind": "video",
+      "file": "assets/look-neon.mp4",
+      "sha256": "ff52d02d51b8566ab48e4c800075fa019013ae1a2f54b167a53df82b027ed08e",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/neon.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "dash",
+      "start_s": 1.933,
+      "end_s": 3.867,
+      "kind": "video",
+      "file": "assets/look-odometer.mp4",
+      "sha256": "646f66fd077fddf1a8c940ae37f1da62896bd028c476b17d38ae63803d1f757b",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/odometer.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "beach",
+      "start_s": 3.867,
+      "end_s": 5.8,
+      "kind": "video",
+      "file": "assets/look-beach.mp4",
+      "sha256": "dbca9e717b5f4c181c17ca7efc497096a60618ea319cd89c4bdb3bd4dd10e2e8",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/beach.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "soup",
+      "start_s": 5.8,
+      "end_s": 7.733,
+      "kind": "video",
+      "file": "assets/look-soup.mp4",
+      "sha256": "2d527c09a75b609a0f6a6ded2e4fb476fce80aaf26dc559c5d6005bd912a6433",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/soup.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "four",
+      "start_s": 7.733,
+      "end_s": 9.667,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "code",
+      "start_s": 9.667,
+      "end_s": 11.6,
+      "kind": "image",
+      "file": "assets/card-seven.png",
+      "sha256": "5da1b1bab2551fd3f0938d0c3a3f974a5042f3048eb9941c4a7ebde501911c66",
+      "origin": "supplied"
+    },
+    {
+      "shot": "count",
+      "start_s": 11.6,
+      "end_s": 13.533,
+      "kind": "color",
+      "origin": "solid colour #e8321f"
+    },
+    {
+      "shot": "drum",
+      "start_s": 13.533,
+      "end_s": 14.5,
+      "kind": "video",
+      "file": "assets/look-odometer.mp4",
+      "sha256": "646f66fd077fddf1a8c940ae37f1da62896bd028c476b17d38ae63803d1f757b",
+      "trim": [
+        0.7,
+        2.7
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/odometer.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "noodle",
+      "start_s": 14.5,
+      "end_s": 15.5,
+      "kind": "video",
+      "file": "assets/look-soup.mp4",
+      "sha256": "2d527c09a75b609a0f6a6ded2e4fb476fce80aaf26dc559c5d6005bd912a6433",
+      "trim": [
+        1.45,
+        3.4
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/soup.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "sand",
+      "start_s": 15.5,
+      "end_s": 16.467,
+      "kind": "video",
+      "file": "assets/look-beach.mp4",
+      "sha256": "dbca9e717b5f4c181c17ca7efc497096a60618ea319cd89c4bdb3bd4dd10e2e8",
+      "trim": [
+        1.45,
+        3.4
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/beach.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "sign",
+      "start_s": 16.467,
+      "end_s": 17.433,
+      "kind": "video",
+      "file": "assets/look-odometer.mp4",
+      "sha256": "646f66fd077fddf1a8c940ae37f1da62896bd028c476b17d38ae63803d1f757b",
+      "trim": [
+        1.45,
+        3.4
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/odometer.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.433,
+      "end_s": 19.367,
+      "kind": "video",
+      "file": "assets/look-neon.mp4",
+      "sha256": "ff52d02d51b8566ab48e4c800075fa019013ae1a2f54b167a53df82b027ed08e",
+      "trim": [
+        1.45,
+        3.4
+      ],
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2026-12-31/looks/neon.frag, seed 7, seam: seamless"
+    }
+  ]
+}
