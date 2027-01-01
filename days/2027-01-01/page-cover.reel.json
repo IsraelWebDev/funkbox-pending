@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_area": "reels"
+  },
+  "brand": {
+    "primary": "#e02a24",
+    "secondary": "#0b0b12",
+    "text": "#ffffff",
+    "font_caption": "Rubik:900",
+    "font_display": "Rubik:900"
+  },
+  "copy": "copy.json",
+  "audio": {
+    "voiceover": false
+  },
+  "theme": "cover",
+  "shots": [
+    {
+      "id": "cover",
+      "duration": 4.5,
+      "source": {
+        "image": "assets/cover.png"
+      },
+      "caption": {
+        "copy_id": "c_head"
+      },
+      "theme_tag": "c_mast"
+    }
+  ]
+}

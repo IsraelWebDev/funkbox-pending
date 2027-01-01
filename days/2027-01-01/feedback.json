@@ -1,0 +1,10 @@
+{
+ "observation": "Creators making video with Claude Code are choosing the look by seeing it first: the claude-video-2 skill opens a browser gallery of 21 looks and has the user pick one, and animation-styles redraws one short film in 39 styles so people can compare. funkbox now has 11 reel themes, but choosing one means editing the reel and making the pictures again for each.",
+ "suggestion": "Add `--themes all` (or a comma list) to `funkbox reel pictures`, and a `themes` argument to the reel_pictures MCP tool: draw the reel's own first page in every theme and write one labelled contact sheet, so a creator picks a theme from one picture of their own words and photo.",
+ "evidence": [
+  "https://github.com/ItsssssJack/claude-video-2",
+  "https://github.com/deenukhan/animation-styles"
+ ],
+ "effort": "small",
+ "would_enable": "A tip promo: one photo and one line, seen in 11 designs on a single sheet."
+}

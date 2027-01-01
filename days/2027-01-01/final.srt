@@ -1,0 +1,21 @@
+1
+00:00:11,000 --> 00:00:13,100
+1 word picks
+the page
+
+2
+00:00:13,200 --> 00:00:14,167
+Every photo here
+
+3
+00:00:14,267 --> 00:00:15,267
+is drawn by code
+
+4
+00:00:15,367 --> 00:00:17,467
+4 new page themes
+
+5
+00:00:17,567 --> 00:00:19,633
+Free and open source:
+IsraelWebDev/funkbox

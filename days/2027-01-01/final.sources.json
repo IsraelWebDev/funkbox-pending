@@ -1,0 +1,102 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.167,
+      "kind": "video",
+      "file": "assets/page-menu.mp4",
+      "sha256": "a20b27d43e43e5747be0a0026d4cb9de4171a2214ccfae8a6509d1820ff3dc4e",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "prices",
+      "start_s": 2.167,
+      "end_s": 4.367,
+      "kind": "video",
+      "file": "assets/page-menu.mp4",
+      "sha256": "a20b27d43e43e5747be0a0026d4cb9de4171a2214ccfae8a6509d1820ff3dc4e",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "ticket",
+      "start_s": 4.367,
+      "end_s": 6.533,
+      "kind": "video",
+      "file": "assets/page-event.mp4",
+      "sha256": "91fb8d210283a41a6a34d63ab0fbc0e758fe8a5831449178e01ea7f2ba0d28b1",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "magazine",
+      "start_s": 6.533,
+      "end_s": 8.733,
+      "kind": "video",
+      "file": "assets/page-cover.mp4",
+      "sha256": "a4f8394ca7cc89902b2b3f2eb9b854cddc87f95af9d3084a3a4489f0b4c760ea",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "wall",
+      "start_s": 8.733,
+      "end_s": 10.9,
+      "kind": "video",
+      "file": "assets/page-collage.mp4",
+      "sha256": "fffc03277313f9e02a9eac1d36a7070b92e2afb9c865b9d3f5246dc8243f5318",
+      "loop": true,
+      "origin": "supplied"
+    },
+    {
+      "shot": "word",
+      "start_s": 10.9,
+      "end_s": 13.1,
+      "kind": "image",
+      "file": "assets/card-theme.png",
+      "sha256": "e9744d2c4fd5492c446afc9a65c205f2aa355449c2ef34fbfa6af1c4c6ac63a4",
+      "origin": "supplied"
+    },
+    {
+      "shot": "street",
+      "start_s": 13.1,
+      "end_s": 14.167,
+      "kind": "video",
+      "file": "assets/look-street.mp4",
+      "sha256": "278fa1b0c06c7358ddfeb9a559117bf72a43ec85d8afd55792c868197071ca29",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-01/looks/street.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "glass",
+      "start_s": 14.167,
+      "end_s": 15.267,
+      "kind": "video",
+      "file": "assets/look-window.mp4",
+      "sha256": "6fda12f5f6e4f791c1842fca9f514020f7ae262702e1a29afe8882c7754f7d9d",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-01/looks/window.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "four",
+      "start_s": 15.267,
+      "end_s": 17.467,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "end",
+      "start_s": 17.467,
+      "end_s": 19.633,
+      "kind": "video",
+      "file": "assets/look-hero.mp4",
+      "sha256": "adc88d76dbdc7ced39daba05d3a08947ef5942e6e7118e1068e75884532721f3",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-01/looks/hero.frag, seed 7, seam: seamless"
+    }
+  ]
+}

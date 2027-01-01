@@ -1,0 +1,77 @@
+{
+  "day": "2027-01-01",
+  "measured_at": "2027-01-01T13:51:17Z",
+  "facts": {
+    "M-machine": {
+      "value": {
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+        "cores": 4,
+        "opengl": "software only: renders work but are slower",
+        "gpu": false
+      },
+      "say": "a 4-core CPU with no GPU (software OpenGL)"
+    },
+    "M-tools": {
+      "value": 60,
+      "say": "Claude drives it through 60 MCP tools"
+    },
+    "M-presets": {
+      "value": 12,
+      "say": "12 ready-made loop looks"
+    },
+    "M-shaders": {
+      "value": 13,
+      "say": "13 shader effects to layer"
+    },
+    "M-tests": {
+      "value": 2012,
+      "say": "2012 automated tests in the repo"
+    },
+    "M-commits": {
+      "value": [
+        "8451309 themes: tall pages trim wide photos so elegant, warm, playful and proof fill more",
+        "011d114 Let a reel restyle its theme, and an app add or replace themes",
+        "213679f Add the menu, event, cover and collage video themes",
+        "702ce88 loops: typed text in a shader's channels, with a distance field (textAt)"
+      ],
+      "say": "changes since the last promo: themes: tall pages trim wide photos so elegant, warm, playful and proof fill more; Let a reel restyle its theme, and an app add or replace themes; Add the menu, event, cover and collage video themes; loops: typed text in a shader's channels, with a distance field (textAt)"
+    },
+    "M-video": {
+      "value": {
+        "seconds": 19.63,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0
+      },
+      "say": "20 seconds, 1080x1920"
+    },
+    "M-audit": {
+      "value": {
+        "strings": 5,
+        "spoken": 0,
+        "ok": true
+      },
+      "say": "the text audit checked 5 on-screen strings: all exact"
+    },
+    "M-beats": {
+      "value": {
+        "cuts": 9,
+        "bpm": 109.99,
+        "grid": "score",
+        "max_offset_ms": 15.1,
+        "within_ms": 16,
+        "ok": true
+      },
+      "say": "every cut lands within 16 ms of the beat (9 cuts at 110 BPM)"
+    },
+    "M-render": {
+      "value": {
+        "seconds": 45.7,
+        "frames": 589,
+        "under": 50
+      },
+      "say": "this video rendered in 46 seconds on a 4-core CPU with no GPU (software OpenGL)",
+      "say_rough": "this video rendered in under 50 seconds on a 4-core CPU with no GPU (software OpenGL)"
+    }
+  }
+}

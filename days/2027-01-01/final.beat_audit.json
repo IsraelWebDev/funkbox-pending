@@ -1,0 +1,85 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 109.99,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 15.1,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "prices",
+      "frame": 65,
+      "time_s": 2.1667,
+      "beat_s": 2.1818,
+      "offset_ms": -15.1,
+      "ok": true
+    },
+    {
+      "cut": "ticket",
+      "frame": 131,
+      "time_s": 4.3667,
+      "beat_s": 4.3636,
+      "offset_ms": 3.1,
+      "ok": true
+    },
+    {
+      "cut": "magazine",
+      "frame": 196,
+      "time_s": 6.5333,
+      "beat_s": 6.5455,
+      "offset_ms": -12.2,
+      "ok": true
+    },
+    {
+      "cut": "wall",
+      "frame": 262,
+      "time_s": 8.7333,
+      "beat_s": 8.7273,
+      "offset_ms": 6.0,
+      "ok": true
+    },
+    {
+      "cut": "word",
+      "frame": 327,
+      "time_s": 10.9,
+      "beat_s": 10.9091,
+      "offset_ms": -9.1,
+      "ok": true
+    },
+    {
+      "cut": "street",
+      "frame": 393,
+      "time_s": 13.1,
+      "beat_s": 13.0909,
+      "offset_ms": 9.1,
+      "ok": true
+    },
+    {
+      "cut": "glass",
+      "frame": 425,
+      "time_s": 14.1667,
+      "beat_s": 14.1818,
+      "offset_ms": -15.1,
+      "ok": true
+    },
+    {
+      "cut": "four",
+      "frame": 458,
+      "time_s": 15.2667,
+      "beat_s": 15.2727,
+      "offset_ms": -6.0,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 524,
+      "time_s": 17.4667,
+      "beat_s": 17.4545,
+      "offset_ms": 12.2,
+      "ok": true
+    }
+  ]
+}

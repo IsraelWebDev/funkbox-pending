@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-01",
+ "format": "whats-new",
+ "selling_point": "S11",
+ "candidates": [
+  "whats-new + S11 + 'This video is a menu': the four page themes merged since the last promo (menu, event, cover, collage), shown on one made-up umbrella shop (picked)",
+  "feature-spotlight + S4 + 'Carve real words in sand': typed text as a shader channel with the letters audited (passed: two of the last days already showed letters inside scenes)",
+  "tip + S5 + 'One page, tall, square and wide': the same themed page laid out for each shape (passed: close to the one-edit-four-shapes how-to of 20 December)",
+  "myth-vs-fact + S2 + 'Myth: video needs a graphics card' (passed: the same myth ran on 24 December)"
+ ],
+ "trend": null,
+ "angle": "A video can be laid out like a printed page. The four page themes added since the last promo turn one made-up umbrella shop's pictures into a menu, a ticket, a magazine cover and a photo wall, and the word that picks each is shown in the real file.",
+ "hook": "This video is a menu",
+ "novelty": "Designed pages with their own type instead of full-bleed loops with captions on top; the page headings themselves say what the page became. None of the last posts showed video themes.",
+ "claims": [
+  {
+   "text": "4 new page themes: menu, event, cover, collage",
+   "fact": "M-commits"
+  },
+  {
+   "text": "One word picks the page (the theme line of the real page-menu.reel.json on screen)",
+   "fact": "M-commits, F18"
+  },
+  {
+   "text": "Every photo here is drawn by code",
+   "fact": "F28"
+  },
+  {
+   "text": "Free and open source: IsraelWebDev/funkbox",
+   "fact": "F1"
+  },
+  {
+   "text": "runs on your own computer",
+   "fact": "F2"
+  }
+ ]
+}

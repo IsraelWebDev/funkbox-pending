@@ -1,0 +1,118 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "word",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "one",
+      "first_frame": 330,
+      "last_frame": 392,
+      "text": "1 word picks\nthe page",
+      "complete_frame": 330,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "1 word",
+        "picks",
+        "the page"
+      ],
+      "text_exact": true,
+      "frames": [
+        330,
+        392
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "street",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code1",
+      "first_frame": 396,
+      "last_frame": 424,
+      "text": "Every photo here",
+      "complete_frame": 396,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Every",
+        "photo here"
+      ],
+      "text_exact": true,
+      "frames": [
+        396,
+        424
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "glass",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code2",
+      "first_frame": 428,
+      "last_frame": 457,
+      "text": "is drawn by code",
+      "complete_frame": 428,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "is drawn by",
+        "code"
+      ],
+      "text_exact": true,
+      "frames": [
+        428,
+        457
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "four",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "four",
+      "first_frame": 461,
+      "last_frame": 523,
+      "text": "4 new page themes",
+      "complete_frame": 461,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "4 new page",
+        "themes"
+      ],
+      "text_exact": true,
+      "frames": [
+        461,
+        523
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end",
+      "first_frame": 527,
+      "last_frame": 588,
+      "text": "Free and open source:\nIsraelWebDev/funkbox",
+      "complete_frame": 527,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free and open source:",
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        527,
+        588
+      ]
+    }
+  ]
+}

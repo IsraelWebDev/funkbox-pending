@@ -1,0 +1,258 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#e02a24",
+  "secondary": "#0b0b12",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/page-menu.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "prices",
+   "source": {
+    "video": "assets/page-menu.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.03,
+     0.36,
+     0.94,
+     0.42
+    ],
+    "at": [
+     0,
+     0.45
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "ticket",
+   "source": {
+    "video": "assets/page-event.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "magazine",
+   "source": {
+    "video": "assets/page-cover.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.04,
+     0.04,
+     0.92,
+     0.92
+    ],
+    "at": [
+     0,
+     1
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "wall",
+   "source": {
+    "video": "assets/page-collage.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "word",
+   "source": {
+    "image": "assets/card-theme.png"
+   },
+   "duration": "beats:4",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "one",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "bottom",
+    "fly": "up",
+    "fly_seconds": 0.22
+   },
+   "annotations": [
+    {
+     "type": "arrow",
+     "points": [
+      [
+       0.72,
+       0.2
+      ],
+      [
+       0.46,
+       0.108
+      ]
+     ],
+     "start": 0.3
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "source": {
+    "video": "assets/look-street.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "code1",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "glass",
+   "source": {
+    "video": "assets/look-window.mp4",
+    "loop": true
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "code2",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "four",
+   "source": {
+    "pad": "#e02a24",
+    "grid": {
+     "cols": 2,
+     "rows": 2,
+     "gap": 0.02,
+     "reveal": "sequence",
+     "stagger": "beats:0.5",
+     "cells": [
+      {
+       "video": "assets/page-menu.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/page-event.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/page-cover.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/page-collage.mp4",
+       "fit": "cover"
+      }
+     ]
+    }
+   },
+   "duration": "beats:4",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "four",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "up",
+    "fly_seconds": 0.22
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "video": "assets/look-hero.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "end",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.22
+   }
+  }
+ ]
+}

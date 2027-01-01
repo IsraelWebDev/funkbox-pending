@@ -1,0 +1,55 @@
+{
+ "lines": {
+  "m_head": {
+   "text": "This video is a menu"
+  },
+  "m1": {
+   "text": "Red stripe $24"
+  },
+  "m2": {
+   "text": "Sunny yellow $22"
+  },
+  "m3": {
+   "text": "Harbour teal $22"
+  },
+  "m4": {
+   "text": "Small repairs $6"
+  },
+  "e_head": {
+   "text": "Now it's a ticket"
+  },
+  "e1": {
+   "text": "Opening: 9 January"
+  },
+  "e2": {
+   "text": "Doors at 10:00"
+  },
+  "e3": {
+   "text": "At a made-up shop"
+  },
+  "c_mast": {
+   "text": "DRIZZLE"
+  },
+  "c_head": {
+   "text": "Now it's a magazine"
+  },
+  "w_head": {
+   "text": "Now it's a photo wall"
+  },
+  "one": {
+   "text": "1 word picks\nthe page"
+  },
+  "four": {
+   "text": "4 new page themes"
+  },
+  "end": {
+   "text": "Free and open source:\nIsraelWebDev/funkbox"
+  },
+  "code1": {
+   "text": "Every photo here"
+  },
+  "code2": {
+   "text": "is drawn by code"
+  }
+ }
+}

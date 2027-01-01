@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Looked at 2 fps contact sheets of the whole video, 4 larger frames and every frame around 8 of the 9 cuts: 19.6 s, 1080x1920, no black frames or glitches (one-frame white at the two flash cuts is the transition), nothing cut off, captions and end card readable. lint OK with FUNK_INPUTS/FUNK_OUT set to the days folder; text audit ok for the 5 captions, and the page text (menu, ticket, magazine, photo wall) has its own ok audits and matches copy.json by eye. No voiceover, no trend. Claims: 4 new themes = commit 213679f and the theme registry; the code card matches page-menu.reel.json lines 20-33; pictures come from shader files with no textures (F28); free/open source F1; local F2. The shop is labelled made up on screen and in all three texts. X 238 chars, no URL; YouTube title 60; Instagram 365, no URL. New against the recent posts: printed-page layouts, unlike the 27-31 Dec sheets. Minor, not blocking: the '1 word' caption crosses the code for about 2 frames as it flies in; the end caption touches the umbrella's tip.",
+  "video_sha256": "3896ad1ac2d47a79904206c482028f846fcc80a93865e77542390431ea1ab0f0",
+  "caption_sha256": "273f22317ffbdc95335aa70b89d5177eca46ab9e1324d6fdc2cc9be14b0deadc",
+  "at": "2027-01-01T13:52:35+00:00"
+}
