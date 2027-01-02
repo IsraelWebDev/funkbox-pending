@@ -1,0 +1,388 @@
+{
+ "version": 3,
+ "settings": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": "reels"
+ },
+ "brand": {
+  "primary": "#f2705e",
+  "secondary": "#14101c",
+  "text": "#ffffff",
+  "font_caption": "Rubik:900",
+  "font_display": "Rubik:900"
+ },
+ "copy": "copy.json",
+ "audio": {
+  "music": "song.music.json",
+  "snap_cuts_to_beats": true,
+  "voiceover": false,
+  "music_gain_db": -4
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "source": {
+    "video": "assets/look-toybox.mp4",
+    "loop": true
+   },
+   "duration": "beats:5",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "hook",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "peek",
+   "source": {
+    "video": "assets/look-works.mp4",
+    "loop": true
+   },
+   "duration": "beats:3",
+   "transition_in": "push",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "to": [
+     0.08,
+     0.14,
+     0.8,
+     0.8
+    ],
+    "at": [
+     0,
+     0.9
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "peek",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "left",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "lift",
+   "source": {
+    "video": "assets/look-pluck.mp4",
+    "loop": true
+   },
+   "duration": "beats:6",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "lift",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   },
+   "callouts": [
+    {
+     "copy_id": "pin",
+     "at": [
+      0.72,
+      0.7
+     ],
+     "line_to": [
+      [
+       0.0,
+       0.5834,
+       0.6948
+      ],
+      [
+       0.214,
+       0.6105,
+       0.676
+      ],
+      [
+       0.429,
+       0.6331,
+       0.6554
+      ],
+      [
+       0.643,
+       0.6506,
+       0.6333
+      ],
+      [
+       0.857,
+       0.6629,
+       0.6101
+      ],
+      [
+       1.071,
+       0.6696,
+       0.5862
+      ],
+      [
+       1.286,
+       0.6708,
+       0.562
+      ],
+      [
+       1.5,
+       0.6664,
+       0.5379
+      ],
+      [
+       1.714,
+       0.6564,
+       0.5144
+      ],
+      [
+       1.929,
+       0.641,
+       0.4918
+      ],
+      [
+       2.143,
+       0.6205,
+       0.4705
+      ],
+      [
+       2.357,
+       0.5952,
+       0.4509
+      ]
+     ],
+     "start": 0.3
+    },
+    {
+     "copy_id": "tooth",
+     "at": [
+      0.76,
+      0.4
+     ],
+     "line_to": [
+      0.8,
+      0.555
+     ],
+     "start": 0.9
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "source": {
+    "video": "assets/look-pluck.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0.36,
+     0.25,
+     0.62,
+     0.62
+    ],
+    "to": [
+     0.47,
+     0.32,
+     0.5,
+     0.5
+    ],
+    "at": [
+     0,
+     0.9
+    ],
+    "ease": "out"
+   },
+   "caption": {
+    "copy_id": "ring",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "row",
+   "source": {
+    "video": "assets/look-works.mp4",
+    "loop": true
+   },
+   "duration": "beats:6",
+   "transition_in": "cut",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "row",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "right",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "roll",
+   "source": {
+    "video": "assets/look-roll.mp4",
+    "loop": true
+   },
+   "duration": "beats:8",
+   "transition_in": "push",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "roll",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "grid",
+   "source": {
+    "pad": "#0b0b12",
+    "grid": {
+     "cols": 2,
+     "rows": 2,
+     "gap": 0.012,
+     "reveal": "sequence",
+     "stagger": "beats:0.5",
+     "cells": [
+      {
+       "video": "assets/look-works.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-toybox.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-roll.mp4",
+       "fit": "cover"
+      },
+      {
+       "video": "assets/look-pluck.mp4",
+       "fit": "cover"
+      }
+     ]
+    }
+   },
+   "duration": "beats:5",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "code",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "center",
+    "fly": "left",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "word",
+   "source": {
+    "funk2": "word.recipe.json",
+    "mask_copy_id": "word"
+   },
+   "duration": "beats:2",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "close",
+   "source": {
+    "video": "assets/look-works.mp4",
+    "loop": true
+   },
+   "duration": "beats:1",
+   "transition_in": "cut",
+   "motion": {
+    "type": "frame",
+    "from": [
+     0.2,
+     0.25,
+     0.6,
+     0.6
+    ],
+    "to": [
+     0.25,
+     0.28,
+     0.5,
+     0.5
+    ],
+    "at": [
+     0,
+     0.9
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "id": "ask",
+   "source": {
+    "video": "assets/look-roll.mp4",
+    "loop": true
+   },
+   "duration": "beats:4",
+   "transition_in": "flash",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "ask",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "down",
+    "fly_seconds": 0.2
+   }
+  },
+  {
+   "id": "end",
+   "source": {
+    "video": "assets/look-toybox.mp4",
+    "loop": true
+   },
+   "duration": "beats:5",
+   "transition_in": "zoom-punch",
+   "motion": {
+    "type": "none"
+   },
+   "caption": {
+    "copy_id": "end",
+    "style": "bold-pop",
+    "reveal": "none",
+    "anchor": "top",
+    "fly": "up",
+    "fly_seconds": 0.2
+   }
+  }
+ ]
+}

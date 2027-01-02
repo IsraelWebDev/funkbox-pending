@@ -1,0 +1,261 @@
+{
+  "reel": "final",
+  "copy_deck": "copy.json",
+  "tts": null,
+  "fps": 30,
+  "ok": true,
+  "missing": [],
+  "inexact": [],
+  "never_fully_typed": [],
+  "entries": [
+    {
+      "kind": "caption",
+      "shot": "hook",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "hook",
+      "first_frame": 3,
+      "last_frame": 63,
+      "text": "How does\nit play?",
+      "complete_frame": 3,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "How does",
+        "it play?"
+      ],
+      "text_exact": true,
+      "frames": [
+        3,
+        63
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "peek",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "peek",
+      "first_frame": 67,
+      "last_frame": 102,
+      "text": "Look inside.",
+      "complete_frame": 67,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Look inside."
+      ],
+      "text_exact": true,
+      "frames": [
+        67,
+        102
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "lift",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "lift",
+      "first_frame": 106,
+      "last_frame": 179,
+      "text": "A pin lifts\na tooth.",
+      "complete_frame": 106,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "A pin lifts",
+        "a tooth."
+      ],
+      "text_exact": true,
+      "frames": [
+        106,
+        179
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "lift",
+      "slot": "callout",
+      "instance": "0",
+      "copy_id": "pin",
+      "first_frame": 112,
+      "last_frame": 179,
+      "text": "Pin",
+      "complete_frame": 112,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Pin"
+      ],
+      "text_exact": true,
+      "frames": [
+        112,
+        179
+      ]
+    },
+    {
+      "kind": "callout",
+      "shot": "lift",
+      "slot": "callout",
+      "instance": "1",
+      "copy_id": "tooth",
+      "first_frame": 130,
+      "last_frame": 179,
+      "text": "Tooth",
+      "complete_frame": 130,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Tooth"
+      ],
+      "text_exact": true,
+      "frames": [
+        130,
+        179
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "ring",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "ring",
+      "first_frame": 183,
+      "last_frame": 230,
+      "text": "It lets go.",
+      "complete_frame": 183,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "It lets go."
+      ],
+      "text_exact": true,
+      "frames": [
+        183,
+        230
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "row",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "row",
+      "first_frame": 234,
+      "last_frame": 308,
+      "text": "One row\nper beat.",
+      "complete_frame": 234,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "One row",
+        "per beat."
+      ],
+      "text_exact": true,
+      "frames": [
+        234,
+        308
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "roll",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "roll",
+      "first_frame": 312,
+      "last_frame": 410,
+      "text": "Each dot\nis a note.",
+      "complete_frame": 312,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Each dot",
+        "is a note."
+      ],
+      "text_exact": true,
+      "frames": [
+        312,
+        410
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "grid",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "code",
+      "first_frame": 414,
+      "last_frame": 475,
+      "text": "Four scenes.\nAll code.",
+      "complete_frame": 414,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Four",
+        "scenes.",
+        "All code."
+      ],
+      "text_exact": true,
+      "frames": [
+        414,
+        475
+      ]
+    },
+    {
+      "kind": "source",
+      "shot": "word",
+      "slot": "source_mask",
+      "instance": "0",
+      "copy_id": "word",
+      "first_frame": 476,
+      "last_frame": 500,
+      "text": "PLINK",
+      "complete_frame": 476,
+      "opaque_frame": 476,
+      "drawn_lines": [
+        "PLINK"
+      ],
+      "text_exact": true,
+      "frames": [
+        476,
+        500
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "ask",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "ask",
+      "first_frame": 517,
+      "last_frame": 565,
+      "text": "Ask Claude.\nIt writes the code.",
+      "complete_frame": 517,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Ask Claude.",
+        "It writes",
+        "the code."
+      ],
+      "text_exact": true,
+      "frames": [
+        517,
+        565
+      ]
+    },
+    {
+      "kind": "caption",
+      "shot": "end",
+      "slot": "caption",
+      "instance": "main",
+      "copy_id": "end",
+      "first_frame": 569,
+      "last_frame": 629,
+      "text": "Free and open source:\nIsraelWebDev/funkbox",
+      "complete_frame": 569,
+      "opaque_frame": null,
+      "drawn_lines": [
+        "Free and open source:",
+        "IsraelWebDev/funkbox"
+      ],
+      "text_exact": true,
+      "frames": [
+        569,
+        629
+      ]
+    }
+  ]
+}

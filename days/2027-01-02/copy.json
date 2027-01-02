@@ -1,0 +1,40 @@
+{
+ "lines": {
+  "hook": {
+   "text": "How does\nit play?"
+  },
+  "peek": {
+   "text": "Look inside."
+  },
+  "lift": {
+   "text": "A pin lifts\na tooth."
+  },
+  "pin": {
+   "text": "Pin"
+  },
+  "tooth": {
+   "text": "Tooth"
+  },
+  "ring": {
+   "text": "It lets go."
+  },
+  "row": {
+   "text": "One row\nper beat."
+  },
+  "roll": {
+   "text": "Each dot\nis a note."
+  },
+  "word": {
+   "text": "PLINK"
+  },
+  "code": {
+   "text": "Four scenes.\nAll code."
+  },
+  "ask": {
+   "text": "Ask Claude.\nIt writes the code."
+  },
+  "end": {
+   "text": "Free and open source:\nIsraelWebDev/funkbox"
+  }
+ }
+}

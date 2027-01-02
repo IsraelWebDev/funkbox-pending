@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-02",
+ "format": "use-case",
+ "selling_point": "S7",
+ "candidates": [
+  "CHOSEN use-case S7: how-it-works explainers made as code (genre), a music box whose pins pluck on the beat - 'How a music box plays'",
+  "myth-vs-fact S4: misspelled words in generated clips, answered by the text audit - 'Myth: you have to re-roll a typo' (the complaint threads found are months old, and 12-08 covered the copy lock)",
+  "feature-spotlight S9: typed words in a shader, merged 12-31 - 'Type it in sand' (the 12-31 Short already showed beach digits)",
+  "behind-the-scenes S2: time four loops on 4 CPU cores - 'Four loops, four cores' (close to 12-24)"
+ ],
+ "trend": {
+  "summary": "People are having coding agents make how-it-works explainers as code: skills that turn a request such as 'explain how a jet engine works' into a 3D cutaway, or render explainer videos from code.",
+  "kind": "genre",
+  "origin": "web",
+  "demo": "The Short is one: how a music box plays, in four scenes written today as GLSL shaders and rendered by funkbox (a side-view diagram with labelled parts, the drum and comb in 3D, the pins unrolled as falling notes, and the closed toy).",
+  "sources": [
+   {
+    "title": "Open-Source Visualize Turns Plain Text Into Verified 3D Interactive Explainers (AlphaSignal)",
+    "url": "https://alphasignal.ai/repo/open-source-visualize-turns-plain-text-into-verified-3d-interactive-explainers",
+    "date": "2027-01-02"
+   },
+   {
+    "title": "explainer-video skill: 132 styles, agent renders 1080p MP4 (explainx.ai)",
+    "url": "https://explainx.ai/blog/explainer-video-skill-132-styles-three-js-agent-renders-1080p-mp4-github-trending-december-2026",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ "angle": "Explain one small machine with four code-drawn pictures, and let the machine itself keep time: its pins pluck on the song's beat and the cuts land there too.",
+ "hook": "How does it play?",
+ "novelty": "A question answered step by step about one everyday object: outside, inside, close up, unrolled. Earlier mechanism posts (11-03 gear train, 12-24 engine) showed machines as proof of the tool; none explained one or tied a mechanism's motion to the beat.",
+ "claims": [
+  {
+   "text": "Four scenes. All code.",
+   "fact": "F28"
+  },
+  {
+   "text": "Ask Claude. It writes the code.",
+   "fact": "F4, F28"
+  },
+  {
+   "text": "One row per beat: the drawn pins pluck on the song's beat",
+   "fact": "F29"
+  },
+  {
+   "text": "The cuts land on the beat",
+   "fact": "F30, M-beats"
+  },
+  {
+   "text": "No camera, no video model",
+   "fact": "F19, F28"
+  },
+  {
+   "text": "Free and open source",
+   "fact": "F1"
+  },
+  {
+   "text": "Runs on your own computer",
+   "fact": "F2"
+  }
+ ]
+}

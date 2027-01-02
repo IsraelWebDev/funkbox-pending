@@ -1,0 +1,93 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "bpm": 139.99,
+  "grid": "score",
+  "threshold_ms": 30.0,
+  "frame_ms": 33.3,
+  "ok": true,
+  "max_offset_ms": 14.3,
+  "over": [],
+  "cuts": [
+    {
+      "cut": "peek",
+      "frame": 64,
+      "time_s": 2.1333,
+      "beat_s": 2.1429,
+      "offset_ms": -9.6,
+      "ok": true
+    },
+    {
+      "cut": "lift",
+      "frame": 103,
+      "time_s": 3.4333,
+      "beat_s": 3.4286,
+      "offset_ms": 4.7,
+      "ok": true
+    },
+    {
+      "cut": "ring",
+      "frame": 180,
+      "time_s": 6.0,
+      "beat_s": 6.0,
+      "offset_ms": 0.0,
+      "ok": true
+    },
+    {
+      "cut": "row",
+      "frame": 231,
+      "time_s": 7.7,
+      "beat_s": 7.7143,
+      "offset_ms": -14.3,
+      "ok": true
+    },
+    {
+      "cut": "roll",
+      "frame": 309,
+      "time_s": 10.3,
+      "beat_s": 10.2857,
+      "offset_ms": 14.3,
+      "ok": true
+    },
+    {
+      "cut": "grid",
+      "frame": 411,
+      "time_s": 13.7,
+      "beat_s": 13.7143,
+      "offset_ms": -14.3,
+      "ok": true
+    },
+    {
+      "cut": "word",
+      "frame": 476,
+      "time_s": 15.8667,
+      "beat_s": 15.8571,
+      "offset_ms": 9.6,
+      "ok": true
+    },
+    {
+      "cut": "close",
+      "frame": 501,
+      "time_s": 16.7,
+      "beat_s": 16.7143,
+      "offset_ms": -14.3,
+      "ok": true
+    },
+    {
+      "cut": "ask",
+      "frame": 514,
+      "time_s": 17.1333,
+      "beat_s": 17.1429,
+      "offset_ms": -9.6,
+      "ok": true
+    },
+    {
+      "cut": "end",
+      "frame": 566,
+      "time_s": 18.8667,
+      "beat_s": 18.8571,
+      "offset_ms": 9.6,
+      "ok": true
+    }
+  ]
+}

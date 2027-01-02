@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "reviewer": "reviewer agent",
+  "notes": "Viewed about 42 frames at 2 fps, 12 larger stills and the frames around the flash, push and grid transitions: captions legible, nothing cut off once settled, end card readable. The only blank frames are the single white frame of each of the 3 flash transitions. 21.0 s, 1080x1920. Text audit ok; lint OK; no voiceover. Claims map to F1, F2, F4, F19, F28, F29, F30 and M-beats (max 14.3 ms); four scenes = four .frag files, no footage. The shader code plucks one pin row per beat in the 3D scene and one pluck per two beats in the side view. Music not listened to. Trend (genre): both sources fetched, dated 2027-01-02 and 2026-12-16, and support the summary; the video is itself a how-it-works explainer, and no third party is named or copied. X 219 chars without URL, YouTube title 45, Instagram 337 without URL; spelling clean. Angle is new against the log; sheet looks different from 12-30, 12-31 and 01-01 (shares only the channel's caption style, a 2x2 grid and the end card). Minor, not blocking: falling dots pass behind two captions; the dots are an illustrative pattern, not the actual song score.",
+  "video_sha256": "3f88efa515524757d669b75c343fa325244df8bccbfce2cccbe4116de32392f7",
+  "caption_sha256": "b02c9b0f4120af7a00f95186759fda4c5083e5250ee3b2c6503523b8c45e4b8a",
+  "at": "2027-01-02T13:55:36+00:00"
+}

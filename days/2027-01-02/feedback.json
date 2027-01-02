@@ -1,0 +1,10 @@
+{
+ "observation": "How-it-works explainers are a busy genre for coding agents (Visualize's 3D cutaways, the explainer-video skill), and their subjects are machines whose parts turn. In funkbox a callout's line can follow a moving part, but only through straight steps between hand-computed [seconds, x, y] points: following one pin on today's music box drum took trigonometry outside funkbox and 12 points for a sixth of a turn.",
+ "suggestion": "Let a callout's line_to take a circle as well as a path: {\"center\": [x, y], \"radius\": r, \"from\": degrees, \"to\": degrees, \"over\": seconds or \"beats:N\"}, so a label follows a pin, a gear tooth or a crank smoothly with no computed points, and line_every still repeats it.",
+ "evidence": [
+  "https://alphasignal.ai/repo/open-source-visualize-turns-plain-text-into-verified-3d-interactive-explainers",
+  "https://explainx.ai/blog/explainer-video-skill-132-styles-three-js-agent-renders-1080p-mp4-github-trending-december-2026"
+ ],
+ "effort": "small",
+ "would_enable": "A labelled engine, clock or bicycle explainer where every label stays on its turning part, written in one line each."
+}

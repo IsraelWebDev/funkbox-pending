@@ -1,0 +1,111 @@
+{
+  "reel": "final",
+  "fps": 30,
+  "shots": [
+    {
+      "shot": "hook",
+      "start_s": 0.0,
+      "end_s": 2.133,
+      "kind": "video",
+      "file": "assets/look-toybox.mp4",
+      "sha256": "df0ec09506327834fafa523316130f8137a6aed11d0621e5540b57079b78ec4a",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/toybox.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "peek",
+      "start_s": 2.133,
+      "end_s": 3.433,
+      "kind": "video",
+      "file": "assets/look-works.mp4",
+      "sha256": "3a1e80dcb6ed75695c0b9d09c92222194459d4000c4996af74e4a913121a4d20",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/works.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "lift",
+      "start_s": 3.433,
+      "end_s": 6.0,
+      "kind": "video",
+      "file": "assets/look-pluck.mp4",
+      "sha256": "e78950e50a05c8cb0c5a64c7ad58e2e6a2e100f5510d6eeee4238de5b0c1df32",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/pluck.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "ring",
+      "start_s": 6.0,
+      "end_s": 7.7,
+      "kind": "video",
+      "file": "assets/look-pluck.mp4",
+      "sha256": "e78950e50a05c8cb0c5a64c7ad58e2e6a2e100f5510d6eeee4238de5b0c1df32",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/pluck.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "row",
+      "start_s": 7.7,
+      "end_s": 10.3,
+      "kind": "video",
+      "file": "assets/look-works.mp4",
+      "sha256": "3a1e80dcb6ed75695c0b9d09c92222194459d4000c4996af74e4a913121a4d20",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/works.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "roll",
+      "start_s": 10.3,
+      "end_s": 13.7,
+      "kind": "video",
+      "file": "assets/look-roll.mp4",
+      "sha256": "81eca1c6433a5b07016a5ce81e66465880b69cdb978adcc25db38ebb6e9434f5",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/roll.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "grid",
+      "start_s": 13.7,
+      "end_s": 15.867,
+      "kind": "grid",
+      "origin": "grid of other sources"
+    },
+    {
+      "shot": "word",
+      "start_s": 15.867,
+      "end_s": 16.7,
+      "kind": "funk2",
+      "file": "word.recipe.json",
+      "origin": "shader recipe, rendered with the reel"
+    },
+    {
+      "shot": "close",
+      "start_s": 16.7,
+      "end_s": 17.133,
+      "kind": "video",
+      "file": "assets/look-works.mp4",
+      "sha256": "3a1e80dcb6ed75695c0b9d09c92222194459d4000c4996af74e4a913121a4d20",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/works.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "ask",
+      "start_s": 17.133,
+      "end_s": 18.867,
+      "kind": "video",
+      "file": "assets/look-roll.mp4",
+      "sha256": "81eca1c6433a5b07016a5ce81e66465880b69cdb978adcc25db38ebb6e9434f5",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/roll.frag, seed 7, seam: seamless"
+    },
+    {
+      "shot": "end",
+      "start_s": 18.867,
+      "end_s": 21.0,
+      "kind": "video",
+      "file": "assets/look-toybox.mp4",
+      "sha256": "df0ec09506327834fafa523316130f8137a6aed11d0621e5540b57079b78ec4a",
+      "loop": true,
+      "origin": "shader loop: /root/promo-state/days/2027-01-02/looks/toybox.frag, seed 7, seam: seamless"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+1
+00:00:00,100 --> 00:00:02,133
+How does
+it play?
+
+2
+00:00:02,233 --> 00:00:03,433
+Look inside.
+
+3
+00:00:03,533 --> 00:00:06,000
+A pin lifts
+a tooth.
+
+4
+00:00:06,100 --> 00:00:07,700
+It lets go.
+
+5
+00:00:07,800 --> 00:00:10,300
+One row
+per beat.
+
+6
+00:00:10,400 --> 00:00:13,700
+Each dot
+is a note.
+
+7
+00:00:13,800 --> 00:00:15,867
+Four scenes.
+All code.
+
+8
+00:00:17,233 --> 00:00:18,867
+Ask Claude.
+It writes the code.
+
+9
+00:00:18,967 --> 00:00:21,000
+Free and open source:
+IsraelWebDev/funkbox

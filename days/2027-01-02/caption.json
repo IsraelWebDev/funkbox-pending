@@ -1,0 +1,21 @@
+{
+ "youtube": {
+  "title": "How a music box plays, in four scenes of code",
+  "description": "How a music box plays.\nA pin lifts a steel tooth, lets go, and it rings. Four scenes, each one plain-text shader file, with the pins plucking on the beat.\nFree, open source, runs locally: https://github.com/IsraelWebDev/funkbox\nMade with funkbox.",
+  "tags": [
+   "music box",
+   "how it works",
+   "explainer animation",
+   "creative coding",
+   "shaders",
+   "motion graphics",
+   "open source"
+  ]
+ },
+ "x": {
+  "text": "How a music box plays.\n\nA pin lifts a steel tooth, lets go, and it rings.\n\nFour scenes, each one plain-text shader file. No camera, no video model. Free and open source: IsraelWebDev/funkbox\n\n#howitworks #creativecoding"
+ },
+ "instagram": {
+  "text": "How a music box plays.\nA pin lifts a steel tooth, lets go, and it rings. Four scenes, each one plain-text shader file, with the pins plucking on the beat. No camera, no video model.\nFree and open source, on your own computer: IsraelWebDev/funkbox on GitHub.\nMade with funkbox.\n#howitworks #musicbox #creativecoding #shaderart #opensource"
+ }
+}
